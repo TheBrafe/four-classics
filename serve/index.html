@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>四大名著知识图谱 · 红楼梦</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:#f7f6f3;color:#2c2c2a;height:100vh;display:flex;flex-direction:column;overflow:hidden}
+  header{height:52px;display:flex;align-items:center;gap:16px;padding:0 20px;background:#fff;border-bottom:1px solid #e5e2db;flex-shrink:0}
+  header h1{font-size:15px;font-weight:500}
+  header .sub{font-size:12px;color:#888780}
+  .spacer{flex:1}
+  .stat{font-size:12px;color:#5f5e5a}
+  .stat b{color:#a32d2d;font-weight:500}
+  main{flex:1;display:flex;min-height:0}
+  aside{width:250px;background:#fff;border-right:1px solid #e5e2db;display:flex;flex-direction:column;flex-shrink:0}
+  .searchbox{padding:14px;border-bottom:1px solid #eeece6}
+  .searchbox input{width:100%;padding:8px 10px;border:1px solid #d8d5cc;border-radius:8px;font-size:13px;outline:none;font-family:inherit}
+  .searchbox input:focus{border-color:#a32d2d}
+  .hint{font-size:11px;color:#a8a49b;margin-top:6px}
+  .results{flex:1;overflow-y:auto;padding:6px 0}
+  .item{padding:9px 14px;font-size:13px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;border-left:3px solid transparent}
+  .item:hover{background:#faf9f6;border-left-color:#d8d5cc}
+  .item.active{background:#fdf5f4;border-left-color:#a32d2d}
+  .item .deg{font-size:11px;color:#b4b2a9}
+  .pathbox{padding:12px 14px;border-top:1px solid #eeece6}
+  .pathbox .row{display:flex;gap:6px;align-items:center;margin-bottom:6px}
+  .pathbox select{flex:1;padding:6px;border:1px solid #d8d5cc;border-radius:6px;font-size:12px;font-family:inherit;background:#fff}
+  .pathbox button{width:100%;padding:7px;background:#2c2c2a;color:#fff;border:0;border-radius:6px;font-size:12px;cursor:pointer;font-family:inherit}
+  .pathbox button:hover{background:#444441}
+  .pathbox .res{font-size:12px;color:#5f5e5a;margin-top:8px;line-height:1.7}
+  .canvas-wrap{flex:1;position:relative;min-width:0}
+  canvas{display:block;width:100%;height:100%}
+  .panel{width:300px;background:#fff;border-left:1px solid #e5e2db;overflow-y:auto;flex-shrink:0}
+  .panel .head{padding:16px;border-bottom:1px solid #eeece6}
+  .panel .head h2{font-size:16px;font-weight:500}
+  .panel .head p{font-size:12px;color:#888780;margin-top:4px;line-height:1.6}
+  .grp{padding:10px 16px;border-bottom:1px solid #f4f2ee}
+  .grp h3{font-size:12px;color:#993c1d;font-weight:500;margin-bottom:8px;display:flex;justify-content:space-between}
+  .grp h3 span{color:#b4b2a9;font-weight:400}
+  .rel{font-size:12px;line-height:1.65;padding:5px 0;cursor:pointer;border-radius:4px}
+  .rel:hover{background:#faf9f6}
+  .rel .who{color:#185fa5}
+  .rel .ev{display:block;color:#a8a49b;font-size:11px;margin-top:2px}
+  .empty{padding:30px 16px;font-size:12px;color:#a8a49b;text-align:center;line-height:1.8}
+  .legend{position:absolute;left:16px;bottom:14px;font-size:11px;color:#888780;background:rgba(255,255,255,.88);padding:8px 10px;border-radius:8px;line-height:1.9;border:1px solid #eeece6}
+  .legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>红楼梦 · 人物关系图谱</h1>
+  <span class="sub">点击节点查看关系与原文出处</span>
+  <div class="spacer"></div>
+  <div class="stat" id="stat">加载中…</div>
+</header>
+<main>
+  <aside>
+    <div class="searchbox">
+      <input id="q" placeholder="搜索人物，如 宝玉 / 凤姐 / 贾政" autocomplete="off">
+      <div class="hint">按连接数排序，回车载入图</div>
+    </div>
+    <div class="results" id="results"></div>
+    <div class="pathbox">
+      <div class="row"><select id="pa"></select></div>
+      <div class="row"><select id="pb"></select></div>
+      <button id="btnPath">查两人关系路径</button>
+      <div class="res" id="pathRes"></div>
+    </div>
+  </aside>
+  <div class="canvas-wrap">
+    <canvas id="cv"></canvas>
+    <div class="legend">
+      <div><i style="background:#a32d2d"></i>当前中心人物</div>
+      <div><i style="background:#4a78b5"></i>其他人 &nbsp;·&nbsp; 圈越大关系越多</div>
+    </div>
+  </div>
+  <div class="panel" id="panel">
+    <div class="empty">未选择人物<br>从左侧搜索，或点击图中节点</div>
+  </div>
+</main>
+<script>
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+let W = 0, H = 0, DPR = Math.min(devicePixelRatio || 1, 2);
+let nodes = [], links = [], center = null, selected = null, hover = null;
+let allPeople = [];
+
+function resize() {
+  const r = cv.parentElement.getBoundingClientRect();
+  W = r.width; H = r.height;
+  cv.width = W * DPR; cv.height = H * DPR;
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+}
+addEventListener('resize', () => { resize(); draw(); });
+
+const api = async (u) => (await fetch(u)).json();
+
+/* ---------- 力导向布局 ---------- */
+function simulate() {
+  const N = nodes.length;
+  if (!N) return;
+  const K = Math.sqrt((W * H) / Math.max(N, 1)) * 0.62;
+  for (let i = 0; i < N; i++) {
+    const a = nodes[i];
+    for (let j = i + 1; j < N; j++) {
+      const b = nodes[j];
+      let dx = a.x - b.x, dy = a.y - b.y;
+      let d2 = dx * dx + dy * dy || 0.01;
+      if (d2 > 400000) continue;
+      const d = Math.sqrt(d2), f = (K * K) / d2;
+      const ux = dx / d, uy = dy / d;
+      a.vx += ux * f; a.vy += uy * f;
+      b.vx -= ux * f; b.vy -= uy * f;
+    }
+  }
+  for (const l of links) {
+    const a = l.s, b = l.t;
+    if (!a || !b) continue;
+    let dx = b.x - a.x, dy = b.y - a.y;
+    const d = Math.sqrt(dx * dx + dy * dy) || 0.01;
+    const f = (d - K * 0.95) * 0.045;
+    const ux = dx / d, uy = dy / d;
+    a.vx += ux * f; a.vy += uy * f;
+    b.vx -= ux * f; b.vy -= uy * f;
+  }
+  for (const n of nodes) {
+    n.vx += (W / 2 - n.x) * 0.0016;
+    n.vy += (H / 2 - n.y) * 0.0016;
+    n.vx *= 0.86; n.vy *= 0.86;
+    n.x += n.vx; n.y += n.vy;
+    const pad = 30;
+    n.x = Math.max(pad, Math.min(W - pad, n.x));
+    n.y = Math.max(pad, Math.min(H - pad, n.y));
+  }
+}
+let running = false;
+function tick() {
+  simulate(); draw();
+  if (running) requestAnimationFrame(tick);
+}
+function startSim() { if (!running) { running = true; tick(); } setTimeout(() => { running = false; }, 2200); }
+
+/* ---------- 绘制 ---------- */
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+  const maxDeg = Math.max(1, ...nodes.map(n => n.degree || 0));
+  for (const l of links) {
+    if (!l.s || !l.t) continue;
+    const on = selected && (l.s.id === selected.id || l.t.id === selected.id);
+    ctx.strokeStyle = on ? '#c9a9a5' : '#e0dcd3';
+    ctx.lineWidth = on ? 1.6 : 1;
+    ctx.beginPath(); ctx.moveTo(l.s.x, l.s.y); ctx.lineTo(l.t.x, l.t.y); ctx.stroke();
+    if (on) {
+      const mx = (l.s.x + l.t.x) / 2, my = (l.s.y + l.t.y) / 2;
+      ctx.fillStyle = '#a32d2d';
+      ctx.font = '11px "Microsoft YaHei"';
+      ctx.textAlign = 'center';
+      ctx.fillText(l.rel_cn, mx, my - 4);
+    }
+  }
+  for (const n of nodes) {
+    const isC = center && n.id === center;
+    const isSel = selected && n.id === selected.id;
+    const r = 5 + 11 * Math.sqrt((n.degree || 0) / maxDeg);
+    ctx.beginPath(); ctx.arc(n.x, n.y, r, 0, 7);
+    ctx.fillStyle = isC ? '#a32d2d' : (isSel ? '#185fa5' : '#4a78b5');
+    ctx.globalAlpha = hover === n ? 0.92 : 1;
+    ctx.fill();
+    ctx.globalAlpha = 1;
+    ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.stroke();
+    const label = n.name;
+    ctx.font = (isC || isSel ? '500 13px' : '12px') + ' "Microsoft YaHei"';
+    ctx.fillStyle = isC || isSel ? '#2c2c2a' : '#5f5e5a';
+    ctx.textAlign = 'center';
+    ctx.fillText(label, n.x, n.y + r + 13);
+  }
+}
+
+/* ---------- 数据加载 ---------- */
+async function loadGraph(id) {
+  const g = await api(`/api/graph?id=${encodeURIComponent(id)}&depth=1`);
+  center = g.center;
+  const old = new Map(nodes.map(n => [n.id, n]));
+  nodes = g.nodes.map(n => {
+    const o = old.get(n.id);
+    const ang = Math.random() * Math.PI * 2, rr = 90 + Math.random() * 110;
+    return { ...n, x: o ? o.x : W / 2 + Math.cos(ang) * rr, y: o ? o.y : H / 2 + Math.sin(ang) * rr, vx: 0, vy: 0 };
+  });
+  const byId = new Map(nodes.map(n => [n.id, n]));
+  links = g.links.map(l => ({ ...l, s: byId.get(l.source), t: byId.get(l.target) })).filter(l => l.s && l.t);
+  startSim();
+  showPerson(id);
+}
+
+async function showPerson(id) {
+  const d = await api(`/api/person?id=${encodeURIComponent(id)}`);
+  if (!d.id) return;
+  selected = nodes.find(n => n.id === id) || { id };
+  draw();
+  const panel = document.getElementById('panel');
+  let html = `<div class="head"><h2>${d.name}</h2><p>${d.desc || ''}<br>共 ${d.degree} 条关系</p></div>`;
+  const order = ['父亲','母亲','夫妻','兄弟姐妹','叔侄','祖孙','姻亲','主仆','师徒','同族','别名/称谓','盟友','敌对'];
+  const keys = Object.keys(d.groups).sort((a, b) => {
+    const ia = order.indexOf(a), ib = order.indexOf(b);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+  });
+  for (const k of keys) {
+    const arr = d.groups[k];
+    html += `<div class="grp"><h3>${k}<span>${arr.length}</span></h3>`;
+    for (const r of arr.slice(0, 40)) {
+      const arrow = r.outgoing ? '→' : '←';
+      html += `<div class="rel" data-id="${r.oid}">
+        <span class="who">${arrow} ${r.oname}</span>
+        <span class="ev">第${r.chapter}回 · ${(r.span || '').slice(0, 46)}</span></div>`;
+    }
+    html += `</div>`;
+  }
+  panel.innerHTML = html;
+  panel.querySelectorAll('.rel').forEach(el => {
+    el.onclick = () => { document.getElementById('q').value = el.querySelector('.who').textContent.slice(2); doSearch(); };
+  });
+}
+
+async function doSearch() {
+  const kw = document.getElementById('q').value.trim();
+  const list = await api(`/api/search?q=${encodeURIComponent(kw)}`);
+  const box = document.getElementById('results');
+  box.innerHTML = '';
+  list.forEach(p => {
+    const el = document.createElement('div');
+    el.className = 'item' + (center === p.id ? ' active' : '');
+    el.innerHTML = `<span>${p.name}</span><span class="deg">${p.degree}</span>`;
+    el.onclick = () => { document.querySelectorAll('.item').forEach(x => x.classList.remove('active')); el.classList.add('active'); loadGraph(p.id); };
+    box.appendChild(el);
+  });
+  if (list.length && !kw) return;
+}
+
+/* ---------- 路径查询 ---------- */
+async function initSelects() {
+  allPeople = await api('/api/search?q=');
+  const a = document.getElementById('pa'), b = document.getElementById('pb');
+  for (const p of allPeople) {
+    a.insertAdjacentHTML('beforeend', `<option value="${p.id}">${p.name}</option>`);
+    b.insertAdjacentHTML('beforeend', `<option value="${p.id}">${p.name}</option>`);
+  }
+  if (allPeople.length > 1) b.selectedIndex = 1;
+}
+document.getElementById('btnPath').onclick = async () => {
+  const a = document.getElementById('pa').value, b = document.getElementById('pb').value;
+  const r = await api(`/api/path?a=${a}&b=${b}`);
+  const box = document.getElementById('pathRes');
+  if (!r.found) { box.innerHTML = '六跳之内不连通。'; return; }
+  let s = '';
+  r.names.forEach((n, i) => {
+    s += `<b>${n}</b>`;
+    if (i < r.rels.length) s += ` <span style="color:#a32d2d">—${r.rels[i]}→</span> `;
+  });
+  box.innerHTML = `<div style="margin-bottom:4px">${r.hops} 跳</div>${s}`;
+};
+
+/* ---------- 交互 ---------- */
+function hit(x, y) {
+  for (const n of nodes) {
+    const r = 6 + 11 * Math.sqrt((n.degree || 0) / Math.max(1, ...nodes.map(m => m.degree || 0)));
+    if ((n.x - x) ** 2 + (n.y - y) ** 2 <= (r + 4) ** 2) return n;
+  }
+  return null;
+}
+cv.addEventListener('mousemove', e => {
+  const r = cv.getBoundingClientRect();
+  const n = hit(e.clientX - r.left, e.clientY - r.top);
+  if (n !== hover) { hover = n; cv.style.cursor = n ? 'pointer' : 'default'; draw(); }
+});
+cv.addEventListener('click', e => {
+  const r = cv.getBoundingClientRect();
+  const n = hit(e.clientX - r.left, e.clientY - r.top);
+  if (n) { showPerson(n.id); document.getElementById('q').value = n.name; doSearch(); }
+});
+document.getElementById('q').addEventListener('input', doSearch);
+document.getElementById('q').addEventListener('keydown', e => {
+  if (e.key === 'Enter') {
+    const first = document.querySelector('.item');
+    if (first) first.click();
+  }
+});
+
+/* ---------- 启动 ---------- */
+(async function () {
+  resize();
+  const st = await api('/api/stats');
+  document.getElementById('stat').innerHTML =
+    `<b>${st.nodes}</b> 人物 &nbsp;·&nbsp; <b>${st.rels}</b> 条关系 &nbsp;·&nbsp; Neo4j`;
+  await initSelects();
+  await doSearch();
+  const first = document.querySelector('.item');
+  if (first) first.click();
+})();
+</script>
+</body>
+</html>

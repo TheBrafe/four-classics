@@ -1,0 +1,46 @@
+{
+  "红楼梦": {
+    "code": "HLM",
+    "chapters": 120,
+    "chapters_expected": 120,
+    "paras": 3028,
+    "chars": 869091,
+    "avg_para_chars": 287.0,
+    "max_para_chars": 1735,
+    "short_paras_lt10": 68,
+    "file": "E:\\四大名著知识图谱\\语料\\红楼梦.jsonl"
+  },
+  "三国演义": {
+    "code": "SANGUO",
+    "chapters": 120,
+    "chapters_expected": 120,
+    "paras": 2822,
+    "chars": 590208,
+    "avg_para_chars": 209.1,
+    "max_para_chars": 972,
+    "short_paras_lt10": 20,
+    "file": "E:\\四大名著知识图谱\\语料\\三国演义.jsonl"
+  },
+  "水浒传": {
+    "code": "SHUIHU",
+    "chapters": 120,
+    "chapters_expected": 120,
+    "paras": 5346,
+    "chars": 920349,
+    "avg_para_chars": 172.2,
+    "max_para_chars": 1474,
+    "short_paras_lt10": 167,
+    "file": "E:\\四大名著知识图谱\\语料\\水浒传.jsonl"
+  },
+  "西游记": {
+    "code": "XIYOU",
+    "chapters": 100,
+    "chapters_expected": 100,
+    "paras": 3598,
+    "chars": 720395,
+    "avg_para_chars": 200.2,
+    "max_para_chars": 1223,
+    "short_paras_lt10": 36,
+    "file": "E:\\四大名著知识图谱\\语料\\西游记.jsonl"
+  }
+}

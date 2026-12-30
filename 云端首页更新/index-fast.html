@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四大名著知识图谱</title>
+<style>
+  :root { color-scheme:light; --paper:#f2efe7; --white:#fffbf2; --ink:#202c27; --sub:#5e6b62;
+    --line:#d9d9ca; --green:#245643; --serif:"Songti SC",SimSun,serif;
+    font:15px/1.6 Inter,"Microsoft YaHei UI","PingFang SC",sans-serif }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--paper); color:var(--ink) }
+  h1,h2,p { margin:0 }
+  main { max-width:1280px; margin:auto; padding:32px 32px 52px }
+  header { display:flex; gap:10px 24px; flex-wrap:wrap; align-items:baseline; justify-content:space-between;
+    border-top:3px solid var(--green); padding:19px 0 20px }
+  h1 { font:700 clamp(30px,4vw,46px)/1.22 var(--serif); letter-spacing:.05em }
+  .book-titles { color:var(--sub); font-size:13px }
+  #stats { margin:0 0 14px; padding:0; border:1px solid var(--line); border-radius:8px;
+    background:var(--white); font-size:14px; font-variant-numeric:tabular-nums }
+  #stats summary { display:grid; grid-template-columns:auto minmax(0,1fr) auto;
+    align-items:center; gap:18px; padding:11px 18px; list-style:none; border-radius:8px }
+  #stats summary::-webkit-details-marker { display:none }
+  #stats summary:hover { background:#24564307 }
+  .totals { display:grid; grid-template-columns:repeat(4,1fr); align-items:center }
+  .totals span { display:flex; align-items:baseline; justify-content:center; gap:9px;
+    font-size:13px; color:var(--sub); font-weight:400; white-space:nowrap }
+  .totals span+span { border-left:1px solid var(--line) }
+  .totals b { font-size:19px; line-height:1.35; color:var(--ink); font-weight:600 }
+  .totals span:first-child b { color:var(--green) }
+  .stats-toggle { font-size:13px; font-weight:500 }
+  .stats-toggle::after { content:""; display:inline-block; width:6px; height:6px; margin:0 2px 3px 9px;
+    border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg) }
+  #stats[open] .stats-toggle::after { transform:rotate(225deg); margin-bottom:0 }
+  .stats-body { padding:0 18px 12px }
+  #stats table { width:100%; border-collapse:collapse; text-align:right }
+  #stats th,#stats td { border-top:1px solid #e5e4d9; padding:6px 8px }
+  #stats th { font-weight:500 }
+  #stats th:first-child { text-align:left }
+  #stats thead,#stats p { color:var(--sub); font-size:13px }
+  #stats p { margin-top:8px }
+  @media(max-width:880px) {
+    #stats summary { grid-template-columns:1fr auto; gap:6px; padding:9px 12px }
+    .totals { grid-area:2 / 1 / 3 / -1 }
+    .totals span { flex-direction:column; align-items:center; gap:0 }
+    .stats-body { padding:0 10px 10px }
+    #stats th,#stats td { padding:6px 2px; font-size:12px }
+  }
+  form { display:grid; grid-template-columns:145px minmax(0,1fr) auto; gap:8px }
+  button,input,select { font:inherit }
+  input,select { min-width:0; color:var(--ink); background:var(--white); border:1px solid var(--line);
+    border-radius:7px; padding:10px 12px }
+  input::placeholder { color:#677369 }
+  button { cursor:pointer; border:1px solid transparent; border-radius:6px }
+  button:disabled { cursor:default; opacity:.48 }
+  :focus-visible { outline:2px solid #b66b38; outline-offset:3px }
+  .submit { color:white; background:var(--green); padding:0 23px; font-weight:650 }
+  .submit:hover:not(:disabled) { background:#173f31 }
+  .examples,.choices { display:flex; align-items:center; gap:7px; flex-wrap:wrap }
+  .examples { margin:10px 0 18px }
+  .examples button,.choices button { color:var(--green); background:transparent; border-color:var(--line);
+    padding:4px 10px; font-size:13px }
+  .examples button:hover,.choices button:hover { background:#e5eade }
+  .event-links { display:flex; gap:6px 13px; flex-wrap:wrap; align-items:baseline; margin:0 0 16px;
+    font-size:13px; color:var(--sub) }
+  .event-links a { color:var(--green); text-decoration-thickness:1px; text-underline-offset:4px }
+  .answer { background:var(--white); padding:14px 18px; border:1px solid var(--line); border-radius:8px; margin-bottom:14px }
+  h2 { font:700 21px/1.3 var(--serif) }
+  .answer h2 { margin-bottom:4px }
+  #answer { white-space:pre-line; overflow-wrap:anywhere }
+  .choices:not(:empty) { margin-top:9px }
+  .explorer { color:#eef3ee; background:#122127; border:1px solid #26393d; border-radius:12px;
+    overflow:hidden; box-shadow:0 12px 24px #303b3020 }
+  .graph-heading,.graph-footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap;
+    gap:9px 15px; padding:12px 16px; background:#182b31 }
+  .graph-heading { border-bottom:1px solid #35494b }
+  .graph-heading h2 { font-size:22px; color:#f6f0df }
+  .tools { display:flex; align-items:center; gap:6px; flex-wrap:wrap }
+  .tools select,.tools button,.inspector button { color:#e8f0e9; background:#233a40; border:1px solid #42605f;
+    border-radius:6px; padding:4px 9px; min-height:32px; font-size:13px }
+  .tools select { max-width:154px }
+  .tools button:not(:disabled):hover,.inspector button:not(:disabled):hover { background:#36534e; border-color:#7aada1 }
+  #flag-edge { display:inline-block; margin:9px 5px 0 0 }
+  #review-edge { color:#cae8db; font-size:12px }
+  .chapter-toggle { font-size:13px; white-space:nowrap; color:#edf2ed }
+  .chapter-toggle input { accent-color:#83d5b0 }
+  .tools .square { min-width:34px; font-size:17px; line-height:1 }
+  .viewport { position:relative; background-color:#122127;
+    background-image:radial-gradient(ellipse at 48% 43%,#243e42aa 0%,#14252b22 72%),
+                     radial-gradient(#6187834a 1px,transparent 1px);
+    background-size:100% 100%,20px 20px }
+  .neo-surface { display:block; width:100%; height:clamp(400px,60vh,650px); touch-action:none; cursor:move }
+  .neo-surface:focus-visible { outline-offset:-3px; outline-color:#95d6be }
+  .empty { position:absolute; inset:0; display:grid; place-items:center; color:#c0d3ce;
+    pointer-events:none; text-align:center; padding:24px }
+  .graph-footer { padding-block:9px; color:#c0d1cd; font-size:12px; border-top:1px solid #35494b }
+  .legend { display:flex; gap:5px 14px; flex-wrap:wrap }
+  .legend span { display:inline-flex; gap:5px; align-items:center; white-space:nowrap }
+  .legend i { height:.64em; width:.64em; border-radius:50%; background:var(--dot) }
+  #count { font-variant-numeric:tabular-nums; white-space:nowrap }
+  .inspector { position:absolute; top:12px; right:12px; width:min(305px,calc(100% - 24px));
+    background:#1a2f35f2; border:1px solid #52716e; border-radius:9px; padding:12px; box-shadow:0 8px 18px #0a151a60 }
+  .inspector-head { display:flex; align-items:start; justify-content:space-between; gap:10px }
+  .inspector h3 { margin:1px 0 3px; color:#faf0dd; font-size:16px; overflow-wrap:anywhere }
+  #close-inspector { padding:1px 7px; min-height:25px; font-size:16px }
+  #selection-meta { font-size:12px; color:#bad1c9; overflow-wrap:anywhere }
+  #selection-note { margin-top:6px; font-size:13px; overflow-wrap:anywhere; max-height:135px; overflow:auto }
+  .expand-actions { display:flex; gap:6px; flex-wrap:wrap; margin-top:9px }
+  #expand-all { background:#285249 }
+  [hidden] { display:none !important }
+  #evidence { margin-top:16px; padding:15px 18px; background:var(--white); border:1px solid var(--line); border-radius:8px }
+  #evidence h2 { margin-bottom:4px }
+  details { margin:0; padding:8px 0; border-bottom:1px solid var(--line) }
+  details:last-child { border-bottom:0 }
+  summary { cursor:pointer; font-weight:600; color:var(--green) }
+  blockquote { border-left:2px solid #c2cbbb; padding-left:11px; margin:7px 0 3px; color:#39463c; overflow-wrap:anywhere }
+  .meta { color:var(--sub); font-size:12px }
+  .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; clip-path:inset(100%);
+    overflow:hidden; white-space:nowrap; border:0 }
+  @media(max-width:600px) {
+    main { padding:18px 12px 32px }
+    header { padding:14px 0; gap:4px }
+    form { grid-template-columns:minmax(0,1fr) auto }
+    form select { grid-column:1/-1; justify-self:start; padding:6px 8px }
+    .submit { padding:0 14px }
+    .neo-surface { height:450px }
+    .graph-heading,.graph-footer { padding-inline:10px }
+    .tools select { max-width:116px }
+    .inspector { top:8px; right:8px; width:min(247px,calc(100% - 16px)); padding:8px }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>四大名著知识图谱</h1>
+    <p class="book-titles">红楼梦 · 三国演义 · 水浒传 · 西游记</p>
+  </header>
+  <form id="ask">
+    <label for="scope" class="sr-only">所属作品</label>
+    <select id="scope">
+      <option value="">自动识别作品</option>
+      <option value="HLM">红楼梦</option><option value="SANGUO">三国演义</option>
+      <option value="SHUIHU">水浒传</option><option value="XIYOU">西游记</option>
+    </select>
+    <label for="question" class="sr-only">输入问题</label>
+    <input id="question" maxlength="180" placeholder="输入人物、关系或章回问题" required autocomplete="off">
+    <button class="submit" id="submit" type="submit">查询</button>
+  </form>
+  <nav class="examples" aria-label="示例问题">
+    <button type="button">林黛玉住在哪？</button>
+    <button type="button">关羽和刘备有什么关系？</button>
+    <button type="button">智取生辰纲有哪些人参与？</button>
+    <button type="button">孙悟空的师父是谁？</button>
+    <button type="button">姜维的师傅的主公是谁？</button>
+  </nav>
+  <nav class="event-links" aria-label="各书事件链">
+    <strong>事件链大图</strong>
+    <a href="/events/HLM">红楼梦</a><a href="/events/SANGUO">三国演义</a>
+    <a href="/events/SHUIHU">水浒传</a><a href="/events/XIYOU">西游记</a>
+  </nav>
+  <nav class="event-links" aria-label="关系大图">
+    <strong>关系大图</strong>
+    <a href="/neo4j/all">四书总图</a>
+    <a href="/people/baoyu">贾宝玉关系图</a>
+    <a href="/review">人工审查</a>
+    <a href="/account">我的账号</a>
+    <a href="/manage/nodes">节点管理</a>
+    <a href="/manage/relationships">关系管理</a>
+    <a href="/neo4j/HLM">红楼梦</a><a href="/neo4j/SANGUO">三国演义</a>
+    <a href="/neo4j/SHUIHU">水浒传</a><a href="/neo4j/XIYOU">西游记</a>
+
+  </nav>
+  <details id="stats" hidden>
+    <summary>
+      <strong>四书统计</strong>
+      <span class="totals">
+        <span>三元组总数<b id="total-edges"></b></span>
+        <span>事实关系<b id="total-facts"></b></span>
+        <span>章回提及<b id="total-mentions"></b></span>
+        <span>节点<b id="total-nodes"></b></span>
+      </span>
+      <span class="stats-toggle">分书明细</span>
+    </summary>
+    <div class="stats-body">
+      <table aria-label="各书图谱统计">
+        <thead><tr><th scope="col">作品</th><th scope="col">三元组</th><th scope="col">事实关系</th><th scope="col">章回提及</th><th scope="col">节点</th></tr></thead>
+        <tbody id="stats-books"></tbody>
+      </table>
+      <p>三元组总数 = 事实关系 + 章回提及。同一人物在同一回提到多次，只计一条章回提及。</p>
+      <p>例如，“贾环见于《红楼梦》第67回”是章回提及，“薛宝钗赠物给贾环”是事实关系。</p>
+    </div>
+  </details>
+  <section id="answer-panel" class="answer" aria-live="polite" hidden>
+    <h2>答案</h2><p id="answer"></p><div class="choices" id="choices"></div>
+  </section>
+  <section class="explorer" aria-labelledby="explore-title">
+    <div class="graph-heading">
+      <h2 id="explore-title">关系图谱</h2>
+      <div class="tools" aria-label="图谱工具">
+        <label for="explore-book" class="sr-only">浏览作品</label>
+        <select id="explore-book">
+          <option value="">四书概览</option><option value="HLM">红楼梦</option>
+          <option value="SANGUO">三国演义</option><option value="SHUIHU">水浒传</option>
+          <option value="XIYOU">西游记</option>
+        </select>
+        <label for="graph-filter" class="sr-only">关系图内容</label>
+        <select id="graph-filter" aria-label="关系图内容">
+          <option value="all">全部关系</option><option value="no-events">隐藏事件</option>
+          <option value="events">只看事件</option>
+        </select>
+        <label for="pick-node" class="sr-only">定位节点</label>
+        <select id="pick-node" disabled><option value="">定位节点</option></select>
+        <button class="square" id="zoom-out" type="button" aria-label="缩小" title="缩小">−</button>
+        <button class="square" id="zoom-in" type="button" aria-label="放大" title="放大">＋</button>
+        <label id="chapters-control" class="chapter-toggle" hidden><input id="include-chapters" type="checkbox"> 含章回</label>
+        <button id="load-full" type="button">加载完整图</button>
+        <button id="expand-visible" type="button" disabled>展开全图成员的直接关系</button>
+        <button id="fit" type="button">适应视野</button><button id="reset-view" type="button">回到概览</button>
+      </div>
+    </div>
+    <div class="viewport">
+      <div id="graph" class="neo-surface" tabindex="0" aria-label="可拖动和缩放的关系图" aria-describedby="graph-help"></div>
+      <p id="empty" class="empty">正在读取图谱…</p>
+      <aside class="inspector" id="inspector" aria-label="所选节点或关系" hidden>
+        <div class="inspector-head"><h3 id="selection-title"></h3>
+          <button id="close-inspector" type="button" aria-label="关闭详情">×</button>
+        </div>
+        <p id="selection-meta"></p><p id="selection-note" aria-live="polite"></p>
+        <div id="expand-actions" class="expand-actions" hidden>
+          <button id="expand-all" type="button">展开所有直接关系</button>
+          <button id="expand" type="button">分批展开</button>
+        </div>
+        <button id="flag-edge" type="button" hidden>标记存疑</button>
+        <a id="review-edge" href="/review" hidden>打开审查</a>
+      </aside>
+    </div>
+    <div class="graph-footer">
+      <div class="legend" id="legend" aria-label="实体类型"></div>
+      <p id="graph-help">拖动节点或画布 · 滚轮缩放 · 点击查看详情</p>
+      <p id="count" aria-live="polite"></p>
+    </div>
+  </section>
+  <section id="evidence" hidden><h2>原文证据</h2><div id="quotes"></div></section>
+</main>
+<script src="/vendor/neovis.js"></script>
+<script src="/graph.js?v=20261217"></script>
+<script>
+  const get = id => document.getElementById(id);
+  const scope = get('scope'), question = get('question'), submit = get('submit');
+  const answer = get('answer'), choices = get('choices'), quotes = get('quotes');
+  const evidence = get('evidence'), empty = get('empty'), bookMenu = get('explore-book');
+  const nodeMenu = get('pick-node'), inspector = get('inspector'), expand = get('expand');
+  const expandActions = get('expand-actions'), expandAll = get('expand-all');
+  const title = get('selection-title'), meta = get('selection-meta'), note = get('selection-note');
+  const graph = new Neo4jGraph(get('graph'), showSelection);
+  const graphRoute = location.pathname.startsWith('/neo4j/');
+  const baoyuRoute = location.pathname === '/people/baoyu';
+  const bookNames = {all:'四书',HLM:'红楼梦',SANGUO:'三国演义',SHUIHU:'水浒传',XIYOU:'西游记'};
+  const chapters = get('include-chapters');
+  const initialBook = location.pathname.split('/').at(-1);
+  if (graphRoute) {
+    bookMenu.value = initialBook === 'all' ? '' : initialBook;
+    chapters.checked = new URLSearchParams(location.search).get('chapters') === '1';
+    get('chapters-control').hidden = false;
+
+  }
+  if (baoyuRoute) {
+    bookMenu.value = 'HLM';
+    bookMenu.hidden = true;
+    get('reset-view').textContent = '回到贾宝玉关系图';
+    document.title = '贾宝玉关系图 · 四大名著知识图谱';
+  }
+  const fullButton = get('load-full');
+  fullButton.hidden = baoyuRoute;
+  let currentLoad;
+  const expandVisible = get('expand-visible');
+  let graphVersion = 0, latestQuestion = 0;
+  let bulkVersion = null;
+  let pages = {}, expanding = new Set();
+  let sourceGraph = {nodes:[], edges:[], focus:[]};
+  let emptyMessage = '';
+  const graphFilter = get('graph-filter'), flagEdge = get('flag-edge'), reviewEdge = get('review-edge');
+
+  function visibleGraph() {
+    const mode = graphFilter.value;
+    if (mode === 'all') return sourceGraph;
+    const entities = new Map(sourceGraph.nodes.map(node => [node.id,node]));
+    const edges = sourceGraph.edges.filter(edge => {
+      const involvesEvent = entities.get(edge.head)?.kind === 'Event' || entities.get(edge.tail)?.kind === 'Event';
+      return mode === 'events' ? involvesEvent && edge.rel !== 'MENTION_IN' : !involvesEvent;
+    });
+    const connected = new Set(edges.flatMap(edge => [edge.head, edge.tail]));
+    const roots = sourceGraph.focus.filter(id => mode === 'events'
+      ? ['Person','Event'].includes(entities.get(id)?.kind) : entities.get(id)?.kind !== 'Event');
+    roots.forEach(id => connected.add(id));
+    return {nodes:sourceGraph.nodes.filter(node => connected.has(node.id)), edges, focus:roots};
+  }
+
+  function drawFilteredGraph(merge = false) {
+    const data = visibleGraph();
+    if (merge) graph.merge(data);
+    else {
+      graph.reset(data);
+      inspector.hidden = true;
+    }
+    empty.hidden = Boolean(graph.nodes.size);
+    empty.textContent = sourceGraph.nodes.length && !graph.nodes.size
+      ? '当前结果没有符合筛选条件的关系。' : emptyMessage;
+    refreshGraphControls();
+  }
+
+  function quoteSource(node, edge) {
+    const source = edge.para?.endsWith('-TITLE') ? '回目' : edge.para;
+    return '《'+node.book_title+'》第'+edge.chapter+'回 · '+source+(edge.source === 'human' ? ' · 人工确认' : edge.review_model ? ' · 大模型核对' : '');
+  }
+
+  function refreshGraphControls() {
+    const kinds = new Set([...graph.nodes.values()].map(node => node.kind));
+    const options = [...graph.nodes.values()].sort((a,b) => a.name.localeCompare(b.name,'zh-CN'));
+    nodeMenu.replaceChildren(new Option('定位节点',''), ...options.map(node => new Option(node.name, node.id)));
+    expandVisible.disabled = !options.length || bulkVersion === graphVersion;
+    nodeMenu.disabled = options.length === 0;
+    nodeMenu.value = graph.selection?.node?.id || '';
+    const names = [];
+    for (const kind of Object.keys(NODE_STYLES)) {
+      if (!kinds.has(kind)) continue;
+      const label = document.createElement('span'), dot = document.createElement('i');
+      dot.setAttribute('aria-hidden', 'true');
+      dot.style.setProperty('--dot', NODE_STYLES[kind][0]);
+      label.append(dot, NODE_STYLES[kind][1]);
+      names.push(label);
+    }
+    get('legend').replaceChildren(...names);
+    get('count').textContent = options.length
+      ? '当前视图：'+options.length+' 个节点 · '+graph.edges.size+' 条关系' : '';
+    if (graphFilter.value === 'events' && options.length && !graph.edges.size) {
+      get('count').textContent += ' · 当前结果没有事件关系';
+    }
+  }
+
+  function showSelection(selection, center = false) {
+    graph.setSelection(selection, center);
+    nodeMenu.value = selection?.node?.id || '';
+    inspector.hidden = !selection;
+    expandActions.hidden = true;
+    flagEdge.hidden = true;
+    reviewEdge.hidden = true;
+    if (!selection) return;
+    note.textContent = '';
+    if (selection.link) {
+      const {source, target, edge} = selection.link;
+      title.textContent = source.name+' · '+edge.label+' · '+target.name;
+      meta.textContent = quoteSource(source, edge);
+      note.textContent = edge.span;
+      flagEdge.hidden = edge.rel === 'MENTION_IN';
+      flagEdge.disabled = false;
+      return;
+    }
+    const node = selection.node, page = pages[node.id];
+    title.textContent = node.name;
+    meta.textContent = '《'+node.book_title+'》· '+node.kind_title;
+    const complete = page && page.seen >= page.total;
+    const loading = expanding.has(node.id);
+    const progress = loading ? '正在读取直接关系…' : complete
+      ? (page.total ? '已展开全部 '+page.total+' 条直接关系' : '没有直接关系')
+      : page ? '已加载 '+page.seen+' / '+page.total+' 条直接关系' : '';
+    note.textContent = [node.kind === 'Chapter' ? node.title : '', progress].filter(Boolean).join(' · ');
+    expandActions.hidden = false;
+    expand.hidden = node.kind === 'Chapter';
+    expand.disabled = expandAll.disabled = Boolean(complete || loading);
+  }
+
+  function setGraph(data, message = '此次查询没有可展示的关系。') {
+    pages = data.pages || {};
+    expanding = new Set();
+    sourceGraph = {nodes:data.nodes, edges:data.edges, focus:data.focus || []};
+    emptyMessage = message;
+    drawFilteredGraph();
+  }
+
+  async function readGraph(url, signal, timeout=15000) {
+    const controller = new AbortController();
+    const abort = () => controller.abort();
+    signal?.addEventListener('abort', abort);
+    const timer = setTimeout(abort, timeout);
+    try {
+      const response = await fetch(url, {signal:controller.signal});
+      if (!response.ok) throw Error('无法读取关系');
+      return await response.json();
+    } finally {
+      clearTimeout(timer);
+      signal?.removeEventListener('abort', abort);
+    }
+  }
+
+  function preview(data, limit) {
+    const keep = new Set(data.focus);
+    const edges = new Set();
+    for (const id of data.focus) {
+      const part = data.edges.filter(e => e.head===id || e.tail===id).slice(0,limit);
+      for (const e of part) { edges.add(e); keep.add(e.head); keep.add(e.tail); }
+      if (data.pages?.[id]) data.pages[id].seen = part.length;
+    }
+    return {...data, nodes:data.nodes.filter(n=>keep.has(n.id)), edges:[...edges]};
+  }
+
+  async function explore(id, book = '', offset = 0, people = false, allLinks = false, mentions = false, signal) {
+    const params = new URLSearchParams({id, book, offset, people: people ? '1' : '0'});
+    if (allLinks) params.set('all', '1');
+    if (mentions) params.set('mentions', '1');
+    const url = '/api/explore?' + params;
+    return readGraph(url, signal);
+  }
+
+  function cancelLoad() {
+    currentLoad?.abort();
+    currentLoad = null;
+    fullButton.disabled = false;
+    fullButton.textContent = '加载完整图';
+    bulkVersion = null;
+    expandVisible.textContent = '展开全图成员的直接关系';
+  }
+
+  async function overview(full = false) {
+    cancelLoad();
+    const controller = currentLoad = new AbortController();
+    ++latestQuestion;
+    submit.disabled = false;
+    const version = ++graphVersion;
+    get('answer-panel').hidden = true;
+    evidence.hidden = true;
+    const book = bookMenu.value || 'all';
+    const label = baoyuRoute ? '贾宝玉' : bookNames[book];
+    get('explore-title').textContent = label + (full ? '关系大图' : '关系概览');
+    graphFilter.value = 'all';
+    setGraph({nodes:[],edges:[]},full ? '正在加载完整图，可点“回到概览”取消。' : '正在读取概览…');
+    fullButton.disabled = full;
+    fullButton.textContent = full ? '正在加载…' : '加载完整图';
+    try {
+      const data = full
+        ? await readGraph('/api/graph/'+book+(chapters.checked?'?chapters=1':''),controller.signal,60000)
+        : await explore(baoyuRoute?'HLM-P-0013':'',bookMenu.value,0,baoyuRoute,false,false,controller.signal);
+      if (version !== graphVersion) return;
+      if (baoyuRoute) data.pages = {};
+      setGraph(full ? data : preview(data,book==='all'?3:8));
+      if (!full) get('count').textContent += ' · 选择节点可继续展开';
+    } catch {
+      if (version===graphVersion) empty.textContent='读取失败或超时，请点“回到概览”重试。';
+    } finally {
+      if (version===graphVersion) {
+        fullButton.disabled=false;
+        fullButton.textContent='加载完整图';
+      }
+    }
+  }
+
+  async function expandVisibleMembers() {
+    if (!graph.nodes.size || bulkVersion === graphVersion) return;
+    const roots = new Map(graph.nodes);
+    const books = new Set([...roots.values()].map(node => node.book));
+    const includeMentions = chapters.checked;
+    const needChapters = includeMentions || [...roots.values()].some(node => node.kind === 'Chapter');
+    const version = graphVersion, original = sourceGraph;
+    bulkVersion = version;
+    expandVisible.disabled = true;
+    expandVisible.textContent = '正在展开…';
+    try {
+      const scope = books.size === 1 ? [...books][0] : 'all';
+      const data = await readGraph('/api/graph/'+scope+(needChapters?'?chapters=1':''),currentLoad?.signal,60000);
+      if (version !== graphVersion || original !== sourceGraph) return;
+      const nodes = new Map(sourceGraph.nodes.map(node => [node.id, node]));
+      const edges = new Map(sourceGraph.edges.map(edge => [edgeKey(edge), edge]));
+      const endpoints = new Set();
+      for (const edge of data.edges) {
+        if (!roots.has(edge.head) && !roots.has(edge.tail)) continue;
+        if (edge.rel === 'MENTION_IN' && !includeMentions &&
+            roots.get(edge.head)?.kind !== 'Chapter' && roots.get(edge.tail)?.kind !== 'Chapter') continue;
+        edges.set(edgeKey(edge), edge);
+        endpoints.add(edge.head);
+        endpoints.add(edge.tail);
+      }
+      for (const node of data.nodes) if (endpoints.has(node.id)) nodes.set(node.id, node);
+      sourceGraph.nodes = [...nodes.values()];
+      sourceGraph.edges = [...edges.values()];
+      const previous = graph.edges.size;
+      drawFilteredGraph(true);
+      get('count').textContent += ' · 本次新增 ' + (graph.edges.size - previous) + ' 条可见关系';
+    } catch {
+      if (version === graphVersion && original === sourceGraph)
+        get('count').textContent = '暂时无法展开全图成员的直接关系，请重试。';
+    } finally {
+      if (bulkVersion === version) {
+        bulkVersion = null;
+        expandVisible.disabled = !graph.nodes.size;
+        expandVisible.textContent = '展开全图成员的直接关系';
+      }
+    }
+  }
+  async function expandSelected(allLinks = false) {
+    const node = graph.selection?.node;
+    if (!node || expanding.has(node.id)) return;
+    const page = pages[node.id];
+    if (page && page.seen >= page.total) return;
+    expanding.add(node.id);
+    showSelection({node});
+    const version = graphVersion;
+    let message = '';
+    try {
+      const mentions = node.kind === 'Chapter' || chapters.checked;
+      const data = await explore(node.id, '', allLinks ? 0 : page?.seen || 0, false, allLinks, mentions);
+      if (version !== graphVersion) return;
+      Object.assign(pages, data.pages);
+      const nodes = new Map(sourceGraph.nodes.map(row => [row.id,row]));
+      const edges = new Map(sourceGraph.edges.map(row => [edgeKey(row),row]));
+      data.nodes.forEach(row => nodes.set(row.id,row));
+      data.edges.forEach(row => edges.set(edgeKey(row),row));
+      sourceGraph.nodes = [...nodes.values()];
+      sourceGraph.edges = [...edges.values()];
+      drawFilteredGraph(true);
+    } catch {
+      message = '暂时无法展开关联，请重试。';
+    } finally {
+      if (version === graphVersion) {
+        expanding.delete(node.id);
+        if (graph.selection?.node === node) {
+          showSelection({node});
+          if (message) note.textContent = message;
+        }
+      }
+    }
+  }
+
+  function renderAnswer(data, bindings = {}) {
+    const {nodes, edges} = data;
+    answer.textContent = data.answer;
+    choices.replaceChildren();
+    quotes.replaceChildren();
+    evidence.hidden = !edges.length;
+    if (nodes.length || data.status === 'error') {
+      get('explore-title').textContent = '问答关系图';
+      setGraph(data);
+    }
+    for (const option of data.choices || []) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = '《'+option.book_title+'》'+option.name;
+      button.addEventListener('click', () => {
+        scope.value = option.book;
+        ask({...bindings, [option.term]:option.id});
+      });
+      choices.append(button);
+    }
+    const byId = new Map(nodes.map(node => [node.id,node]));
+    for (const edge of edges) {
+      const a = byId.get(edge.head), b = byId.get(edge.tail);
+      const detail = document.createElement('details'), summary = document.createElement('summary');
+      const passage = document.createElement('blockquote'), citation = document.createElement('p');
+      summary.textContent = a.name+' · '+edge.label+' · '+b.name;
+      passage.textContent = edge.span;
+      citation.className = 'meta';
+      citation.textContent = quoteSource(a, edge);
+      detail.append(summary, passage, citation);
+      quotes.append(detail);
+    }
+    if (edges.length === 1) quotes.firstChild.open = true;
+  }
+
+  async function ask(bindings = {}) {
+    if (!question.value.trim()) { question.focus(); return; }
+    cancelLoad();
+    const request = ++latestQuestion;
+    ++graphVersion;
+    expanding.clear();
+    if (graph.selection) showSelection(graph.selection);
+    submit.disabled = true;
+    get('answer-panel').hidden = false;
+    answer.textContent = '正在查询…';
+    choices.replaceChildren();
+    evidence.hidden = true;
+    try {
+      const response = await fetch('/api/ask', {method:'POST', headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({question:question.value,book:scope.value,bindings})});
+      const data = await response.json();
+      if (request === latestQuestion) renderAnswer(data, bindings);
+    } catch {
+      if (request === latestQuestion) renderAnswer({answer:'暂时无法连接查询服务。',nodes:[],edges:[]});
+    } finally {
+      if (request === latestQuestion) submit.disabled = false;
+    }
+  }
+
+  get('ask').addEventListener('submit', event => { event.preventDefault(); ask(); });
+  document.querySelectorAll('.examples button').forEach(button => {
+    button.addEventListener('click', () => { scope.value=''; question.value=button.textContent; ask(); });
+  });
+  function resetOverview() {
+    chapters.checked = false;
+    overview();
+  }
+  fullButton.addEventListener('click', () => overview(true));
+  bookMenu.addEventListener('change', resetOverview);
+  chapters.addEventListener('change', () => overview(chapters.checked));
+  get('reset-view').addEventListener('click', resetOverview);
+  nodeMenu.addEventListener('change', () => {
+    const node = graph.nodes.get(nodeMenu.value);
+    showSelection(node ? {node} : null, true);
+  });
+  get('zoom-out').addEventListener('click', () => graph.zoomAt(1/1.22));
+  get('zoom-in').addEventListener('click', () => graph.zoomAt(1.22));
+  get('fit').addEventListener('click', () => graph.fit());
+  get('close-inspector').addEventListener('click', () => showSelection(null));
+  expandVisible.addEventListener('click', expandVisibleMembers);
+  expand.addEventListener('click', () => expandSelected());
+  expandAll.addEventListener('click', () => expandSelected(true));
+  graphFilter.addEventListener('change', () => {
+    drawFilteredGraph();
+  });
+  flagEdge.addEventListener('click', async () => {
+    const selected = graph.selection?.link?.edge;
+    if (!selected) return;
+    flagEdge.disabled = true;
+    try {
+      const response = await fetch('/api/review/flag', {
+        method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({head:selected.head,rel:selected.rel,tail:selected.tail}),
+      });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error);
+      if (graph.selection?.link?.edge !== selected) return;
+      reviewEdge.href = '/review?id='+encodeURIComponent(result.id);
+      reviewEdge.hidden = false;
+    } catch (error) {
+      if (graph.selection?.link?.edge === selected) {
+        note.textContent = error.message || '暂时无法标记，请重试。';
+        flagEdge.disabled = false;
+      }
+    }
+  });
+  async function loadStats() {
+    try {
+      const response = await fetch('/api/stats', {cache:'no-store'});
+      if (!response.ok) return;
+      const rows = await response.json();
+      const books = ['HLM','SANGUO','SHUIHU','XIYOU'];
+      if (!Array.isArray(rows) || rows.length !== books.length) return;
+      const totals = {edges:0, facts:0, mentions:0, nodes:0};
+      const fmt = new Intl.NumberFormat('zh-CN');
+      const lines = [];
+      for (const book of books) {
+        const row = rows.find(item => item.book === book);
+        if (!row || ![row.edges,row.facts,row.nodes].every(n => Number.isSafeInteger(n) && n >= 0)
+            || row.facts > row.edges) return;
+        const tr = document.createElement('tr');
+        const th = document.createElement('th');
+        th.scope = 'row';
+        th.textContent = bookNames[book];
+        tr.append(th);
+        for (const key of Object.keys(totals)) {
+          const value = key === 'mentions' ? row.edges - row.facts : row[key];
+          totals[key] += value;
+          const cell = document.createElement('td');
+          cell.textContent = fmt.format(value);
+          tr.append(cell);
+        }
+        lines.push(tr);
+      }
+      get('stats-books').replaceChildren(...lines);
+      for (const key of Object.keys(totals)) get('total-'+key).textContent = fmt.format(totals[key]);
+      get('stats').hidden = false;
+    } catch (err) { console.warn('四书统计暂时不可用', err); }
+  }
+  get('graph').addEventListener('grapherror', () => { empty.hidden=false; empty.textContent='图谱渲染失败，请刷新重试。'; });
+  overview(graphRoute && chapters.checked);
+  loadStats();
+</script>
+</body>
+</html>

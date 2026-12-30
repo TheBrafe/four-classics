@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>事件链 · 四大名著知识图谱</title>
+<link rel="stylesheet" href="/events.css">
+<script src="/vendor/neovis.js" defer></script>
+<script src="/graph.js" defer></script>
+<script src="/events.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="page-head">
+    <nav class="book-nav" aria-label="四书事件链">
+      <a href="/" class="home">‹ 知识图谱</a>
+      <a href="/events/HLM">红楼梦</a><a href="/events/SANGUO">三国演义</a>
+      <a href="/events/SHUIHU">水浒传</a><a href="/events/XIYOU">西游记</a>
+    </nav>
+    <div class="heading"><h1 id="page-title">事件链</h1><p id="metrics" aria-live="polite"></p></div>
+    <nav class="book-nav native-links" aria-label="Neo4j 原生图谱">
+      <a id="native-facts" href="/">关系大图</a>
+      <a id="native-all" href="/">含章回的全量图</a>
+    </nav>
+  </header>
+  <section class="sheet" id="sheet" aria-label="全书事件链">
+    <div class="toolbar">
+      <div class="controls">
+        <label class="sr-only" for="search">搜索事件或回目</label>
+        <input type="search" id="search" placeholder="搜索事件或回目" autocomplete="off" maxlength="80" disabled>
+        <label class="sr-only" for="person">按参与人物高亮</label>
+        <select id="person" disabled><option value="">全部人物</option></select>
+        <label class="sr-only" for="chapter">跳到回目</label>
+        <select id="chapter" disabled><option value="">跳到回目</option></select>
+      </div>
+      <div class="controls" aria-label="视图工具">
+        <button type="button" id="prev" title="上一项" aria-label="上一项" disabled>‹</button>
+        <button type="button" id="next" title="下一项" aria-label="下一项" disabled>›</button>
+        <button type="button" id="zoom-out" aria-label="缩小" disabled>−</button>
+        <button type="button" id="zoom-in" aria-label="放大" disabled>＋</button>
+        <button type="button" id="fit" aria-pressed="false" disabled>全书</button>
+        <button type="button" id="fullscreen">全屏</button>
+      </div>
+    </div>
+    
+    <div class="workspace">
+      <div class="draw-area">
+        <div id="viewport" tabindex="0" aria-label="按回次排列的事件链" aria-describedby="usage">
+          <div id="event-graph" class="event-graph"></div><p id="loading" role="status">正在从 Neo4j 读取事件链…</p>
+        </div>
+        <p class="usage" id="usage">金色连线表示叙事顺序 · 拖动画布，滚轮缩放，点击事件查看原文</p>
+      </div>
+      <aside id="detail" aria-label="事件详情">
+        <h2 id="detail-title">事件详情</h2>
+        <p id="detail-meta"></p>
+        <div id="detail-body"><p>点击事件查看参与人物和原文。</p></div>
+      </aside>
+    </div>
+    <p id="unplaced" hidden></p>
+  </section>
+</main>
+</body>
+</html>

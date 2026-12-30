@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人工审查 · 四大名著知识图谱</title>
+<style>
+  :root { color-scheme:light; background:#f2efe7; color:#202c27; font:15px/1.65 "Microsoft YaHei UI",sans-serif;
+    --panel:#fffbf2; --line:#d9d9ca; --green:#245643; --muted:#5e6b62; --rubric:#873e31 }
+  * { box-sizing:border-box }
+  body { margin:0 }
+  main { max-width:1200px; margin:auto; padding:30px clamp(14px,4vw,40px) 48px }
+  header { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px;
+    border-top:3px solid var(--green); padding:17px 0 20px }
+  h1,h2,p { margin:0 }
+  h1 { font:700 clamp(29px,4vw,43px)/1.25 "Songti SC",SimSun,serif; letter-spacing:.05em }
+  h2 { font:700 23px/1.35 "Songti SC",SimSun,serif }
+  a { color:var(--green); text-underline-offset:3px }
+  .toolbar,.actions { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap }
+  .toolbar { margin-bottom:12px }
+  .fields { display:flex; align-items:center; flex-wrap:wrap; gap:8px }
+  button,select,textarea,input { font:inherit }
+  button,select,input,textarea { border:1px solid var(--line); border-radius:6px;
+    background:var(--panel); color:inherit; padding:6px 9px }
+  button { cursor:pointer }
+  button:hover:enabled { border-color:var(--green) }
+  button:disabled { opacity:.55; cursor:default }
+  :focus-visible { outline:2px solid #b66b38; outline-offset:2px }
+  #queue { width:100% }
+  .workbench { display:grid; grid-template-columns:minmax(220px, .42fr) minmax(0, 1fr); gap:12px }
+  .left,.right { background:var(--panel); border:1px solid var(--line); border-radius:8px; min-width:0 }
+  .left { padding:13px; align-self:start }
+  .right { padding:clamp(14px,2.7vw,25px) }
+  .left label,.remark { display:block; margin-bottom:4px; font-weight:600 }
+  .left nav { display:flex; justify-content:space-between; gap:7px; margin:8px 0 }
+  .left nav button { flex:1 }
+  #progress,#meta,#reason { color:var(--muted); font-size:13px }
+  #reason { margin:5px 0 15px }
+  .relation { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; margin:0 0 8px }
+  .rel { color:var(--green); font-weight:650; font-size:14px; overflow-wrap:anywhere }
+  blockquote { margin:4px 0 13px; padding:10px 14px; border-left:3px solid #668e7b;
+    background:#f0f1e7; white-space:pre-wrap; overflow-wrap:anywhere }
+  details { margin-bottom:16px }
+  details summary { cursor:pointer; color:var(--green) }
+  #context p { padding:6px 0; color:var(--muted); white-space:pre-wrap; overflow-wrap:anywhere }
+  #context p.main-quote { color:#202c27; background:#f0f1e7; padding:9px 12px }
+  mark { background:#efdaa0; color:#29251e }
+  textarea { width:100%; min-height:74px; resize:vertical; margin-bottom:9px }
+  .actions { justify-content:flex-start }
+  .approve { background:var(--green); color:white; border-color:var(--green); font-weight:650 }
+  .reject { color:var(--rubric); border-color:#ab7d70 }
+  #feedback { min-height:1.65em; color:var(--green); margin-top:9px }
+  #feedback.error { color:var(--rubric) }
+  [hidden] { display:none !important }
+  @media(max-width:670px) { .workbench { grid-template-columns:1fr } }
+  #lookup {margin-bottom:16px; padding:12px; background:var(--panel); border:1px solid var(--line); border-radius:8px}
+  #lookup summary,#sources summary {cursor:pointer;color:var(--green)}
+  #lookup .fields,#results details,#sources details {margin-top:10px}
+  #results,#audit-list {max-height:410px;overflow:auto;overflow-wrap:anywhere}
+  #results p,#sources p {margin:8px 0}
+  #lookup select,#lookup input {max-width:100%}
+</style>
+<script src="/review-ui.js?v=blind1" defer></script>
+</head>
+<body>
+<main>
+  <header><h1>人工审查</h1><a href="/account">我的账号</a><a href="/">返回知识图谱</a></header>
+  <details id="lookup">
+    <summary>全文人物索引与遗漏巡检</summary>
+    <p id="audit-info" aria-live="polite"></p>
+    <details><summary>查看待核查线索</summary><div id="audit-list"></div></details>
+    <form id="lookup-form" class="fields">
+      <input id="term" type="search" maxlength="64" placeholder="输入姓名或别名" aria-label="全文人名">
+      <button>查原文</button><select id="matches" aria-label="同名人物"></select>
+      <button type="button" id="back-page">上一页</button><button type="button" id="next-page">下一页</button>
+    </form>
+    <p id="hit-count" aria-live="polite"></p><div id="results"></div>
+  </details>
+  <div class="toolbar">
+    <div class="fields">
+      <label for="book">作品</label>
+      <select id="book"><option value="">全部作品</option><option value="HLM">红楼梦</option>
+        <option value="SANGUO">三国演义</option><option value="SHUIHU">水浒传</option><option value="XIYOU">西游记</option></select>
+      <label for="status">状态</label>
+      <select id="status"><option value="pending">待审</option><option value="approved">已通过</option>
+        <option value="rejected">已驳回</option><option value="">全部</option></select>
+      <label for="person">人物</label>
+      <input id="person" type="search" placeholder="输入人物姓名">
+      <select id="ai" aria-label="AI 复核意见"><option value="">全部复核状态</option><option value="all">AI 已双轮复核</option><option>建议通过</option><option>人工复核</option><option>建议驳回</option></select>
+      <select id="origin" aria-label="候选来源"><option value="">全部来源</option><option value="full">DeepSeek 全量抽取</option><option value="read">全书滑窗</option><option value="check">二次查漏</option><option value="patrol">全文巡检</option><option>跨章</option><option>跨段</option><option>单段</option></select>
+    </div>
+    <p id="totals" aria-live="polite">正在读取审查队列…</p>
+  </div>
+  <div class="workbench">
+    <aside class="left">
+      <label for="queue">候选关系</label>
+      <select id="queue" size="9" aria-label="候选关系"></select>
+      <nav aria-label="逐条审查">
+        <button id="prev" type="button">上一条</button>
+        <button id="next" type="button">下一条</button>
+      </nav>
+      <p id="progress"></p>
+    </aside>
+    <section class="right" aria-label="审查详情">
+      <p id="empty">选择一条候选关系查看原文。</p>
+      <article id="item" hidden>
+        <div class="relation"><h2 id="head"></h2><span class="rel" id="relationship"></span><h2 id="tail"></h2></div>
+        <p id="meta"></p><p id="reason"></p>
+        <details id="ai-panel" hidden open><summary id="ai-title"></summary><div id="ai-results"></div></details>
+        <blockquote id="quote"></blockquote>
+        <div id="sources"></div>
+        <details id="full-text"><summary>查看原段与上下文</summary><div id="context"></div></details>
+        <label class="remark" for="note">审查备注（选填）</label>
+        <textarea id="note" maxlength="500"></textarea>
+        <div class="actions" id="actions">
+          <button id="approve" class="approve" type="button">确认关系</button>
+          <button id="reject" class="reject" type="button">驳回关系</button>
+          <button id="skip" type="button">稍后审查</button>
+        </div>
+      </article>
+      <p id="feedback" role="status"></p>
+    </section>
+  </div>
+</main>
+</body>
+</html>

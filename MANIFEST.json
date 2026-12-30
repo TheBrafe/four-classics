@@ -1,0 +1,2846 @@
+{
+  "generated_at": "2026-11-17T17:16:41+08:00",
+  "source_site": "5000言（https://www.5000yan.com）",
+  "editions": {
+    "红楼梦": "通行本 120 回（程乙本系统）",
+    "三国演义": "毛宗岗批评本 120 回",
+    "水浒传": "120 回全本",
+    "西游记": "世德堂本系统 100 回"
+  },
+  "total_chars": 3109082,
+  "note": "原文属公版古籍。此处为网络通行本的数字化文本，已逐回核对回数与篇幅。正式研究引用前建议抽样与影印本对读。",
+  "books": [
+    {
+      "book": "红楼梦",
+      "source": "https://hongloumeng.5000yan.com/",
+      "edition": "通行本 120 回（程乙本系统）",
+      "chapters_expected": 120,
+      "chapters_fetched": 120,
+      "chars_no_ws": 871610,
+      "avg_chars_per_chapter": 7263,
+      "min_chapter": 4246,
+      "max_chapter": 11872,
+      "suspicious_short_chapters": [],
+      "status": "OK",
+      "annotations_removed": 0,
+      "merged_file": "E:\\四大名著知识图谱\\合并\\红楼梦.txt",
+      "merged_sha256": "8c3d29e60e9878ebeeeb053f140454d6266c1c301bae8636d6b27da5531cc522",
+      "chapters": [
+        {
+          "no": 1,
+          "file": "第001回.txt",
+          "chars": 7853,
+          "sha256": "495efc87b84b9dd76f7d88d29b5d045c3aaa215e1f1370f648efc00bbade04c0"
+        },
+        {
+          "no": 2,
+          "file": "第002回.txt",
+          "chars": 6020,
+          "sha256": "64c19e947aa6482711bbfcb418a878ff743915ae0ab05c27880b87621dce9711"
+        },
+        {
+          "no": 3,
+          "file": "第003回.txt",
+          "chars": 8530,
+          "sha256": "8be744d8cf729284f43827cb98307cb8f32b199ffc9a255cabd8e7f0527f8cd5"
+        },
+        {
+          "no": 4,
+          "file": "第004回.txt",
+          "chars": 6012,
+          "sha256": "9ec3c5bbb49feeab1a3f0ac70902e27e1f349e93b9d1bad5a00a3d52e6fe5580"
+        },
+        {
+          "no": 5,
+          "file": "第005回.txt",
+          "chars": 7480,
+          "sha256": "1f74fb0f2fad4708dace2148846253aad00c69b2b0f571d0d6e851fb8f6af873"
+        },
+        {
+          "no": 6,
+          "file": "第006回.txt",
+          "chars": 7386,
+          "sha256": "f2b1c1630bc234e489189ca33993568c31e21f0238075fba4088657ce713ad06"
+        },
+        {
+          "no": 7,
+          "file": "第007回.txt",
+          "chars": 7385,
+          "sha256": "00885b69f7366356522f35d03280c05c0be34842a3fb7b8e021de7da28989029"
+        },
+        {
+          "no": 8,
+          "file": "第008回.txt",
+          "chars": 6614,
+          "sha256": "2a8ec2120cd662ddc8efe6a7535c72550c913a3dff2d25b2a45a8daccc71c64b"
+        },
+        {
+          "no": 9,
+          "file": "第009回.txt",
+          "chars": 5669,
+          "sha256": "bf7172d0014ca8d4aa5df29c62deb009859a853de4712dd09e928e42e90d2087"
+        },
+        {
+          "no": 10,
+          "file": "第010回.txt",
+          "chars": 5079,
+          "sha256": "626da1012601c7757ebab8182419b28dfc4bd4f67bd54211f104cfe0ef3055fa"
+        },
+        {
+          "no": 11,
+          "file": "第011回.txt",
+          "chars": 5842,
+          "sha256": "35caa384dcd0106c2499062e7cf6e2121df14c0e0623f4c953c30cb9833d3a7d"
+        },
+        {
+          "no": 12,
+          "file": "第012回.txt",
+          "chars": 4246,
+          "sha256": "770241f72f93e6147b3fa6f9512824627799952207fd4e4c45cde806aaccb216"
+        },
+        {
+          "no": 13,
+          "file": "第013回.txt",
+          "chars": 5136,
+          "sha256": "a13792c42fd846c0cd8b9a22ed7d98244f18d767a208c96ddac589f624054a15"
+        },
+        {
+          "no": 14,
+          "file": "第014回.txt",
+          "chars": 5554,
+          "sha256": "5a2c67c4c16fa5a73cc974ba49531ea578df7a3168f94c6860f247e8cdeb22e7"
+        },
+        {
+          "no": 15,
+          "file": "第015回.txt",
+          "chars": 5026,
+          "sha256": "1ec9482d82b1c2d7c0f7f9e11fc4ef7ac41d840eb6d96ee5c7d1cc5ae44c7f62"
+        },
+        {
+          "no": 16,
+          "file": "第016回.txt",
+          "chars": 7517,
+          "sha256": "cbe102758842be165e89d608fecb8d459ff382f42bd0dc3d4dfae35a85b1365f"
+        },
+        {
+          "no": 17,
+          "file": "第017回.txt",
+          "chars": 7747,
+          "sha256": "c03bc842ed039c939b5be1274f087c6e72d2c708fe9722b8c7014b4c1d2052ac"
+        },
+        {
+          "no": 18,
+          "file": "第018回.txt",
+          "chars": 8404,
+          "sha256": "73b7880c6f45b00be42f0ef03624cd72f5b1bce2b4d05a6150a44eca02d19755"
+        },
+        {
+          "no": 19,
+          "file": "第019回.txt",
+          "chars": 9137,
+          "sha256": "54554b96f48b528e7e52164d852c6754d2db1bb934131df277ee6ed0b411ad54"
+        },
+        {
+          "no": 20,
+          "file": "第020回.txt",
+          "chars": 5277,
+          "sha256": "a4d0633c2ca00a265d0ab8327a7f1e0df4b1c7cacb62008110fa09742c6fa7f1"
+        },
+        {
+          "no": 21,
+          "file": "第021回.txt",
+          "chars": 6007,
+          "sha256": "14b2fe1ea42b7851235bf4043374b3f7ba3895614ec5f7634a388ee5eb518c69"
+        },
+        {
+          "no": 22,
+          "file": "第022回.txt",
+          "chars": 6965,
+          "sha256": "f25f6c0e97a08a3e845c9638bcb3f701f497ad5beceff54f3f5fc7e9e819595e"
+        },
+        {
+          "no": 23,
+          "file": "第023回.txt",
+          "chars": 5397,
+          "sha256": "a0378d2b734d8c0c1a94c6f573ae61fcf218bdb73573f3933d4405bfc242c7dd"
+        },
+        {
+          "no": 24,
+          "file": "第024回.txt",
+          "chars": 8531,
+          "sha256": "e50853bd7874b0ca3795827c33ef8677eb55341c44825620140c90f25dfeaf04"
+        },
+        {
+          "no": 25,
+          "file": "第025回.txt",
+          "chars": 7539,
+          "sha256": "f7c0c4db464a89266c3261a6be2336300731e960df57c7e49723ef7f9fa757a6"
+        },
+        {
+          "no": 26,
+          "file": "第026回.txt",
+          "chars": 7242,
+          "sha256": "00e8bd419d8b08bd876235ee9e2780cd391d804458fa93c8c438e63071f1f46c"
+        },
+        {
+          "no": 27,
+          "file": "第027回.txt",
+          "chars": 6283,
+          "sha256": "433ea8cbe0218bc114269893e8ebfd617251c1c06cefcdb12659323a5e2895d5"
+        },
+        {
+          "no": 28,
+          "file": "第028回.txt",
+          "chars": 9456,
+          "sha256": "d4507020797933052e057a9f33c65fcfac8bcd1dbd47203f2623e1c93f497240"
+        },
+        {
+          "no": 29,
+          "file": "第029回.txt",
+          "chars": 8588,
+          "sha256": "edc597db38b291e4a57065007777776c864e266890ef473b51ab387cba72fd59"
+        },
+        {
+          "no": 30,
+          "file": "第030回.txt",
+          "chars": 5778,
+          "sha256": "f349d1ed4e4a6cd7ab7180fe49c0deb5100317afde049f3de4233fa7121019a7"
+        },
+        {
+          "no": 31,
+          "file": "第031回.txt",
+          "chars": 7214,
+          "sha256": "459fa4e691489ce9e80251bed60caa40de25b8196aa64dd8a86a82e59b1292aa"
+        },
+        {
+          "no": 32,
+          "file": "第032回.txt",
+          "chars": 5844,
+          "sha256": "99a734891fe871a70d95fcba64edef0afdb2de3c025d501458c57b0de1cc24a1"
+        },
+        {
+          "no": 33,
+          "file": "第033回.txt",
+          "chars": 4851,
+          "sha256": "aa73a1821fd995181a547c941a47f4757c07000560cd5c8ad555e814ccc1567e"
+        },
+        {
+          "no": 34,
+          "file": "第034回.txt",
+          "chars": 7322,
+          "sha256": "5622f27f839dd5e7808c1e26a06d5ba990b816851b34dd27bad1083c21d40515"
+        },
+        {
+          "no": 35,
+          "file": "第035回.txt",
+          "chars": 7937,
+          "sha256": "5b63210b749fb65ecc3d4d2c495813422fe06a2ec610543c09a9b665fd333868"
+        },
+        {
+          "no": 36,
+          "file": "第036回.txt",
+          "chars": 6741,
+          "sha256": "7203bf12cfd4382cbd268a0122ddf6d47dc3b0a4210074f14b55eba04ca36325"
+        },
+        {
+          "no": 37,
+          "file": "第037回.txt",
+          "chars": 9103,
+          "sha256": "d9be656825689b1c97b28a060a43f38bf84da32e6a5b444caf113ea3889c8297"
+        },
+        {
+          "no": 38,
+          "file": "第038回.txt",
+          "chars": 5521,
+          "sha256": "6088e615d4fe6a1d44abda13557834b6263b98496b23fc3ac00528676afd3f76"
+        },
+        {
+          "no": 39,
+          "file": "第039回.txt",
+          "chars": 6280,
+          "sha256": "412ce04559f980b65ba9ecab4bddf9efbe78b9f1a59e40b7b0411fdf0c7ce641"
+        },
+        {
+          "no": 40,
+          "file": "第040回.txt",
+          "chars": 9401,
+          "sha256": "31da361fd1a7302508c064b3c413756da6a2fecd9553cb1de5d0e84615c2dfb5"
+        },
+        {
+          "no": 41,
+          "file": "第041回.txt",
+          "chars": 6484,
+          "sha256": "2c68088c062a4d9c5feecd376c38003657136c4c0cf554961b730cb86f1d4a64"
+        },
+        {
+          "no": 42,
+          "file": "第042回.txt",
+          "chars": 7579,
+          "sha256": "7dca44965838a3840001fab6effa92dfbf8863701e041ee27aca5e3b32983078"
+        },
+        {
+          "no": 43,
+          "file": "第043回.txt",
+          "chars": 6647,
+          "sha256": "6adc643245b2ecf6fb84f3d672e0cf31000fc07973f9ece2ff5698a4a1adc06a"
+        },
+        {
+          "no": 44,
+          "file": "第044回.txt",
+          "chars": 6698,
+          "sha256": "97fc3d435d6ff38e6b388b90c39a66f865d627f15254df244d34688b5eb22f1c"
+        },
+        {
+          "no": 45,
+          "file": "第045回.txt",
+          "chars": 7745,
+          "sha256": "cbda5408548987059d031ed9f0b907fe8c7325788191e8304eb1b1a4d84f684a"
+        },
+        {
+          "no": 46,
+          "file": "第046回.txt",
+          "chars": 8249,
+          "sha256": "a497ab6833915b39921fdafe8dd00ffcb52cb86dec293f3bbbc6f6efa8f65db8"
+        },
+        {
+          "no": 47,
+          "file": "第047回.txt",
+          "chars": 7311,
+          "sha256": "7e8e7536433de4d4990bf83abe663d0037e96d7036e363cf82ba2bf4c3317a97"
+        },
+        {
+          "no": 48,
+          "file": "第048回.txt",
+          "chars": 6678,
+          "sha256": "238d21d19fc7bf68d1f76d52f4b6410cd65293e856dcc7b7164959de524faa41"
+        },
+        {
+          "no": 49,
+          "file": "第049回.txt",
+          "chars": 7355,
+          "sha256": "8a54bae99726047d683c6201ad0ad72bcf4db052d2a536cf50a4db7f96d72ebf"
+        },
+        {
+          "no": 50,
+          "file": "第050回.txt",
+          "chars": 6887,
+          "sha256": "c358ec7cda8e66c4151b49b201f292a8c1bf44a46455bc74e8944bbfb501186e"
+        },
+        {
+          "no": 51,
+          "file": "第051回.txt",
+          "chars": 6884,
+          "sha256": "aeb3291ed793fa56a38d3caaf7b0ad803d4afc36aa4e5bb1085a7b9402545b97"
+        },
+        {
+          "no": 52,
+          "file": "第052回.txt",
+          "chars": 7798,
+          "sha256": "50d13756a29f1e20ceff156099d5efeddc7c1316439edca4c3490a8312751a0a"
+        },
+        {
+          "no": 53,
+          "file": "第053回.txt",
+          "chars": 8173,
+          "sha256": "a0e6e3b080636f9f6194a404a8a1030f6e392ff27b1d7782485a70a026bb33e4"
+        },
+        {
+          "no": 54,
+          "file": "第054回.txt",
+          "chars": 8827,
+          "sha256": "2acf200d312c019be000d0a6f940f4b0501ee5aec5da47eb9cb08f1c8f591f9c"
+        },
+        {
+          "no": 55,
+          "file": "第055回.txt",
+          "chars": 8129,
+          "sha256": "902d6419602fc5d51fef7abd1288366b604c5c6e011d9ec6f7f19256c9102500"
+        },
+        {
+          "no": 56,
+          "file": "第056回.txt",
+          "chars": 8768,
+          "sha256": "7517660928985cf25c9929878596d62a181ebb6e52636586418bd40934a793d4"
+        },
+        {
+          "no": 57,
+          "file": "第057回.txt",
+          "chars": 11251,
+          "sha256": "42f0bb2b8f92d48790db1099070f5d4175fcb79f5e72ea2f321e9e3d30beb9f6"
+        },
+        {
+          "no": 58,
+          "file": "第058回.txt",
+          "chars": 7026,
+          "sha256": "6f8b6b8ddaa206c6efde94f9362418427e17d4ad4b18b148c55c9fff47200b16"
+        },
+        {
+          "no": 59,
+          "file": "第059回.txt",
+          "chars": 5022,
+          "sha256": "4e3eb555de22cf0600fdbbc3ba1b8a4c75dd132268906987aeb8c9c09591fb9d"
+        },
+        {
+          "no": 60,
+          "file": "第060回.txt",
+          "chars": 7516,
+          "sha256": "9880fbe8bf513bd1ba80aafe9a03fd8530112d4daa4c9eacebab0857d96dba34"
+        },
+        {
+          "no": 61,
+          "file": "第061回.txt",
+          "chars": 6625,
+          "sha256": "f84d93dbef548dfafb130bea75c7c1bf9729e62f6602e53133e859b910ac94a7"
+        },
+        {
+          "no": 62,
+          "file": "第062回.txt",
+          "chars": 11872,
+          "sha256": "5f508d2b21572e6cfe073561b72446028fb284b10fb6363bf04cd4baa8e26a05"
+        },
+        {
+          "no": 63,
+          "file": "第063回.txt",
+          "chars": 11243,
+          "sha256": "bea1cc8c26182e331c870a06daaa24bd871cc5677ad332a37c3c254136c71729"
+        },
+        {
+          "no": 64,
+          "file": "第064回.txt",
+          "chars": 9794,
+          "sha256": "a5823d5e925179191abca634d3a107e16ada31b594a97cd83399ed1dff258818"
+        },
+        {
+          "no": 65,
+          "file": "第065回.txt",
+          "chars": 6914,
+          "sha256": "2efceea006c8204299569f1225182d95ef637c40d1ca89a12ea9a3588c8af40a"
+        },
+        {
+          "no": 66,
+          "file": "第066回.txt",
+          "chars": 5109,
+          "sha256": "368a56e8de0014a5ddc5bf3731f2fd660ff903a755b26030ef3df784c18ecaf9"
+        },
+        {
+          "no": 67,
+          "file": "第067回.txt",
+          "chars": 9360,
+          "sha256": "04a2cb712cb975231bbcee0bc526fdbeacc44650ead533989971f26ad6df9888"
+        },
+        {
+          "no": 68,
+          "file": "第068回.txt",
+          "chars": 7476,
+          "sha256": "d4b1126f4f94519bf7f59910eefa7b94ede784c8b55b26d52b7a12a4f342545a"
+        },
+        {
+          "no": 69,
+          "file": "第069回.txt",
+          "chars": 7219,
+          "sha256": "f910fe4d1095fcc135b64eb5f35d7449ca1033a77815d04a6da0b9fd41400455"
+        },
+        {
+          "no": 70,
+          "file": "第070回.txt",
+          "chars": 6380,
+          "sha256": "01c33da6c7fa30ad2a702b4cfe32d717e3d45edf47f256a12d841e6bbf769f38"
+        },
+        {
+          "no": 71,
+          "file": "第071回.txt",
+          "chars": 9076,
+          "sha256": "aef30f1d16ff9c451fcc0018a85a4c18170e35bc51d4bc363c2ce7946f40fc8d"
+        },
+        {
+          "no": 72,
+          "file": "第072回.txt",
+          "chars": 7559,
+          "sha256": "c1fd9762478691b7d9d5d6736f6200df4fa6350d0b8e9abe5301ec9dfdf5abea"
+        },
+        {
+          "no": 73,
+          "file": "第073回.txt",
+          "chars": 7509,
+          "sha256": "243a5dfc6a6cb85ade029b34c24eb33a0c4c46168f4d919ccce2200617b765b4"
+        },
+        {
+          "no": 74,
+          "file": "第074回.txt",
+          "chars": 11070,
+          "sha256": "8a7851525f842cdd9a8dfb6940bc39a61e19feea410eadf19cde152f681312c8"
+        },
+        {
+          "no": 75,
+          "file": "第075回.txt",
+          "chars": 9631,
+          "sha256": "819eac2fccd992c04eec02fa0cca2d74b7ffe504ee84ebe13ceb7bd9272d808f"
+        },
+        {
+          "no": 76,
+          "file": "第076回.txt",
+          "chars": 7487,
+          "sha256": "21f214968d34c5db9d8b12aec15eb20a64ee230ea479f91849dfce48a1f5354f"
+        },
+        {
+          "no": 77,
+          "file": "第077回.txt",
+          "chars": 10696,
+          "sha256": "3a911e346d0912a13855f37f2af8a5b47dcfea49c245d8217d7750dc6bc61b2b"
+        },
+        {
+          "no": 78,
+          "file": "第078回.txt",
+          "chars": 10761,
+          "sha256": "f9954ce1846f8d29719c5b554d6f869cdcbe54698d827fb9003cb42d9a42f591"
+        },
+        {
+          "no": 79,
+          "file": "第079回.txt",
+          "chars": 4816,
+          "sha256": "8b7c0b594c272598676534750c2f4889a0c4dfd1315b3cf985ee0005484f25ef"
+        },
+        {
+          "no": 80,
+          "file": "第080回.txt",
+          "chars": 6892,
+          "sha256": "1ac038da9ca138dae2cf9220af0a313949b7e1bf893ec205093f3a2572432a8f"
+        },
+        {
+          "no": 81,
+          "file": "第081回.txt",
+          "chars": 6857,
+          "sha256": "9f9629d514470ae40cec4987b857282d01be3cacc76d5d45e2990ee9025ffca1"
+        },
+        {
+          "no": 82,
+          "file": "第082回.txt",
+          "chars": 8423,
+          "sha256": "5f5d1e035912e8deb879d6a471d1a1b81546331bcffe875f1c24b5579d1a148a"
+        },
+        {
+          "no": 83,
+          "file": "第083回.txt",
+          "chars": 8113,
+          "sha256": "6e0fe798109b935bcf6ca64fb72353f7cfbd4318ecd935d5e4236e8d06c1d482"
+        },
+        {
+          "no": 84,
+          "file": "第084回.txt",
+          "chars": 7674,
+          "sha256": "193081e585ed84428c0944297abafcf53385fe2685aa5cbec7e22c7fe109a6b8"
+        },
+        {
+          "no": 85,
+          "file": "第085回.txt",
+          "chars": 8007,
+          "sha256": "0f43f893e9d5b2bfb995a197cfd6c5eefcb7fc5615ba196fd504d26d7fa0bbfe"
+        },
+        {
+          "no": 86,
+          "file": "第086回.txt",
+          "chars": 6691,
+          "sha256": "6c919cf9082ea5e87c4078262f56bfc1f5b5b45b1d50396e2a5c04490e496305"
+        },
+        {
+          "no": 87,
+          "file": "第087回.txt",
+          "chars": 6629,
+          "sha256": "a343f37721593b6501a4c0c4add29ba1b88413ff948c43faf6e7b1cfc491c859"
+        },
+        {
+          "no": 88,
+          "file": "第088回.txt",
+          "chars": 6691,
+          "sha256": "cbfb980a63b7afbceb1d7b9efe1a9ef86285f8922ef5eacbf5a2c9ac8e8444f6"
+        },
+        {
+          "no": 89,
+          "file": "第089回.txt",
+          "chars": 6076,
+          "sha256": "d92974ef9d39e9ce2409661c248c3dff0067be1157ee5f9c93b61532b5df2092"
+        },
+        {
+          "no": 90,
+          "file": "第090回.txt",
+          "chars": 6201,
+          "sha256": "322e0c5566194d960d132b1f368aa39aef7d16577bfde4ad08246ea96a8d7380"
+        },
+        {
+          "no": 91,
+          "file": "第091回.txt",
+          "chars": 5414,
+          "sha256": "dd21bfdc3def65efccd66e0611a08fca1fac8b8a85e7d7d7f442d675d44e19ab"
+        },
+        {
+          "no": 92,
+          "file": "第092回.txt",
+          "chars": 7088,
+          "sha256": "e29e93cca2673117c5d060529e158fc535b23e4baa65394592d6e2ee3b3ab218"
+        },
+        {
+          "no": 93,
+          "file": "第093回.txt",
+          "chars": 6512,
+          "sha256": "b7ce1266c2471dda60dbf0f02ce879f503c5a90d67032cf0d340a6bad1c1c632"
+        },
+        {
+          "no": 94,
+          "file": "第094回.txt",
+          "chars": 8265,
+          "sha256": "3ea6809004bf091b28c387df1962a702658e9bdeb80a92d010c16df0b36886b8"
+        },
+        {
+          "no": 95,
+          "file": "第095回.txt",
+          "chars": 6637,
+          "sha256": "a5c0265d069aec2a8808fd799ddf502ad460f27edf250afed3601024a5b21fdc"
+        },
+        {
+          "no": 96,
+          "file": "第096回.txt",
+          "chars": 6765,
+          "sha256": "8658fdf52de90fa3a6f7354cc57885becef14e406ae8cbc5bb1d9ab6a4413c6e"
+        },
+        {
+          "no": 97,
+          "file": "第097回.txt",
+          "chars": 9918,
+          "sha256": "fc5959ecc7a7afeb5d683861e2df82b365a28709cc2218d600f21dfb7a940e91"
+        },
+        {
+          "no": 98,
+          "file": "第098回.txt",
+          "chars": 5915,
+          "sha256": "80e988105b4c48e027eef752c6851c281fa65111386d81aefd246207f14e6a57"
+        },
+        {
+          "no": 99,
+          "file": "第099回.txt",
+          "chars": 6028,
+          "sha256": "2533899d111f31dfb048b3a9304e5fdabac07b9eafd8c1f496a0f34297654002"
+        },
+        {
+          "no": 100,
+          "file": "第100回.txt",
+          "chars": 5651,
+          "sha256": "a741a0c67aac8a12df9adcf01fb96a39f634f26f4c0a7c64494fcd4dbd93ede8"
+        },
+        {
+          "no": 101,
+          "file": "第101回.txt",
+          "chars": 7971,
+          "sha256": "1149673de875e6febd6945c462565303e95078b468ab8c01527061ce9a86444e"
+        },
+        {
+          "no": 102,
+          "file": "第102回.txt",
+          "chars": 4953,
+          "sha256": "fd92e6cc5303a244b705902389d9116b571ed98d78ede7f7b0ab25ba800d331b"
+        },
+        {
+          "no": 103,
+          "file": "第103回.txt",
+          "chars": 6922,
+          "sha256": "3124d5fe925c255bc145e96e38488e0dcf53dee3e26a77ec67cc4867ce0f3d9c"
+        },
+        {
+          "no": 104,
+          "file": "第104回.txt",
+          "chars": 6254,
+          "sha256": "6501e0b3476d6c2bf0dabf8b703119cb75cb9139fdbced12ff512d2a3319fe06"
+        },
+        {
+          "no": 105,
+          "file": "第105回.txt",
+          "chars": 5431,
+          "sha256": "7906354cb1380dae095c3892d2dbd8a7afc3967ed9cfb5778eb97b88a3e08493"
+        },
+        {
+          "no": 106,
+          "file": "第106回.txt",
+          "chars": 5775,
+          "sha256": "5fd96460bc3ed3323415f55ae273c34a97dcf48fec71491b2f40f61d3db87448"
+        },
+        {
+          "no": 107,
+          "file": "第107回.txt",
+          "chars": 6286,
+          "sha256": "9bfef1fa389a4a432571212da39576c11174537ce41d025587170cc2cfa462dc"
+        },
+        {
+          "no": 108,
+          "file": "第108回.txt",
+          "chars": 7108,
+          "sha256": "d8eddf8213b0c856b89e3da2a52f3a2ed221343d2fbf9b75e03f3bc62f264993"
+        },
+        {
+          "no": 109,
+          "file": "第109回.txt",
+          "chars": 9150,
+          "sha256": "8e5e1579bf91752cdbde99b9794dbba6eb22de4442e0cacfe300187161d6f0bd"
+        },
+        {
+          "no": 110,
+          "file": "第110回.txt",
+          "chars": 6766,
+          "sha256": "2b83f9742563d4281abae748304dee4f3cf80aca696742a5fef33ab84450efb6"
+        },
+        {
+          "no": 111,
+          "file": "第111回.txt",
+          "chars": 7344,
+          "sha256": "acec85173746c98d099d12f32bc9945417a2f3d237bcae522a49d2494b0c2d4b"
+        },
+        {
+          "no": 112,
+          "file": "第112回.txt",
+          "chars": 7030,
+          "sha256": "7cac1fed518f2907d9ba40f2e10c28262e0cd4df8e70ddd871622077e7d19da3"
+        },
+        {
+          "no": 113,
+          "file": "第113回.txt",
+          "chars": 7006,
+          "sha256": "27d34e7667ce98f2f4ea7599da71ec3025cd7bfbcf54ccf74f7e9437b1ce4568"
+        },
+        {
+          "no": 114,
+          "file": "第114回.txt",
+          "chars": 4991,
+          "sha256": "f5852740525576b3f7eaed4f6e16c12c5b7a0e002f1c288c76390e63faaf0bc1"
+        },
+        {
+          "no": 115,
+          "file": "第115回.txt",
+          "chars": 6987,
+          "sha256": "94be42b462ad7b2171aadefc7584f70b1c629a7dadd2e536c5982551c51c21d0"
+        },
+        {
+          "no": 116,
+          "file": "第116回.txt",
+          "chars": 6888,
+          "sha256": "461b0723cd85d2349c26064c31b7a93f81970bc6d42c6d1893a1cfa816d3fba7"
+        },
+        {
+          "no": 117,
+          "file": "第117回.txt",
+          "chars": 7728,
+          "sha256": "4ec8cfff2b0613ff2a5b37f337262e8ac8c499f6e4f7fb911d277484794463af"
+        },
+        {
+          "no": 118,
+          "file": "第118回.txt",
+          "chars": 7617,
+          "sha256": "81c2b3565ebeecb4ed7008af04c7f7074b5564864375c7277b867a311998be38"
+        },
+        {
+          "no": 119,
+          "file": "第119回.txt",
+          "chars": 9585,
+          "sha256": "a10fb5bec313e7c5fb7803a8e927984e79653947080539be14cfa7d06423ded5"
+        },
+        {
+          "no": 120,
+          "file": "第120回.txt",
+          "chars": 7833,
+          "sha256": "496c326587761dd76c31d1c89f6f32b680f6475810da6981ef3b59d79d7e44ed"
+        }
+      ]
+    },
+    {
+      "book": "三国演义",
+      "source": "https://sanguo.5000yan.com/",
+      "edition": "毛宗岗批评本 120 回",
+      "chapters_expected": 120,
+      "chapters_fetched": 120,
+      "chars_no_ws": 592544,
+      "avg_chars_per_chapter": 4937,
+      "min_chapter": 2779,
+      "max_chapter": 7296,
+      "suspicious_short_chapters": [],
+      "status": "OK",
+      "annotations_removed": 0,
+      "merged_file": "E:\\四大名著知识图谱\\合并\\三国演义.txt",
+      "merged_sha256": "e87883ff26076fb95acdd0d2cdcb9c0c5bc2bd2754c5eb3b6de3e5b157b1164c",
+      "chapters": [
+        {
+          "no": 1,
+          "file": "第001回.txt",
+          "chars": 4718,
+          "sha256": "0acd3f0f70c76a865c5c8c1ca61c77250fe82c045cf638d84f7c26322dcb192d"
+        },
+        {
+          "no": 2,
+          "file": "第002回.txt",
+          "chars": 5758,
+          "sha256": "357b844d583307b3695ac3168aeefaaa51bf6c1fff33be17278643fd673350ca"
+        },
+        {
+          "no": 3,
+          "file": "第003回.txt",
+          "chars": 4964,
+          "sha256": "54d43243fed662c7eae494edffdd261691ce3aae49846bc6e2401ed9f94b781c"
+        },
+        {
+          "no": 4,
+          "file": "第004回.txt",
+          "chars": 4100,
+          "sha256": "43b7d45f22ea14be73a721c8aedae8263dbeedd2aba0c434cb9703f78de96588"
+        },
+        {
+          "no": 5,
+          "file": "第005回.txt",
+          "chars": 5598,
+          "sha256": "0403fe6d14611d7f1b80ea22339d55c436442a9ab81bd1610f1a1ba8633b40f7"
+        },
+        {
+          "no": 6,
+          "file": "第006回.txt",
+          "chars": 4139,
+          "sha256": "add67c6bbe0b86beab0f84676c13cbf69c3422a504ea8d683a8852351e01cdf8"
+        },
+        {
+          "no": 7,
+          "file": "第007回.txt",
+          "chars": 4597,
+          "sha256": "968fd83b7b85a32bbdc7ca0a633fb295c7d202962646d386b3d649ce6036ee6b"
+        },
+        {
+          "no": 8,
+          "file": "第008回.txt",
+          "chars": 4211,
+          "sha256": "9f27a1165523ed6064dc3fa83d4c11b22b294003cb6470c290ad1695f95efcf5"
+        },
+        {
+          "no": 9,
+          "file": "第009回.txt",
+          "chars": 5309,
+          "sha256": "390bfd92ed9da783e7ccc5b21bce3412dec1d9c2337b9eb928030af1240ebb20"
+        },
+        {
+          "no": 10,
+          "file": "第010回.txt",
+          "chars": 4194,
+          "sha256": "c1d96f131362d1be22d24df2366dd1abb8b8c9b1b10685404afd97193c4d6130"
+        },
+        {
+          "no": 11,
+          "file": "第011回.txt",
+          "chars": 5755,
+          "sha256": "3c674701cc08251119a9b9c080f07bdb2342138ff055bf8a5f9c66338ac0093b"
+        },
+        {
+          "no": 12,
+          "file": "第012回.txt",
+          "chars": 4538,
+          "sha256": "025334f9383089aa2315b9465e40525568cc2f62485c5e6e0f8b2ebb2d5be116"
+        },
+        {
+          "no": 13,
+          "file": "第013回.txt",
+          "chars": 5926,
+          "sha256": "ea00797766c44fc9e7b33c1b9fbb54d26c3e70b8b4987e889b9eb5c918a69343"
+        },
+        {
+          "no": 14,
+          "file": "第014回.txt",
+          "chars": 6270,
+          "sha256": "9ef1427eebfcd8b9f1d64c98bffd029c65414f233d5a0dc748514a9f614b78f3"
+        },
+        {
+          "no": 15,
+          "file": "第015回.txt",
+          "chars": 7171,
+          "sha256": "4a4d5261175ea4d7595eb822ff42414bffc90e0547ae946c4fa53ebad3b3218f"
+        },
+        {
+          "no": 16,
+          "file": "第016回.txt",
+          "chars": 6680,
+          "sha256": "f2c59e011f7ebb3c83f32020ff51e115381247e8ec9216d4905c9fe8ac086e2f"
+        },
+        {
+          "no": 17,
+          "file": "第017回.txt",
+          "chars": 4327,
+          "sha256": "a03535e02c886617127b7b02eefc3b249db434b9010d6110e480d59f7bd4860d"
+        },
+        {
+          "no": 18,
+          "file": "第018回.txt",
+          "chars": 3771,
+          "sha256": "2118ab6888b7c050fcd4df5bd257b3a0fb8d9fdabcefaed7903620cb1926ee5f"
+        },
+        {
+          "no": 19,
+          "file": "第019回.txt",
+          "chars": 6431,
+          "sha256": "9b73acd5f4e0a0a3dbd646526a1683967d92808028179fcca712f70e9bf19d69"
+        },
+        {
+          "no": 20,
+          "file": "第020回.txt",
+          "chars": 4507,
+          "sha256": "ac36632848da2e87e5dc027a3fc822f3922c2ea4b6afbb7277133edb432e4a59"
+        },
+        {
+          "no": 21,
+          "file": "第021回.txt",
+          "chars": 4737,
+          "sha256": "65cd7e626eb0143430fe4faa2746858bc74fa91270dc958f11fc7ef28f11f998"
+        },
+        {
+          "no": 22,
+          "file": "第022回.txt",
+          "chars": 5411,
+          "sha256": "6f365e898e67948e6e234b7fce55292f5d36bbadac33e43870dfed845bd7522b"
+        },
+        {
+          "no": 23,
+          "file": "第023回.txt",
+          "chars": 5654,
+          "sha256": "0a05d5f0b8c9e222447d17cca64c46c3f0fb320a40b90bfdc9931faa79c6dae0"
+        },
+        {
+          "no": 24,
+          "file": "第024回.txt",
+          "chars": 2779,
+          "sha256": "16b4e3b7512910a6b6d68116198247c68de3dc9ffd5f27c42fe105a64a53caa5"
+        },
+        {
+          "no": 25,
+          "file": "第025回.txt",
+          "chars": 4996,
+          "sha256": "0bee5774773984fc8ef9497fb91b13ac5dbba7724e5779a339d5e67f3d3f4f5b"
+        },
+        {
+          "no": 26,
+          "file": "第026回.txt",
+          "chars": 4103,
+          "sha256": "131274202c3ba1a386c10eaefeaf56924f6e85d09b0fc15f606489f8fdf4baec"
+        },
+        {
+          "no": 27,
+          "file": "第027回.txt",
+          "chars": 5106,
+          "sha256": "d5ae86c0190eff9c287924bd36c0578a00a86e08473cf56bfc4c2c08c80d06d1"
+        },
+        {
+          "no": 28,
+          "file": "第028回.txt",
+          "chars": 6003,
+          "sha256": "bbd77dddaf99694911cba19c987c14fddc9854d7127f66f752323812a3c5fdc3"
+        },
+        {
+          "no": 29,
+          "file": "第029回.txt",
+          "chars": 4982,
+          "sha256": "46430496d0330e530fb91c4380c6f8d68e4f505d782b74a430eb238c9b051700"
+        },
+        {
+          "no": 30,
+          "file": "第030回.txt",
+          "chars": 5762,
+          "sha256": "274f5c1fd2146ab734fa236afff71c68b3d5c263528f8fea880e459a8d17c8dd"
+        },
+        {
+          "no": 31,
+          "file": "第031回.txt",
+          "chars": 4745,
+          "sha256": "51bb39219dc7ca47a48847df28d453ff05ebb62724d0d5106e526c28d417d92b"
+        },
+        {
+          "no": 32,
+          "file": "第032回.txt",
+          "chars": 5532,
+          "sha256": "f0f4bcfb17ced7f8ed03674f72b5788d2e4ddb423cc7922ea4b4db381eec0367"
+        },
+        {
+          "no": 33,
+          "file": "第033回.txt",
+          "chars": 5106,
+          "sha256": "50474edbe32509a7e8311083b9700e2835faea7354c0649ad1021b580057e502"
+        },
+        {
+          "no": 34,
+          "file": "第034回.txt",
+          "chars": 4323,
+          "sha256": "6e3641c57f8b294c3eecbe767ff89fe927b417d615cf6bb7fa811f11ccd05424"
+        },
+        {
+          "no": 35,
+          "file": "第035回.txt",
+          "chars": 3806,
+          "sha256": "950849c860bb724a1ea5553b04c9a3acf830033d1347eef0f369a119739caadf"
+        },
+        {
+          "no": 36,
+          "file": "第036回.txt",
+          "chars": 4178,
+          "sha256": "bc2857b8a455eb7eafc055e7be7c0ebb27f19501ea4f1cc67ab3b077fa82c90c"
+        },
+        {
+          "no": 37,
+          "file": "第037回.txt",
+          "chars": 4731,
+          "sha256": "5d5520b309eb0d00a75eba3348f1e81a36703d91564b3ce6045d551c25e80d3e"
+        },
+        {
+          "no": 38,
+          "file": "第038回.txt",
+          "chars": 4988,
+          "sha256": "8366a4d23244317f5c67cfa982ec1ddd66053d042beef4cd0f5645a4ed4cb220"
+        },
+        {
+          "no": 39,
+          "file": "第039回.txt",
+          "chars": 4759,
+          "sha256": "32311ab1fa20d535a24988e9015680cf3b35113b05bfd699bd4700eb2e373b95"
+        },
+        {
+          "no": 40,
+          "file": "第040回.txt",
+          "chars": 4472,
+          "sha256": "a091fa6d1569041120eefc0cd9a18ecf3c68d4c90231d6a8f88cd76177a86343"
+        },
+        {
+          "no": 41,
+          "file": "第041回.txt",
+          "chars": 6022,
+          "sha256": "90fecccff4765af09d27f939fa7367b8df91cdbea0a8d33cec7e93ab229e2086"
+        },
+        {
+          "no": 42,
+          "file": "第042回.txt",
+          "chars": 3713,
+          "sha256": "287cd9418d9c84411afec734726b7e19acf5788a5c67d7df4220de03c2c6d196"
+        },
+        {
+          "no": 43,
+          "file": "第043回.txt",
+          "chars": 5344,
+          "sha256": "c8474bd4518bdbea148cd8b407e9df3b7a72af422ea5074366e86d70803be58c"
+        },
+        {
+          "no": 44,
+          "file": "第044回.txt",
+          "chars": 4645,
+          "sha256": "f932aa85d970334cb0ddab3d644ab84da31d9a5e517fa2113f7b2a94bcd71503"
+        },
+        {
+          "no": 45,
+          "file": "第045回.txt",
+          "chars": 5498,
+          "sha256": "b0ab5fb317bdd7983ce78ae1963bb2074dc3f7da7f0a0a2442603f0a1f339d12"
+        },
+        {
+          "no": 46,
+          "file": "第046回.txt",
+          "chars": 4813,
+          "sha256": "ac7f2a8a3e7607f1dcc2f2f1735786072986f6835df173ec069a0422c45bb2fe"
+        },
+        {
+          "no": 47,
+          "file": "第047回.txt",
+          "chars": 4025,
+          "sha256": "ccccc8e6b926ff574c513d8e22c0bf34dcc9fb8eafdceff4b27eac22fc247ea7"
+        },
+        {
+          "no": 48,
+          "file": "第048回.txt",
+          "chars": 3402,
+          "sha256": "5387c84ff20fc9a8e39a0f9275c6a5da50ebfc265b3209b5cc1eae9f7eb4c2f9"
+        },
+        {
+          "no": 49,
+          "file": "第049回.txt",
+          "chars": 5273,
+          "sha256": "bb7eda95edff44cbe9592515ac58f0a72efe0b9d1408a62e2c8011b74cd620eb"
+        },
+        {
+          "no": 50,
+          "file": "第050回.txt",
+          "chars": 3904,
+          "sha256": "e3ab50db2d9b27b89e21bb0277ca59ace769a3a2fa734d1361f32c59dca0f161"
+        },
+        {
+          "no": 51,
+          "file": "第051回.txt",
+          "chars": 4437,
+          "sha256": "3295786bcf2e9ec51ee0117044897bf2ac3c46aeff0933c81a8ff0464ca316c2"
+        },
+        {
+          "no": 52,
+          "file": "第052回.txt",
+          "chars": 4586,
+          "sha256": "2b2ca4290df086bc3a7e4006443aba6f304eb81a02cf4a1217b62ffe3530a0c1"
+        },
+        {
+          "no": 53,
+          "file": "第053回.txt",
+          "chars": 4696,
+          "sha256": "a0918d4e7988299005e33baa932772feeaafa9ab2870b3de006b7b7013d1a1fb"
+        },
+        {
+          "no": 54,
+          "file": "第054回.txt",
+          "chars": 5140,
+          "sha256": "a58f60699e6efdfaef6121138404d523d2bfc1b374ae1c53fb15aa4d5056f8b3"
+        },
+        {
+          "no": 55,
+          "file": "第055回.txt",
+          "chars": 4326,
+          "sha256": "ed6f8c9bc97e1f205d4ad00810998b5986eecf0197c1dd9795f51daa697e4d8d"
+        },
+        {
+          "no": 56,
+          "file": "第056回.txt",
+          "chars": 4825,
+          "sha256": "97e57c19c81c695b92f989df3962e5bc491e898094b9289452cb50f5a35ccefc"
+        },
+        {
+          "no": 57,
+          "file": "第057回.txt",
+          "chars": 5541,
+          "sha256": "c489502d01d4cd0137f2fb25128ab7ba0557b006b64cc88408de65b5401b10a1"
+        },
+        {
+          "no": 58,
+          "file": "第058回.txt",
+          "chars": 5214,
+          "sha256": "07f770b60104b4e7fb94b9622d773e910704341f297e1b0cd21bd449f8514f89"
+        },
+        {
+          "no": 59,
+          "file": "第059回.txt",
+          "chars": 5348,
+          "sha256": "245e0bd7c24d027a87134bae280c5f3881aa228d2fb9aedf78fa2d0a4941d962"
+        },
+        {
+          "no": 60,
+          "file": "第060回.txt",
+          "chars": 7296,
+          "sha256": "e54668ff1439fbdcf796ac813e5e70e7d5c467931e9eafed7f5937cf7ad79b6d"
+        },
+        {
+          "no": 61,
+          "file": "第061回.txt",
+          "chars": 4962,
+          "sha256": "8f721bcb5e4fa35f978ff0b29004c70db73f1f9e289b81de0f517927f10fe062"
+        },
+        {
+          "no": 62,
+          "file": "第062回.txt",
+          "chars": 5441,
+          "sha256": "f1e1fa804893f4219fe5d0db9ca32b4073fda532753b135a6aa91f5bbb0f6ce4"
+        },
+        {
+          "no": 63,
+          "file": "第063回.txt",
+          "chars": 5364,
+          "sha256": "4609f9d176d2913e7021946bff63554dbd3562da3b3eaaa8abcbfe859ad5a0ae"
+        },
+        {
+          "no": 64,
+          "file": "第064回.txt",
+          "chars": 5224,
+          "sha256": "5793c1f4c2ba1d71a8b9852a75c2f83345e4e98c3791975e3f33739ba668e496"
+        },
+        {
+          "no": 65,
+          "file": "第065回.txt",
+          "chars": 6036,
+          "sha256": "d685ebb3a7cb1d48b6bcb9f0d3677f8acaab8283e91a1bca5873dda56af6969d"
+        },
+        {
+          "no": 66,
+          "file": "第066回.txt",
+          "chars": 5182,
+          "sha256": "7bc213c3d49a809efc11a3f21529cad84e0454b966a917bd1df4f9299d7ca0ca"
+        },
+        {
+          "no": 67,
+          "file": "第067回.txt",
+          "chars": 5357,
+          "sha256": "3c5ef6303a46c8510527196cc42918e8669262a2dec9491407bb212106016487"
+        },
+        {
+          "no": 68,
+          "file": "第068回.txt",
+          "chars": 5027,
+          "sha256": "526eba7ff1167a36f6e4cc5959e84f76f365ff8f4a51a67ba41be75953f3d62c"
+        },
+        {
+          "no": 69,
+          "file": "第069回.txt",
+          "chars": 4847,
+          "sha256": "bf2b829d60c87666f724cbfcf696924e155e785dafba19365078ec56d545595d"
+        },
+        {
+          "no": 70,
+          "file": "第070回.txt",
+          "chars": 5150,
+          "sha256": "cecb3405ee3c532a4ba79c74222f0fd9d7a70d3909fe7e712fe118bd584e5ae2"
+        },
+        {
+          "no": 71,
+          "file": "第071回.txt",
+          "chars": 5526,
+          "sha256": "044cadeae5d764ea72a68978f1cc79f2b2f1c84d87a48756191beb69ec99f645"
+        },
+        {
+          "no": 72,
+          "file": "第072回.txt",
+          "chars": 4217,
+          "sha256": "cf17764cc93e9fd15b96b08152c7389fa6326ad19361516417411f0552e2a19c"
+        },
+        {
+          "no": 73,
+          "file": "第073回.txt",
+          "chars": 4953,
+          "sha256": "d59b6c02411066a046bd394cd1073be081e7111a0f00978dc3d0b570737839cd"
+        },
+        {
+          "no": 74,
+          "file": "第074回.txt",
+          "chars": 4431,
+          "sha256": "5615b037e7163776bff52933f740e4688811d7dcd478e7f75f80bfc774d42ab3"
+        },
+        {
+          "no": 75,
+          "file": "第075回.txt",
+          "chars": 3988,
+          "sha256": "27b607557b66e4192ae8abde7ea652837f10267b2a4a574795c4c521eb069cd5"
+        },
+        {
+          "no": 76,
+          "file": "第076回.txt",
+          "chars": 4711,
+          "sha256": "7c0d1d103e3c08c8eb7f591a1595f075c7f972bc8a83e4d12a09388f945f3baa"
+        },
+        {
+          "no": 77,
+          "file": "第077回.txt",
+          "chars": 4424,
+          "sha256": "98503d01313f291c3f4e09421320fe66ac88ef90b4161e2456511ec18e48bda9"
+        },
+        {
+          "no": 78,
+          "file": "第078回.txt",
+          "chars": 4039,
+          "sha256": "e5d61a3d280a51c3bb8c1e8e9c0aac8cc508c80b4fafa6ebb1dc93213f12491b"
+        },
+        {
+          "no": 79,
+          "file": "第079回.txt",
+          "chars": 3869,
+          "sha256": "36bcf378f30f47124d8f62172ebc3c14eab5e4b9f544ee1e6128b81eaeceebf4"
+        },
+        {
+          "no": 80,
+          "file": "第080回.txt",
+          "chars": 4347,
+          "sha256": "d5a31a5ead130562c16a96bb0dc649fe20404572ceccb448923c2fd79ff03614"
+        },
+        {
+          "no": 81,
+          "file": "第081回.txt",
+          "chars": 3984,
+          "sha256": "8bd6a3ff96a0fc733ff5b1987eda4bc010446052a98dc0f9cba8815833903833"
+        },
+        {
+          "no": 82,
+          "file": "第082回.txt",
+          "chars": 4369,
+          "sha256": "9d32b3f7bce0eebfad669044223a2f026c038e52107843ae895091e16a58b029"
+        },
+        {
+          "no": 83,
+          "file": "第083回.txt",
+          "chars": 5740,
+          "sha256": "da415396c58f171ef7e5477ab0ce25b0f5b558643fa93bdbb90895db2ccd3d9f"
+        },
+        {
+          "no": 84,
+          "file": "第084回.txt",
+          "chars": 4913,
+          "sha256": "22fb29d8a253df087b26cd5bef8abb73227707acaa8d15c0a4a7b0fea7349a50"
+        },
+        {
+          "no": 85,
+          "file": "第085回.txt",
+          "chars": 5366,
+          "sha256": "b9164b0018e8631dabbc2135963e5d3bef944dcb17648cec8504a8457ae3360f"
+        },
+        {
+          "no": 86,
+          "file": "第086回.txt",
+          "chars": 5192,
+          "sha256": "a4b556949c40bee1411b71d9d574b6097c7f7dfe76ee4e2ef8e454409de7a2e0"
+        },
+        {
+          "no": 87,
+          "file": "第087回.txt",
+          "chars": 5672,
+          "sha256": "82916d1144acd92ad6a41782d49d5d0b02f7ac189f98d0d50cca8a54387f0fab"
+        },
+        {
+          "no": 88,
+          "file": "第088回.txt",
+          "chars": 4891,
+          "sha256": "37cc16f5e84fb652797ea1213e91d2d58e1556a22a6e40282abac7a05dea7aff"
+        },
+        {
+          "no": 89,
+          "file": "第089回.txt",
+          "chars": 5438,
+          "sha256": "b40839544c3839efa5839ebfa43c899aa55dcf96cd104a8b889fb8ef1eb57e8b"
+        },
+        {
+          "no": 90,
+          "file": "第090回.txt",
+          "chars": 6793,
+          "sha256": "7eb11c154f9f9c0f0ed2e976202624b9096291bbdcdd759fe5766186454d80b9"
+        },
+        {
+          "no": 91,
+          "file": "第091回.txt",
+          "chars": 5494,
+          "sha256": "bc5a8b4d08677703c1bfff531c01b3bb4fbd90b44a280ef27893377af2773374"
+        },
+        {
+          "no": 92,
+          "file": "第092回.txt",
+          "chars": 4929,
+          "sha256": "8d928eac29a2af70b65ab698645f6b52479551473e2f2019709d03904b3edc9f"
+        },
+        {
+          "no": 93,
+          "file": "第093回.txt",
+          "chars": 5406,
+          "sha256": "a730b9b2699a30be7eed3b15c307320522534771b105ddb288dd37a620883e88"
+        },
+        {
+          "no": 94,
+          "file": "第094回.txt",
+          "chars": 5433,
+          "sha256": "317a8a46f3088c5b8517943a68dc0fca27efc570f8938bc936a11ba8613d7697"
+        },
+        {
+          "no": 95,
+          "file": "第095回.txt",
+          "chars": 5958,
+          "sha256": "850c1dc24edd591e2e622f84aea543101b9c77b9d921ed32d2d15e837c0755b8"
+        },
+        {
+          "no": 96,
+          "file": "第096回.txt",
+          "chars": 4603,
+          "sha256": "96e2fec1c85ea89006aa27f359db1abc8a1e41e82f301a5a75999af148f460f6"
+        },
+        {
+          "no": 97,
+          "file": "第097回.txt",
+          "chars": 4807,
+          "sha256": "57a375381262228ba0cc4baa7c1070d8b3cb71db62cf1c64a58291516c2b9178"
+        },
+        {
+          "no": 98,
+          "file": "第098回.txt",
+          "chars": 5071,
+          "sha256": "021258a8733086d987dcdb0a264b45f7d2bdb558388cace74a92cef71658a86a"
+        },
+        {
+          "no": 99,
+          "file": "第099回.txt",
+          "chars": 5592,
+          "sha256": "d4270aa2ecbd51c6c141d50d737ee1dca38a65e0471cf6016e530615be78e2ee"
+        },
+        {
+          "no": 100,
+          "file": "第100回.txt",
+          "chars": 5240,
+          "sha256": "41e205dac39a98ce67628d8b75633dc191a3cf0104e2b3a6bd17d3c41618a5c1"
+        },
+        {
+          "no": 101,
+          "file": "第101回.txt",
+          "chars": 5661,
+          "sha256": "de21ae2c511450e0b2f3e10f570b5c50bd3aaa9f6f30dc6a49024a7c8a8c5de7"
+        },
+        {
+          "no": 102,
+          "file": "第102回.txt",
+          "chars": 6536,
+          "sha256": "398274a06f2e4e8ef0b0fcf9d5bb8cde63e1ec95c56f901caf3a277a00307cec"
+        },
+        {
+          "no": 103,
+          "file": "第103回.txt",
+          "chars": 5695,
+          "sha256": "f71aeb8e63dd9406dd639e5e0029ef06ca2a50ac6a7dcc3d109d5934237f4d7c"
+        },
+        {
+          "no": 104,
+          "file": "第104回.txt",
+          "chars": 3814,
+          "sha256": "72f4fdc3e974cbbe8edbcea99e48b438884eb75dcd714bc5c6d1348e8297be0d"
+        },
+        {
+          "no": 105,
+          "file": "第105回.txt",
+          "chars": 5361,
+          "sha256": "9a265f80c712cc247b462b0d681ee0cd0aaa78251cf89134763beb82426f55e5"
+        },
+        {
+          "no": 106,
+          "file": "第106回.txt",
+          "chars": 5086,
+          "sha256": "55935bb520e830bf1c07fc6b6cdf0f2e21c7a70b0d636f9151311640f27406c5"
+        },
+        {
+          "no": 107,
+          "file": "第107回.txt",
+          "chars": 5420,
+          "sha256": "13e2f2ed9d73d20c4d8c02d97a6ed72d37543c969d694245d780b38640f9c1aa"
+        },
+        {
+          "no": 108,
+          "file": "第108回.txt",
+          "chars": 3957,
+          "sha256": "412af6e84381f9941d5125b2055681f69ccc5691f5fa9816e454b68923b874ee"
+        },
+        {
+          "no": 109,
+          "file": "第109回.txt",
+          "chars": 4348,
+          "sha256": "5e8dce99b90f4434394d2c37d30c864859bb0f30629144bd08742c7ef4438405"
+        },
+        {
+          "no": 110,
+          "file": "第110回.txt",
+          "chars": 4536,
+          "sha256": "c4dd848094ad64625c9d22b64a1894e4df0587b961f9e18f3cd8022f236b657d"
+        },
+        {
+          "no": 111,
+          "file": "第111回.txt",
+          "chars": 3865,
+          "sha256": "e0f2e31b79ea34baf2533b61ae516400f82e896ec09dc0045dabaa597a16c2a9"
+        },
+        {
+          "no": 112,
+          "file": "第112回.txt",
+          "chars": 3985,
+          "sha256": "d402ddaea7f7e059bcf31093411321fbe9c7292be0a667e2885ccda9400b2613"
+        },
+        {
+          "no": 113,
+          "file": "第113回.txt",
+          "chars": 4499,
+          "sha256": "8f1be4ab1140eb74e69b93adb7fbf144c3c1d531a6acd0490b4b4a27829e3e3d"
+        },
+        {
+          "no": 114,
+          "file": "第114回.txt",
+          "chars": 3869,
+          "sha256": "338166d5502ca6a01e5e400abade631c26890b51b54c9b11934d49a5b5172a73"
+        },
+        {
+          "no": 115,
+          "file": "第115回.txt",
+          "chars": 4098,
+          "sha256": "4f583c9998299b9946296003749a3e3613f8eee818091cd31621e557b93f28ce"
+        },
+        {
+          "no": 116,
+          "file": "第116回.txt",
+          "chars": 4316,
+          "sha256": "b5cfa38a02e2a21c3f59dff978eaafa453a98ce731377c2d32198ee62780f3d6"
+        },
+        {
+          "no": 117,
+          "file": "第117回.txt",
+          "chars": 4563,
+          "sha256": "74b366e5b3f70632ad0a4639e2d41ff3cdeedb7ac9a686ef8e96f9f965da4671"
+        },
+        {
+          "no": 118,
+          "file": "第118回.txt",
+          "chars": 3577,
+          "sha256": "8cd65b61f88b7fdea736bc36c681f7a58b7a83b5c00499d90d19e3024bcfd9cb"
+        },
+        {
+          "no": 119,
+          "file": "第119回.txt",
+          "chars": 4871,
+          "sha256": "50a935871c2dad61c586c838af3681d01cc2adcfb9321fa2dd687627aed6666f"
+        },
+        {
+          "no": 120,
+          "file": "第120回.txt",
+          "chars": 5316,
+          "sha256": "c06531170c01d394215f163024e8768e0707900cd4bbd919a534545b699b523e"
+        }
+      ]
+    },
+    {
+      "book": "水浒传",
+      "source": "https://shuihu.5000yan.com/",
+      "edition": "120 回全本",
+      "chapters_expected": 120,
+      "chapters_fetched": 120,
+      "chars_no_ws": 922736,
+      "avg_chars_per_chapter": 7689,
+      "min_chapter": 4092,
+      "max_chapter": 19072,
+      "suspicious_short_chapters": [],
+      "status": "OK",
+      "annotations_removed": 0,
+      "merged_file": "E:\\四大名著知识图谱\\合并\\水浒传.txt",
+      "merged_sha256": "102396c12a4f4bd94b5601e81437902727b162d5c9aa2d13a1c7888a9ccb3792",
+      "chapters": [
+        {
+          "no": 1,
+          "file": "第001回.txt",
+          "chars": 5640,
+          "sha256": "bad974ba57b405d2ec9182ad8bd55d6b5aac116611d19691c7a2d5a3a4b3e121"
+        },
+        {
+          "no": 2,
+          "file": "第002回.txt",
+          "chars": 13737,
+          "sha256": "d3418dd11012abc0a6f40cc1a153c48d1cf2986ac7347974236a0775f9282968"
+        },
+        {
+          "no": 3,
+          "file": "第003回.txt",
+          "chars": 7832,
+          "sha256": "0afcf82e60db0c36a8b299e6638cbfd850336987b9671c244467ec11f68c4f15"
+        },
+        {
+          "no": 4,
+          "file": "第004回.txt",
+          "chars": 11216,
+          "sha256": "f0fc28acd615d6eada2a16f6a9eda2825717f040073310d459ef4def44037796"
+        },
+        {
+          "no": 5,
+          "file": "第005回.txt",
+          "chars": 7837,
+          "sha256": "92a8c11d8853b0181849ceba079c8eb17853b3bb7e5c8afb5cdd3710857128f2"
+        },
+        {
+          "no": 6,
+          "file": "第006回.txt",
+          "chars": 7677,
+          "sha256": "311ecb4a0c10c92d20c5db94a1ecc546111efa46e189428228973a0d12a2fe8a"
+        },
+        {
+          "no": 7,
+          "file": "第007回.txt",
+          "chars": 7380,
+          "sha256": "3e05471feac7eded688ca0525453d6aaa6db557965fe2309f2af9ace8bb00631"
+        },
+        {
+          "no": 8,
+          "file": "第008回.txt",
+          "chars": 5542,
+          "sha256": "fc4a36577acc7752e4baa1b17dead1d10b38e0ce51268c585e5184bf8a6363d1"
+        },
+        {
+          "no": 9,
+          "file": "第009回.txt",
+          "chars": 7799,
+          "sha256": "1966c313febb1132e9d4cf7dca23c44f2dd2a61fff6e660fb6fbb256f3f4d0c6"
+        },
+        {
+          "no": 10,
+          "file": "第010回.txt",
+          "chars": 6164,
+          "sha256": "86a0bc093a813778590ed15594c89d07428b64e39ce13ce771612ab4d46ec06d"
+        },
+        {
+          "no": 11,
+          "file": "第011回.txt",
+          "chars": 6669,
+          "sha256": "75b8e9477ada16fa8ae6b52a29e1faf8aabacc86da520d794723129b934ad1fb"
+        },
+        {
+          "no": 12,
+          "file": "第012回.txt",
+          "chars": 5734,
+          "sha256": "b5c1c787af8c4b26d5862ff3e3ab1aa2aa1960ed2f04c8e74c77ddf913252922"
+        },
+        {
+          "no": 13,
+          "file": "第013回.txt",
+          "chars": 6241,
+          "sha256": "6ad7701e2c14d5aaa375edd0cc4b1bf08af1ed313f46baeb80e00899d351f05c"
+        },
+        {
+          "no": 14,
+          "file": "第014回.txt",
+          "chars": 5991,
+          "sha256": "73f67d2e3ad2ee382e87102530f0f3fdcca5ba31eee646363a7d9e29223e75b3"
+        },
+        {
+          "no": 15,
+          "file": "第015回.txt",
+          "chars": 7396,
+          "sha256": "6e1af568f92533fcc10fad9dc16e200482b1d51a32fef90ea5e311cfbae49026"
+        },
+        {
+          "no": 16,
+          "file": "第016回.txt",
+          "chars": 8245,
+          "sha256": "82804b8112d9de471db6d504a654011711a39ef9e0b496027969d3ff06dc0a93"
+        },
+        {
+          "no": 17,
+          "file": "第017回.txt",
+          "chars": 8707,
+          "sha256": "fd64c820214bb2e3d9cf20727922132c74e43c61565f967cd45ca21f3e193f29"
+        },
+        {
+          "no": 18,
+          "file": "第018回.txt",
+          "chars": 7768,
+          "sha256": "ad37774b650a57498e788b652f9a5642b70dccb3c75443c0080829f80680e748"
+        },
+        {
+          "no": 19,
+          "file": "第019回.txt",
+          "chars": 8046,
+          "sha256": "3ad03057270f7a3eea5b36859840aad3df15bcc9a184cac7cd238b2b01baaa73"
+        },
+        {
+          "no": 20,
+          "file": "第020回.txt",
+          "chars": 7177,
+          "sha256": "ea9da01678320e7d294469adff9bef4c04199041a5620a81fcc4f37085def27a"
+        },
+        {
+          "no": 21,
+          "file": "第021回.txt",
+          "chars": 10989,
+          "sha256": "c0ab04548a2f114c517fd14451f8d0c2ffb10d66e42899331728dc20fc6f228b"
+        },
+        {
+          "no": 22,
+          "file": "第022回.txt",
+          "chars": 6706,
+          "sha256": "8382f5c1b4f6fcf13ecbe02a35352f685c112ab180aa87a10d3f51c445ea34ac"
+        },
+        {
+          "no": 23,
+          "file": "第023回.txt",
+          "chars": 7447,
+          "sha256": "184d01710595708a5e49f9306fac2a2257bc4ef55e706ea2a1d1b4b38cd93442"
+        },
+        {
+          "no": 24,
+          "file": "第024回.txt",
+          "chars": 19072,
+          "sha256": "0efc54815c33cf034c711d62a4475762eeac877c0cfd6e77ae796e2c8277893d"
+        },
+        {
+          "no": 25,
+          "file": "第025回.txt",
+          "chars": 6365,
+          "sha256": "9684d920e3014c68ac327827f942cda835ca1c00bd07a307b1caa56d551f2161"
+        },
+        {
+          "no": 26,
+          "file": "第026回.txt",
+          "chars": 9673,
+          "sha256": "1919f2be013319c6e3a53227d3c19146f4dd48237da25e9afd7be9dbe64eada5"
+        },
+        {
+          "no": 27,
+          "file": "第027回.txt",
+          "chars": 6166,
+          "sha256": "13157a7f5547672661e9418698f90797377ed36fdbe05e53a424ae9d94b149ab"
+        },
+        {
+          "no": 28,
+          "file": "第028回.txt",
+          "chars": 5749,
+          "sha256": "8c8d1d5d564e87f505871977468f7bac1756c17c0ede8c79ea75a4d1c38b5a7b"
+        },
+        {
+          "no": 29,
+          "file": "第029回.txt",
+          "chars": 5668,
+          "sha256": "589486ffcb7240e06f5f24f1ccbfe651a08d9147e40804ecfeb8805ffdd7f42d"
+        },
+        {
+          "no": 30,
+          "file": "第030回.txt",
+          "chars": 7932,
+          "sha256": "12bf2f4ac81560f4f346ae02422f5660b6ad6718cf25da3741f58d038fecd9e4"
+        },
+        {
+          "no": 31,
+          "file": "第031回.txt",
+          "chars": 8142,
+          "sha256": "df5c289cff006352e583bc25fa44cd995b44c4d7ecfeea88d8369f457ed6c9d5"
+        },
+        {
+          "no": 32,
+          "file": "第032回.txt",
+          "chars": 11008,
+          "sha256": "452e2107c3358eb7e54425791fd40a6bbbd18cf678cc081b1d417b0a3b5a0ea8"
+        },
+        {
+          "no": 33,
+          "file": "第033回.txt",
+          "chars": 7488,
+          "sha256": "16212abaec80db42e4390a21cd178e81e66609a48d030450f690303d1a171242"
+        },
+        {
+          "no": 34,
+          "file": "第034回.txt",
+          "chars": 8400,
+          "sha256": "f595de11bb7dab8150c17f1fb1dcde13b3b6886447c9b672dbe2525830e71fc9"
+        },
+        {
+          "no": 35,
+          "file": "第035回.txt",
+          "chars": 8856,
+          "sha256": "232846c1172659d478631cc4444ccf05cfc773e7e7d9cfce362d3d860ae35a0d"
+        },
+        {
+          "no": 36,
+          "file": "第036回.txt",
+          "chars": 7500,
+          "sha256": "78433a2fb550e44df8dc597613d64be9ec592c4f84b9261c79886bffa4498c26"
+        },
+        {
+          "no": 37,
+          "file": "第037回.txt",
+          "chars": 8845,
+          "sha256": "00bea8e6ca572fff7254a341e215ec64f1dca38043601c1f3070cad1ffc9cd80"
+        },
+        {
+          "no": 38,
+          "file": "第038回.txt",
+          "chars": 9585,
+          "sha256": "3b614389e1294faff6042e2c3b95e1f061dea2cb0fe0c44d7321f9781457ac64"
+        },
+        {
+          "no": 39,
+          "file": "第039回.txt",
+          "chars": 12022,
+          "sha256": "8bb957fe2932e215596706185a215a874c0bd681aee25005168380511f4603b1"
+        },
+        {
+          "no": 40,
+          "file": "第040回.txt",
+          "chars": 6832,
+          "sha256": "400864e409980701d238024603965573667091c713452538b049a40f9fb96fa9"
+        },
+        {
+          "no": 41,
+          "file": "第041回.txt",
+          "chars": 9826,
+          "sha256": "536bd1ad78d93306bd96cd059c47297ad298316325db03ed387bb1ad0a7c44c4"
+        },
+        {
+          "no": 42,
+          "file": "第042回.txt",
+          "chars": 8026,
+          "sha256": "65d04a8b3ea70de8156b6f033238ac4caae0e6a3155a404defbeb8311775b802"
+        },
+        {
+          "no": 43,
+          "file": "第043回.txt",
+          "chars": 10417,
+          "sha256": "fe34e88a7a5370becef200c28f6c044b6fcbff7a6a5a9c0adbd41c441de949a6"
+        },
+        {
+          "no": 44,
+          "file": "第044回.txt",
+          "chars": 9580,
+          "sha256": "755f78b5cf46d18577dfe346929fb94f8d2ffb158540a5af1b2eb5c6e13a3076"
+        },
+        {
+          "no": 45,
+          "file": "第045回.txt",
+          "chars": 11133,
+          "sha256": "dd5ce50746447f07f9bd77d2cf9b79ac6893ad90e5c9cac1d1e762a80ad98754"
+        },
+        {
+          "no": 46,
+          "file": "第046回.txt",
+          "chars": 7735,
+          "sha256": "a5ca33d05794e41e45ac0df340155e177d33e0d0a43fe72bae88875673f7e47f"
+        },
+        {
+          "no": 47,
+          "file": "第047回.txt",
+          "chars": 8671,
+          "sha256": "81e54df020af918b9c3d7ddbf5b095b87b264543db1b0c90a433e8f0caff8c41"
+        },
+        {
+          "no": 48,
+          "file": "第048回.txt",
+          "chars": 5735,
+          "sha256": "1eeb3a0c2157464d2ac05ae658d1208e6a155be9ce1bd04f9d69915c7805d313"
+        },
+        {
+          "no": 49,
+          "file": "第049回.txt",
+          "chars": 8899,
+          "sha256": "d27f1717aea9010a8cf1847baca953cb077ccb180ed05a375617178ad9f7d44a"
+        },
+        {
+          "no": 50,
+          "file": "第050回.txt",
+          "chars": 7323,
+          "sha256": "38010e65cd91b11bfa6a7745b98be09e223893031b63006df61d6e6a1bc2644c"
+        },
+        {
+          "no": 51,
+          "file": "第051回.txt",
+          "chars": 8402,
+          "sha256": "4258614c4b816dc28140dee5528601381955fce9b756dc487dd4b8dee585bd8e"
+        },
+        {
+          "no": 52,
+          "file": "第052回.txt",
+          "chars": 7667,
+          "sha256": "3ba494999ce4eb1c1e5e45bb06cc229594818656b92c3f3c293e8f0e75f2218a"
+        },
+        {
+          "no": 53,
+          "file": "第053回.txt",
+          "chars": 10107,
+          "sha256": "b064d287f8324612a2fe7761167ac2b7b05e45f3efa33e646c6399cdd71bd96f"
+        },
+        {
+          "no": 54,
+          "file": "第054回.txt",
+          "chars": 7432,
+          "sha256": "aa67a0b106a573964c7eb8cc069d2307f686a81b7ce3e5ed07ec53857c10b7d9"
+        },
+        {
+          "no": 55,
+          "file": "第055回.txt",
+          "chars": 6920,
+          "sha256": "4612b8618574b198f6ab6e3aa569d8b0a2a9732a30206133b12082f290854559"
+        },
+        {
+          "no": 56,
+          "file": "第056回.txt",
+          "chars": 7697,
+          "sha256": "02ad1c57e6610105b1ec654bfb3b15142e61ed995ae1ec579ed37b038a923c9a"
+        },
+        {
+          "no": 57,
+          "file": "第057回.txt",
+          "chars": 7993,
+          "sha256": "652620f4d43cc9e94f008994f5bce66e17c9b6c023d153f22faaaded5ad004bd"
+        },
+        {
+          "no": 58,
+          "file": "第058回.txt",
+          "chars": 7569,
+          "sha256": "36eebc33b715c76ee4ea10a58ee4c6a83a107b13257119596a3858a6ee24a265"
+        },
+        {
+          "no": 59,
+          "file": "第059回.txt",
+          "chars": 7516,
+          "sha256": "9fc3de315bb6978a684142fac7fcb2e20451a595bd0d90d9881b52e805c26bac"
+        },
+        {
+          "no": 60,
+          "file": "第060回.txt",
+          "chars": 8222,
+          "sha256": "ddef4f9668031770d62cd0cddbc7bec9db35accf4ffef6fd8f4a08066a119832"
+        },
+        {
+          "no": 61,
+          "file": "第061回.txt",
+          "chars": 9347,
+          "sha256": "4bdfcc02829cfc4b37c43aa81b3f1e5c1785949d19f2d10a4ccf0f8383d3b10e"
+        },
+        {
+          "no": 62,
+          "file": "第062回.txt",
+          "chars": 10686,
+          "sha256": "d644fe983dca378277aa8584d175f661e16b8f5494033c24ec493a33b566f9c3"
+        },
+        {
+          "no": 63,
+          "file": "第063回.txt",
+          "chars": 7313,
+          "sha256": "8213f0efbf427052ab62498bc7bf0c6d7688d99788d104492c755d45a5980375"
+        },
+        {
+          "no": 64,
+          "file": "第064回.txt",
+          "chars": 7007,
+          "sha256": "562f8198ae9ecedc0025383df40528fe71c383bb98663050d25e6c80d5e0c431"
+        },
+        {
+          "no": 65,
+          "file": "第065回.txt",
+          "chars": 6413,
+          "sha256": "69accb2f117750e71c945973fb77db3023bec5b13656d09bf4a04818244f2b22"
+        },
+        {
+          "no": 66,
+          "file": "第066回.txt",
+          "chars": 6535,
+          "sha256": "370c37aa9e550ed80394302ecf490479c155ecd82bb254603181027910c59eb8"
+        },
+        {
+          "no": 67,
+          "file": "第067回.txt",
+          "chars": 7930,
+          "sha256": "caba5bf61b157608060bdfeac35ca8a53c23dbda5ddb7ef30cc84ceccf125710"
+        },
+        {
+          "no": 68,
+          "file": "第068回.txt",
+          "chars": 7787,
+          "sha256": "c4dab5457f3ae4b7eaaee6ead50e9fad4f333e5b0f2a115c4ce19e7d775fccee"
+        },
+        {
+          "no": 69,
+          "file": "第069回.txt",
+          "chars": 6100,
+          "sha256": "0112762a754d02e6ca319b63e43e69fdd9dea829e6af7e0b9d63f9e347d22246"
+        },
+        {
+          "no": 70,
+          "file": "第070回.txt",
+          "chars": 5682,
+          "sha256": "48cdf173b09b6149e2f7912478d5f41aad40ae879f18790064fa8b08b96f89a8"
+        },
+        {
+          "no": 71,
+          "file": "第071回.txt",
+          "chars": 7575,
+          "sha256": "fbe3e0db5e3a6afd4a9161b75dacc04f6f6244077fce7b758211907eaaaeecb1"
+        },
+        {
+          "no": 72,
+          "file": "第072回.txt",
+          "chars": 7693,
+          "sha256": "08ebe3047a6e572bffebad3f0dbebffb61292abbe93347dd662039f66aa6f023"
+        },
+        {
+          "no": 73,
+          "file": "第073回.txt",
+          "chars": 7563,
+          "sha256": "34026489a679539e3c2125b4c153eaa6cfc216711216e357fcb54eab8a3eb13e"
+        },
+        {
+          "no": 74,
+          "file": "第074回.txt",
+          "chars": 7664,
+          "sha256": "128ee511289dfc1417bc18fbfcf23d343b2e6a15d75173aa7c88692200b4914a"
+        },
+        {
+          "no": 75,
+          "file": "第075回.txt",
+          "chars": 5212,
+          "sha256": "6a5a99670bd7e10526233aef5a730395adfb091029650e2a1134bbbef84547aa"
+        },
+        {
+          "no": 76,
+          "file": "第076回.txt",
+          "chars": 8052,
+          "sha256": "5c8d6f39adbfac8d98bfdbbb09313e81f8060348b10b20c966e00f7b5bcf6073"
+        },
+        {
+          "no": 77,
+          "file": "第077回.txt",
+          "chars": 6710,
+          "sha256": "57b1230a93827db47ddaac833ccbad9880f11e4f74f5f58b84de19d4df252861"
+        },
+        {
+          "no": 78,
+          "file": "第078回.txt",
+          "chars": 6457,
+          "sha256": "34a901ffc0449377970430f1bae87cc61a2a2fefa1006e733bc05b7d1530eedd"
+        },
+        {
+          "no": 79,
+          "file": "第079回.txt",
+          "chars": 6595,
+          "sha256": "a89ca661bdc01b6be32db1dc8d1d459e8f9e24f3fd2b01219b1437906898dc3b"
+        },
+        {
+          "no": 80,
+          "file": "第080回.txt",
+          "chars": 10006,
+          "sha256": "4e4d9ac5d1e9aa87ac6c20cf7b60719b24452ac952f0d6452658c39bc1c7ca65"
+        },
+        {
+          "no": 81,
+          "file": "第081回.txt",
+          "chars": 8167,
+          "sha256": "77b3e2ab71cbc4aae19e37bb727966729b2085856b962d99a2669037311c2ab1"
+        },
+        {
+          "no": 82,
+          "file": "第082回.txt",
+          "chars": 9625,
+          "sha256": "b623e16a330abb194dc0b418d3365bc2eb8c4ad28c8a329c5dc4cb11c985c807"
+        },
+        {
+          "no": 83,
+          "file": "第083回.txt",
+          "chars": 8246,
+          "sha256": "88fd4a4bc4f1be3fef280a1bf8a7e68e3846c0a08599df98bb796c84aa0b1d36"
+        },
+        {
+          "no": 84,
+          "file": "第084回.txt",
+          "chars": 7721,
+          "sha256": "3d68fe811b3ba0f3250832f854aa407888e657a6402b6e665e619da4588262fb"
+        },
+        {
+          "no": 85,
+          "file": "第085回.txt",
+          "chars": 8372,
+          "sha256": "324d6ce0a4c03ca4a544e0da9caa22ad4da2fe5327fbca414f6873274aa203db"
+        },
+        {
+          "no": 86,
+          "file": "第086回.txt",
+          "chars": 6512,
+          "sha256": "4da6946481f9d3c2bcbc173a8fee64dac37737c34b13222b4f441aecf8069b59"
+        },
+        {
+          "no": 87,
+          "file": "第087回.txt",
+          "chars": 5551,
+          "sha256": "3ea529e90bde32c65201f306fb94e0e86749e17ba7ecd8bdb6de58b8f0690715"
+        },
+        {
+          "no": 88,
+          "file": "第088回.txt",
+          "chars": 8502,
+          "sha256": "65164d6252b063a71424b00738ad9bd0126f64a52e614929eed072425a5e4e60"
+        },
+        {
+          "no": 89,
+          "file": "第089回.txt",
+          "chars": 7089,
+          "sha256": "77bf9a258ac86aa56b4519af056eef58396de0886c792c68f98b312c67ca9e63"
+        },
+        {
+          "no": 90,
+          "file": "第090回.txt",
+          "chars": 5749,
+          "sha256": "59ba159da586efca6f9e89952b588003ecc3087d82abe7a78178e45b06168b98"
+        },
+        {
+          "no": 91,
+          "file": "第091回.txt",
+          "chars": 6229,
+          "sha256": "eee5dfdf97b306478823fecab4f83952891be3a55d42254e979ed866d1004c05"
+        },
+        {
+          "no": 92,
+          "file": "第092回.txt",
+          "chars": 5620,
+          "sha256": "a5761afe31dfd26c3c95781a5c2af89a1c26659c84a1709c147ffab66f1c42a7"
+        },
+        {
+          "no": 93,
+          "file": "第093回.txt",
+          "chars": 4862,
+          "sha256": "b79e767faa4e74c9ca7ee420003937ca6d194e4e8895ea41389604397977d864"
+        },
+        {
+          "no": 94,
+          "file": "第094回.txt",
+          "chars": 6978,
+          "sha256": "14523e9efb7a7d26d17164639dea5cd45362f0d7c16bd0e34b2d2bf5fdcafa55"
+        },
+        {
+          "no": 95,
+          "file": "第095回.txt",
+          "chars": 4615,
+          "sha256": "ae7349981719f0adcc5dba155924cef186b465ef027e26d3a6894c75178606b8"
+        },
+        {
+          "no": 96,
+          "file": "第096回.txt",
+          "chars": 4092,
+          "sha256": "52b22bd06a575af5434f5f5b9ba7b5ca4aa94ba19007b73d426a3534c8794e10"
+        },
+        {
+          "no": 97,
+          "file": "第097回.txt",
+          "chars": 5204,
+          "sha256": "4c5ab1565b68393795aba1476726e4e87d9ce0474b79886230e7f2f73360c5fc"
+        },
+        {
+          "no": 98,
+          "file": "第098回.txt",
+          "chars": 8821,
+          "sha256": "d7c79d2d71dafca6de31026f3cec23157d83660267b40da87bd0c08046bfdacc"
+        },
+        {
+          "no": 99,
+          "file": "第099回.txt",
+          "chars": 6149,
+          "sha256": "9c703fa9bf7c129d0993f63f2f8fa14f7e68da94b3b2ed40965ffa3a06a67adf"
+        },
+        {
+          "no": 100,
+          "file": "第100回.txt",
+          "chars": 5336,
+          "sha256": "88f7b96103aea99834958145991b67d6fc48a73a4ad958c8c550ef735ca3dcb6"
+        },
+        {
+          "no": 101,
+          "file": "第101回.txt",
+          "chars": 4554,
+          "sha256": "ef5522f7ae44f0ea1e44d7e8c363286368f4420f39068b599fe09bf15b371e4a"
+        },
+        {
+          "no": 102,
+          "file": "第102回.txt",
+          "chars": 5527,
+          "sha256": "eb335ee84a09454240d8f6004694789644b747cd00f8cc196f5ecf4095a116f6"
+        },
+        {
+          "no": 103,
+          "file": "第103回.txt",
+          "chars": 5927,
+          "sha256": "dd82db6982505f67bc67ac296c7e9cb59798cf73ee7c3df9282d0b6f97b05599"
+        },
+        {
+          "no": 104,
+          "file": "第104回.txt",
+          "chars": 5975,
+          "sha256": "a6143fad2f8e789c5d7c0aead0ba1ef03b3eb7d535a0d04b2a2fedfbcaa52481"
+        },
+        {
+          "no": 105,
+          "file": "第105回.txt",
+          "chars": 4588,
+          "sha256": "e69fa0940ff61320f0561f7865acdcb0df79b8a660386505ae1fdd25dace3a40"
+        },
+        {
+          "no": 106,
+          "file": "第106回.txt",
+          "chars": 5025,
+          "sha256": "44dbacf1bedaf3f77e1cc7353b874827890026c4133588cee1dde88b771708d5"
+        },
+        {
+          "no": 107,
+          "file": "第107回.txt",
+          "chars": 4316,
+          "sha256": "66e92e8af6d8ac23a4bc32ef51a3a4c90ea0576da58e645dc4bac082b7488ee1"
+        },
+        {
+          "no": 108,
+          "file": "第108回.txt",
+          "chars": 8165,
+          "sha256": "8c33e7de7025f2663f6013509ac48de8ba7cf13f5d8f8756db5dd87665aae6e1"
+        },
+        {
+          "no": 109,
+          "file": "第109回.txt",
+          "chars": 7674,
+          "sha256": "05fa057c4ab19ea3b090c3bd1e388b07d2d6ee624bad09b3ad3524c6014c4574"
+        },
+        {
+          "no": 110,
+          "file": "第110回.txt",
+          "chars": 9685,
+          "sha256": "d2736caf35d1ad8baf0d6a5bbc63e88cbf1762a6d23ffce900a3cf6dc358a5db"
+        },
+        {
+          "no": 111,
+          "file": "第111回.txt",
+          "chars": 7778,
+          "sha256": "816c941efccd6f24c526cfd62e0f66153d717ef6a7217e812f1a4011cc59afc1"
+        },
+        {
+          "no": 112,
+          "file": "第112回.txt",
+          "chars": 6838,
+          "sha256": "d7f141761274d165043ea20f661b5b8cc7c4953381b66fcb04ec7e5d9a4c9fbb"
+        },
+        {
+          "no": 113,
+          "file": "第113回.txt",
+          "chars": 7861,
+          "sha256": "679ae84911b3e8571a6b8a1c17e96e3bd1d92c12ced88737c6b8d895cfb23b84"
+        },
+        {
+          "no": 114,
+          "file": "第114回.txt",
+          "chars": 8426,
+          "sha256": "63b357173fc2b3f61bce7af794c00655e7db01544026aa49e8fb023023a5643b"
+        },
+        {
+          "no": 115,
+          "file": "第115回.txt",
+          "chars": 8339,
+          "sha256": "0b0c7ed330dde690bc5351e7e7aad0e33f4843dd79872cf91a15f9ae68ba10d0"
+        },
+        {
+          "no": 116,
+          "file": "第116回.txt",
+          "chars": 6730,
+          "sha256": "40a13b6d97d9f2f7b319b78d9ed30eae9834662ed184f8f50b8fa51cdabcd129"
+        },
+        {
+          "no": 117,
+          "file": "第117回.txt",
+          "chars": 8002,
+          "sha256": "0c2ec0fa68e73ebc7f11322d3ad24c9048b153b300561775cb9c214b491d8548"
+        },
+        {
+          "no": 118,
+          "file": "第118回.txt",
+          "chars": 10084,
+          "sha256": "43588245a87ec0230f7ba531259440509b990e7b885716e1a8d71db5346f4006"
+        },
+        {
+          "no": 119,
+          "file": "第119回.txt",
+          "chars": 11681,
+          "sha256": "b548ce049fab1fa4f5c3c425be2c3f7da3c303fda69da60df892758c09d54ade"
+        },
+        {
+          "no": 120,
+          "file": "第120回.txt",
+          "chars": 9681,
+          "sha256": "5074176582ef2cae7842363a8ad6c4a3300c762ee0d0c6783f8b5fdedac72c24"
+        }
+      ]
+    },
+    {
+      "book": "西游记",
+      "source": "https://xiyouji.5000yan.com/",
+      "edition": "世德堂本系统 100 回",
+      "chapters_expected": 100,
+      "chapters_fetched": 100,
+      "chars_no_ws": 722192,
+      "avg_chars_per_chapter": 7221,
+      "min_chapter": 4815,
+      "max_chapter": 9711,
+      "suspicious_short_chapters": [],
+      "status": "OK",
+      "annotations_removed": 0,
+      "merged_file": "E:\\四大名著知识图谱\\合并\\西游记.txt",
+      "merged_sha256": "62c02794e72c6b21090e2653b8ee125284c9f89b6754695f23c0b4196ce8b401",
+      "chapters": [
+        {
+          "no": 1,
+          "file": "第001回.txt",
+          "chars": 7022,
+          "sha256": "8926db1b92c4207c43b08a0bf3f27370367f9c3b5ebcc903667c324abdd2a235"
+        },
+        {
+          "no": 2,
+          "file": "第002回.txt",
+          "chars": 6986,
+          "sha256": "04761c191b76732466881dd6abe3fe911c3310a5519a5ad00be62d0aab7d1eaa"
+        },
+        {
+          "no": 3,
+          "file": "第003回.txt",
+          "chars": 7137,
+          "sha256": "4554341bdf54e8742c21030f3d0b86c2c16b0597cea88eea05c23f4a1c497a7b"
+        },
+        {
+          "no": 4,
+          "file": "第004回.txt",
+          "chars": 6801,
+          "sha256": "768d09619068841d46f99b5d2ad81091ce58e8ff2ebe7abd1e04079ffec4de76"
+        },
+        {
+          "no": 5,
+          "file": "第005回.txt",
+          "chars": 6394,
+          "sha256": "3e02a28fc33dace7d6e56001e91eca93c3f703bde701bf7a88e9f1ef53515678"
+        },
+        {
+          "no": 6,
+          "file": "第006回.txt",
+          "chars": 6659,
+          "sha256": "7c794baae77644a90273c54a28bd8f4c1f8bca7e831d626160e86eadaeda976c"
+        },
+        {
+          "no": 7,
+          "file": "第007回.txt",
+          "chars": 5361,
+          "sha256": "3122f590a37785ef20aba5b585778d9c8c028f505dc7a417a60025bcec62d858"
+        },
+        {
+          "no": 8,
+          "file": "第008回.txt",
+          "chars": 6601,
+          "sha256": "b4e4db24474452276fbce8a250638607342c18679778221c7f3fb8ccec4c54a7"
+        },
+        {
+          "no": 9,
+          "file": "第009回.txt",
+          "chars": 6989,
+          "sha256": "c0d2ff549de8ed49802e07da53949d09bd2ec4bccaefd7ecd2f2a3b6e988b38e"
+        },
+        {
+          "no": 10,
+          "file": "第010回.txt",
+          "chars": 8464,
+          "sha256": "bdcf2677f89953d59b091725efd8c716e35d9f563ab69e1d2029b217c0452dec"
+        },
+        {
+          "no": 11,
+          "file": "第011回.txt",
+          "chars": 7105,
+          "sha256": "7bb31d5c4f52f427d67b6e79d01593e9b6ee7b6ef120b7a7febc68092715f2bb"
+        },
+        {
+          "no": 12,
+          "file": "第012回.txt",
+          "chars": 9711,
+          "sha256": "9557a3e751dbfc2e60bb88e709647629cc32faf6d711e29cb138f7aa3644f762"
+        },
+        {
+          "no": 13,
+          "file": "第013回.txt",
+          "chars": 6335,
+          "sha256": "a8ecaee3befb9c17d845f7ae598ffaf3df1c033ce76f0899bf48626c3bead196"
+        },
+        {
+          "no": 14,
+          "file": "第014回.txt",
+          "chars": 8562,
+          "sha256": "a589d500f8e959383a9456234bf2422f18bdf8ed3719fd4593ce4a8588102857"
+        },
+        {
+          "no": 15,
+          "file": "第015回.txt",
+          "chars": 7295,
+          "sha256": "f048b47dc9bfbb3a32517f19e56390cfbf17c80fa95231488dfc33435fbd26ef"
+        },
+        {
+          "no": 16,
+          "file": "第016回.txt",
+          "chars": 7723,
+          "sha256": "a2316539e1ee5d1e82f5f328827973d5c8e5876a3bcec3f1072575c56e7452c6"
+        },
+        {
+          "no": 17,
+          "file": "第017回.txt",
+          "chars": 8344,
+          "sha256": "5029ab0c9caf6569ef8bf669cb61ce49bdde11621b605871adaaa9469736fbfc"
+        },
+        {
+          "no": 18,
+          "file": "第018回.txt",
+          "chars": 5895,
+          "sha256": "fa2b89cc3502a5a5d8d9e5a0700124b2b8c75816e3b46a5497177de9f4a90a8f"
+        },
+        {
+          "no": 19,
+          "file": "第019回.txt",
+          "chars": 6840,
+          "sha256": "e7cfec2cf9b1e59080921566e80c374371b314f1ff819645bfd561434c4ad4db"
+        },
+        {
+          "no": 20,
+          "file": "第020回.txt",
+          "chars": 7134,
+          "sha256": "65e2d18acb8edaf05cfe7d304256d47da3e7e3b395d65b066fdfc221653ce95d"
+        },
+        {
+          "no": 21,
+          "file": "第021回.txt",
+          "chars": 7026,
+          "sha256": "6449dd157d48257bbbf8206f11816bc1538662748f86929e97eff5d19372dcb1"
+        },
+        {
+          "no": 22,
+          "file": "第022回.txt",
+          "chars": 6686,
+          "sha256": "dddf82c6d3c5b1b72409cadf954ff5860778f4afb3cc51f9a80f1225bab7ef9c"
+        },
+        {
+          "no": 23,
+          "file": "第023回.txt",
+          "chars": 7369,
+          "sha256": "a9b54d95eba20b896e2ce6243fd81beee1b6a5e4127edef82f3c9ddc8e56c3db"
+        },
+        {
+          "no": 24,
+          "file": "第024回.txt",
+          "chars": 7502,
+          "sha256": "d44f33351b86487aa9403870007011d947059a070f687339651a39286fd21707"
+        },
+        {
+          "no": 25,
+          "file": "第025回.txt",
+          "chars": 7605,
+          "sha256": "f80998cad84073ad47b9cfc6af93098bc3309dac5b0261cebd0fdc76d74503e8"
+        },
+        {
+          "no": 26,
+          "file": "第026回.txt",
+          "chars": 6848,
+          "sha256": "2926e18dd5c4edb57c66496244c175622788a469f3a35c84e6e47c7b88abad2e"
+        },
+        {
+          "no": 27,
+          "file": "第027回.txt",
+          "chars": 7150,
+          "sha256": "f6f1a7fd22a70ba0d66cf1dfa54fb8e1c12529d3af95bb5eab191d5e4c118608"
+        },
+        {
+          "no": 28,
+          "file": "第028回.txt",
+          "chars": 6416,
+          "sha256": "aa062f4f06a6be4c24d79dd5ed489d1687df1fde3e70a2d9d252a23d7d684f03"
+        },
+        {
+          "no": 29,
+          "file": "第029回.txt",
+          "chars": 6375,
+          "sha256": "418fa3aaccffe9e5cccdf02f34815e4b2722c07113acb67a05c7ea4e9ab92083"
+        },
+        {
+          "no": 30,
+          "file": "第030回.txt",
+          "chars": 8098,
+          "sha256": "0aa762ce11738cee1ebdad67153c9f854597ff3a841fba2a324a93ebaff19355"
+        },
+        {
+          "no": 31,
+          "file": "第031回.txt",
+          "chars": 8756,
+          "sha256": "e6bf6d85a1de2a31e3c8d3aed89c7b8364839de39108891868f77522cc47d0e6"
+        },
+        {
+          "no": 32,
+          "file": "第032回.txt",
+          "chars": 7992,
+          "sha256": "c3ebdad80914a5a829a5b094a09676d2188081608210966d1ddd3f3f1c66127b"
+        },
+        {
+          "no": 33,
+          "file": "第033回.txt",
+          "chars": 7912,
+          "sha256": "e1f997bea55cba28ff41d605a018365f8b51995c77197bd9bed86b7fcb6a380a"
+        },
+        {
+          "no": 34,
+          "file": "第034回.txt",
+          "chars": 8095,
+          "sha256": "633142d750aa7f2d8ed61a191fc9c542d09031572ae9ae9e958cbb0423d3a682"
+        },
+        {
+          "no": 35,
+          "file": "第035回.txt",
+          "chars": 6814,
+          "sha256": "062c62cc7826d211ea5ee6668ffa19089e891ef202fb695d3c9c2fc6be1cbc6f"
+        },
+        {
+          "no": 36,
+          "file": "第036回.txt",
+          "chars": 7162,
+          "sha256": "56e6fe4ed278e4f317c547f11909095bb12f03dc0846f3b142f33408b5f9accb"
+        },
+        {
+          "no": 37,
+          "file": "第037回.txt",
+          "chars": 8171,
+          "sha256": "d65f7dfa3de8919f66e0287f9fcdb0254cd35b2571821d0eec7cc2975fe42dc1"
+        },
+        {
+          "no": 38,
+          "file": "第038回.txt",
+          "chars": 7475,
+          "sha256": "0943fe741308e80d1bafd3cab5d88dcd827f2d9cf264ca5d69a723f2d644e3dd"
+        },
+        {
+          "no": 39,
+          "file": "第039回.txt",
+          "chars": 7807,
+          "sha256": "8e4164f259ec73037af6dc81ee32302d5e0d4da98cf9f55bd72cb5746ea63220"
+        },
+        {
+          "no": 40,
+          "file": "第040回.txt",
+          "chars": 7607,
+          "sha256": "5405f0dfcaf3a29fda44cecafa5f406c8dd0dfb0a1cd8603602a1633a7f3484d"
+        },
+        {
+          "no": 41,
+          "file": "第041回.txt",
+          "chars": 7885,
+          "sha256": "820b8d6dd36c57f755b7ff1798a16bc4565da65af0bc998225277c265b542a3c"
+        },
+        {
+          "no": 42,
+          "file": "第042回.txt",
+          "chars": 8262,
+          "sha256": "e33fe4c0897abcf6ce42cf2a56497998bdbf8698330efa2114001bf0ff40e1ac"
+        },
+        {
+          "no": 43,
+          "file": "第043回.txt",
+          "chars": 7938,
+          "sha256": "753cedece2f76b5c23dba3122bb9a3d06fef547857fde17e8a1b07071c7f56d9"
+        },
+        {
+          "no": 44,
+          "file": "第044回.txt",
+          "chars": 8108,
+          "sha256": "2a399afc38f9fd5e238848b29b416db5ec98cf6c5764b519b987a22651ab3063"
+        },
+        {
+          "no": 45,
+          "file": "第045回.txt",
+          "chars": 7193,
+          "sha256": "a6756c612650b60a431e163c7e6df6d178828b98de639ab0502b57d9eb802178"
+        },
+        {
+          "no": 46,
+          "file": "第046回.txt",
+          "chars": 7923,
+          "sha256": "d683682c318f560acb34c33ca5161db8c29e8bdbc258bf10bac51b159402d5ef"
+        },
+        {
+          "no": 47,
+          "file": "第047回.txt",
+          "chars": 7801,
+          "sha256": "95f6af3527f61ee203b9032b0c218ada0d75cd3457ea41bff6c6923ef4dc1f73"
+        },
+        {
+          "no": 48,
+          "file": "第048回.txt",
+          "chars": 6476,
+          "sha256": "0a9c0cfcd188ce28e42d9e43e08b3c1192b56f9c6c365ef673ee1350e1586a2d"
+        },
+        {
+          "no": 49,
+          "file": "第049回.txt",
+          "chars": 7570,
+          "sha256": "8bdca0d2a047eba3ae81dddee109b2192236f0ae6640baa51d3660c8d68a7a84"
+        },
+        {
+          "no": 50,
+          "file": "第050回.txt",
+          "chars": 6644,
+          "sha256": "6030e9fbe435e6cadcb7b5fd14a4d384a73e0f0c0997fac905688c5f23256602"
+        },
+        {
+          "no": 51,
+          "file": "第051回.txt",
+          "chars": 6981,
+          "sha256": "967fbeb12f643546d9f5df8f8d817e5f65fce6d7a62405eecd142000679aeb64"
+        },
+        {
+          "no": 52,
+          "file": "第052回.txt",
+          "chars": 7642,
+          "sha256": "69f0d38fb2d8753eddd83eb5dae167275cdfc92056aed18d4beabf398cec05b3"
+        },
+        {
+          "no": 53,
+          "file": "第053回.txt",
+          "chars": 7812,
+          "sha256": "cb9f9a57464ac4e585a118c96d53520033a10b766ba61b8d5668a5c86e82071f"
+        },
+        {
+          "no": 54,
+          "file": "第054回.txt",
+          "chars": 7059,
+          "sha256": "350d01e111c34057520abc5a586b0c53c3de8913eb0c74c5cbe9cc398cffe3b0"
+        },
+        {
+          "no": 55,
+          "file": "第055回.txt",
+          "chars": 7502,
+          "sha256": "870bd1052301c7ae20156029fce6f8886bae22201ec9dd5a2b142a0bf74eba87"
+        },
+        {
+          "no": 56,
+          "file": "第056回.txt",
+          "chars": 7589,
+          "sha256": "bce2d2f70322e126c9d02ac1a2cc5493ba751115d37b69167f41052ce1a7688c"
+        },
+        {
+          "no": 57,
+          "file": "第057回.txt",
+          "chars": 6712,
+          "sha256": "1de7588aeaab20e4614a1e222878c11470510af7469babec73b4ef4ece0005d7"
+        },
+        {
+          "no": 58,
+          "file": "第058回.txt",
+          "chars": 6500,
+          "sha256": "0e0763a5fd235f05ecbeaf83d6e963bbdb43787c8806172905af78c2a5120e8b"
+        },
+        {
+          "no": 59,
+          "file": "第059回.txt",
+          "chars": 7451,
+          "sha256": "ac6b2a08ed08890f62d702ebc6cf536e004563bfdaae37832a770e895a8ce1d0"
+        },
+        {
+          "no": 60,
+          "file": "第060回.txt",
+          "chars": 6975,
+          "sha256": "e6ff6b6ce07d14f7559f8a32604436ccd05776c92d02d073f72a1d969a7b831d"
+        },
+        {
+          "no": 61,
+          "file": "第061回.txt",
+          "chars": 7639,
+          "sha256": "3762e404429852ab95d76eb209397496c91dc4cba7ea14147880a7fd12b3edb0"
+        },
+        {
+          "no": 62,
+          "file": "第062回.txt",
+          "chars": 6778,
+          "sha256": "bdb2ea2079264b8e6091926a4475c62f7565e497710e02ca6d49105d03e1f79c"
+        },
+        {
+          "no": 63,
+          "file": "第063回.txt",
+          "chars": 6931,
+          "sha256": "cec2856d4f0afbce08912ae147e12633138fd910f6e77cf8eb708517d96fc3fa"
+        },
+        {
+          "no": 64,
+          "file": "第064回.txt",
+          "chars": 7086,
+          "sha256": "0dbcb94bf7cde78603547e655bd29509ad8301e0384ddeba273c4febad9fbbbb"
+        },
+        {
+          "no": 65,
+          "file": "第065回.txt",
+          "chars": 6562,
+          "sha256": "4cc6ce2751aab2b00314fd4bb5fb874dd612c7f96ce8f470aaac8652509346db"
+        },
+        {
+          "no": 66,
+          "file": "第066回.txt",
+          "chars": 6524,
+          "sha256": "cb728e767a89fb7b42bb33e212a4a1b83bb4be33f66b3c54a21ad99022fdd3ac"
+        },
+        {
+          "no": 67,
+          "file": "第067回.txt",
+          "chars": 7034,
+          "sha256": "7639ad5f86eb8ec8acf1952fcb327564e381990f07b0c42f6ce35a484c1aa26d"
+        },
+        {
+          "no": 68,
+          "file": "第068回.txt",
+          "chars": 6990,
+          "sha256": "d5aac9d0d622b392a13a81d5e8ed616718d8c2c78c2ea2dc455137c8c1695c61"
+        },
+        {
+          "no": 69,
+          "file": "第069回.txt",
+          "chars": 7331,
+          "sha256": "a98038665779e53441c3efc2b565bbdec081054c8474b07a9c880c5b89ca6eb7"
+        },
+        {
+          "no": 70,
+          "file": "第070回.txt",
+          "chars": 7753,
+          "sha256": "24ea2a8eb95bdfc09038c1c0119b90d1b65e6076ac8816fbf311bccdb51172b0"
+        },
+        {
+          "no": 71,
+          "file": "第071回.txt",
+          "chars": 7552,
+          "sha256": "3856f225a22bf78df99d28a74fbbf788df15d62d1b78a368ff9f99a3fbdb0880"
+        },
+        {
+          "no": 72,
+          "file": "第072回.txt",
+          "chars": 7772,
+          "sha256": "f3b9dc69381fbdc4f7430429dd39dee1d688a4715a6c7f3695e886d93313f952"
+        },
+        {
+          "no": 73,
+          "file": "第073回.txt",
+          "chars": 8030,
+          "sha256": "49f3292f785839484bfc38a2b168e819538936c16101a5a144bdbe056ce1ac21"
+        },
+        {
+          "no": 74,
+          "file": "第074回.txt",
+          "chars": 7891,
+          "sha256": "d818713531a0366ece33b7ea28da6c6866d381728b42de8130f29241a4fd197b"
+        },
+        {
+          "no": 75,
+          "file": "第075回.txt",
+          "chars": 7729,
+          "sha256": "8e934078aa84b4983f5a10bd877f7ed7654f5c90ebc8b9358b8b4962416f234a"
+        },
+        {
+          "no": 76,
+          "file": "第076回.txt",
+          "chars": 8012,
+          "sha256": "e3062d2439159e84fd57011b9c0334005a254ebec2f4f5ee4f5672498dd395b8"
+        },
+        {
+          "no": 77,
+          "file": "第077回.txt",
+          "chars": 8041,
+          "sha256": "d630356795acffca03b18c0825ff56eb5e37373fc5c7d5e8470d869bc9a0e701"
+        },
+        {
+          "no": 78,
+          "file": "第078回.txt",
+          "chars": 6502,
+          "sha256": "c05eaa6233757371f5f2ea3e7e2265ed0d1c90fee7b3329340c7a679d40918e9"
+        },
+        {
+          "no": 79,
+          "file": "第079回.txt",
+          "chars": 6256,
+          "sha256": "9d2b3d535af871bf243b05065ecfaa1dafd339a03d047b902ecd1a844bd401cf"
+        },
+        {
+          "no": 80,
+          "file": "第080回.txt",
+          "chars": 6984,
+          "sha256": "1472a871481323ab1ce8147c3ecedac7d6a737565dbda8290cce69e5d990aa3f"
+        },
+        {
+          "no": 81,
+          "file": "第081回.txt",
+          "chars": 7255,
+          "sha256": "d227f6890ee24195c35f4731442441e139104d393dc149663227f6945191c6d2"
+        },
+        {
+          "no": 82,
+          "file": "第082回.txt",
+          "chars": 7655,
+          "sha256": "7f51e8bddffa5c18b12d210c140ef92d8d8c2487df5a63afeffd6aa2899421dc"
+        },
+        {
+          "no": 83,
+          "file": "第083回.txt",
+          "chars": 6854,
+          "sha256": "64c1aba4ed603975477f10a9ab6c44bb2db2cbc374760872627ae5244e2af4dc"
+        },
+        {
+          "no": 84,
+          "file": "第084回.txt",
+          "chars": 7331,
+          "sha256": "62f8fd6266064656a072edc6658142ca6beff21a05aa4471c3741d943e824ee2"
+        },
+        {
+          "no": 85,
+          "file": "第085回.txt",
+          "chars": 7566,
+          "sha256": "383bf9cbcd937992b7d48b8ee596e02b88ef21d04220f9552abe039c2dab8d65"
+        },
+        {
+          "no": 86,
+          "file": "第086回.txt",
+          "chars": 7700,
+          "sha256": "68a19ca24bcacbe119d0e78a7df7e5d6e8e4454f3bc4a28d3ecc2e8f255f65e2"
+        },
+        {
+          "no": 87,
+          "file": "第087回.txt",
+          "chars": 6629,
+          "sha256": "ddb4df6bfe794a709bfe20599806664f7f67552420b9d85d009f6837f2aabb5c"
+        },
+        {
+          "no": 88,
+          "file": "第088回.txt",
+          "chars": 6504,
+          "sha256": "2404d76b479d9fa0cbc8232cf33b2932fde6d0c1e02394ca914cb60b36fad517"
+        },
+        {
+          "no": 89,
+          "file": "第089回.txt",
+          "chars": 6268,
+          "sha256": "249e39f26615a9338925917c98f082cd8a4054f775c9fb4bfaefae232918771f"
+        },
+        {
+          "no": 90,
+          "file": "第090回.txt",
+          "chars": 6727,
+          "sha256": "b45f580f112db4a5cf91fb4694a2ed7b6db32b75cb8867662d70ac9064399d5c"
+        },
+        {
+          "no": 91,
+          "file": "第091回.txt",
+          "chars": 6942,
+          "sha256": "e0ee631ddeff445c99e5fdc45030aeca32f9da438030768a0062a91b8313ddeb"
+        },
+        {
+          "no": 92,
+          "file": "第092回.txt",
+          "chars": 7184,
+          "sha256": "651d91f4eb00c05c38f6c25f3681c952f9a3806f4ce2ad5193d2fd15e8ab99dd"
+        },
+        {
+          "no": 93,
+          "file": "第093回.txt",
+          "chars": 6607,
+          "sha256": "8c21f0cf9a91701a92f510b96907b739d85c15348a323d838f34a798f753d245"
+        },
+        {
+          "no": 94,
+          "file": "第094回.txt",
+          "chars": 5669,
+          "sha256": "880417a56f2e854c88f62a5f94ba9284198a62b5099b7847b1278c166fb89445"
+        },
+        {
+          "no": 95,
+          "file": "第095回.txt",
+          "chars": 6382,
+          "sha256": "2cba51d2f88c16b443a628752332ccdf56b3ccf9fbeaa1982468d61cf5795a76"
+        },
+        {
+          "no": 96,
+          "file": "第096回.txt",
+          "chars": 6050,
+          "sha256": "ff4807805226d86169531f404ceeef4e291d220cae9b211650c0b1a3ef7d238a"
+        },
+        {
+          "no": 97,
+          "file": "第097回.txt",
+          "chars": 8710,
+          "sha256": "d06aa1be3a9efd710ba9b6723f1344960a52c74b5cb823185b1f7e3759b8176d"
+        },
+        {
+          "no": 98,
+          "file": "第098回.txt",
+          "chars": 7462,
+          "sha256": "a006f4973ae51330391cfcedf6df949e65fe13638827ba97da9a916e7eac50bd"
+        },
+        {
+          "no": 99,
+          "file": "第099回.txt",
+          "chars": 4815,
+          "sha256": "22fb5c2716c8eefd88e5ec53ac101f25858d0dbd4e16184e9f35e118457bf980"
+        },
+        {
+          "no": 100,
+          "file": "第100回.txt",
+          "chars": 6238,
+          "sha256": "c27b557c937fdb8d1ea5da9556c436a44630d18b6685468ec4c16c425304cddf"
+        }
+      ]
+    }
+  ]
+}

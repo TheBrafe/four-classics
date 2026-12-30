@@ -1,0 +1,474 @@
+{"book": "HLM", "chapter": 1, "clause": "甄士隐梦幻识通灵", "event": "甄士隐梦幻识通灵", "people": ["HLM-P-0038"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 1, "clause": "贾雨村风尘怀闺秀", "event": "贾雨村风尘怀闺秀", "people": ["HLM-P-0039"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 2, "clause": "冷子兴演说荣国府", "event": "冷子兴演说荣国府", "people": ["HLM-P-0098"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 3, "clause": "金陵城起复贾雨村", "event": "金陵城起复贾雨村", "people": ["HLM-P-0039"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 3, "clause": "荣国府收养林黛玉", "event": "荣国府收养林黛玉", "people": ["HLM-P-0008"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 6, "clause": "贾宝玉初试云雨情", "event": "贾宝玉初试云雨情", "people": ["HLM-P-0013"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 6, "clause": "刘姥姥一进荣国府", "event": "刘姥姥一进荣国府", "people": ["HLM-P-0096"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 7, "clause": "送宫花周瑞叹英莲", "event": "送宫花周瑞叹英莲", "people": ["HLM-P-0069"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 7, "clause": "谈肆业秦钟结宝玉", "event": "谈肆业秦钟结宝玉", "people": ["HLM-P-0092"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 8, "clause": "薛宝钗小恙梨香院", "event": "薛宝钗小恙梨香院", "people": ["HLM-P-0032"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 8, "clause": "贾宝玉大醉绛芸轩", "event": "贾宝玉大醉绛芸轩", "people": ["HLM-P-0013"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 11, "clause": "见熙凤贾瑞起淫心", "event": "见熙凤贾瑞起淫心", "people": ["HLM-P-0015", "HLM-P-0027"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 12, "clause": "王熙凤毒设相思局", "event": "王熙凤毒设相思局", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 13, "clause": "秦可卿死封龙禁尉", "event": "秦可卿死封龙禁尉", "people": ["HLM-P-0022"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 13, "clause": "王熙凤协理宁国府", "event": "王熙凤协理宁国府", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 14, "clause": "林如海捐馆扬州城", "event": "林如海捐馆扬州城", "people": ["HLM-P-0007"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 14, "clause": "贾宝玉路谒北静王", "event": "贾宝玉路谒北静王", "people": ["HLM-P-0013", "HLM-P-0087"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 15, "clause": "王凤姐弄权铁槛寺", "event": "王凤姐弄权铁槛寺", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 15, "clause": "秦鲸卿得趣馒头庵", "event": "秦鲸卿得趣馒头庵", "people": ["HLM-P-0092"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 16, "clause": "贾元春才选凤藻宫", "event": "贾元春才选凤藻宫", "people": ["HLM-P-0009"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 16, "clause": "秦鲸卿夭逝黄泉路", "event": "秦鲸卿夭逝黄泉路", "people": ["HLM-P-0092"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 18, "clause": "林黛玉误剪香袋囊", "event": "林黛玉误剪香袋囊", "people": ["HLM-P-0008"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 18, "clause": "贾元春归省庆元宵", "event": "贾元春归省庆元宵", "people": ["HLM-P-0009"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 20, "clause": "王熙凤正言弹妒意", "event": "王熙凤正言弹妒意", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 20, "clause": "林黛玉俏语谑娇音", "event": "林黛玉俏语谑娇音", "people": ["HLM-P-0008"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 21, "clause": "贤袭人娇嗔箴宝玉", "event": "贤袭人娇嗔箴宝玉", "people": ["HLM-P-0045"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 21, "clause": "俏平儿软语救贾琏", "event": "俏平儿软语救贾琏", "people": ["HLM-P-0014", "HLM-P-0016"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 22, "clause": "制灯迷贾政悲谶语", "event": "制灯迷贾政悲谶语", "people": ["HLM-P-0004"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 24, "clause": "醉金刚轻财尚义侠", "event": "醉金刚轻财尚义侠", "people": ["HLM-P-0099"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 28, "clause": "蒋玉菡情赠茜香罗", "event": "蒋玉菡情赠茜香罗", "people": ["HLM-P-0091"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 28, "clause": "薛宝钗羞笼红麝串", "event": "薛宝钗羞笼红麝串", "people": ["HLM-P-0032"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 30, "clause": "宝钗借扇机带双敲", "event": "宝钗借扇机带双敲", "people": ["HLM-P-0032"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 30, "clause": "龄官划蔷痴及局外", "event": "龄官划蔷痴及局外", "people": ["HLM-P-0074"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 32, "clause": "含耻辱情烈死金钏", "event": "含耻辱情烈死金钏", "people": ["HLM-P-0055"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 35, "clause": "白玉钏亲尝莲叶羹", "event": "白玉钏亲尝莲叶羹", "people": ["HLM-P-0056"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 35, "clause": "黄金莺巧结梅花络", "event": "黄金莺巧结梅花络", "people": ["HLM-P-0062"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 40, "clause": "史太君两宴大观园", "event": "史太君两宴大观园", "people": ["HLM-P-0001"], "places": ["HLM-45af3580b26432"], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 40, "clause": "金鸳鸯三宣牙牌令", "event": "金鸳鸯三宣牙牌令", "people": ["HLM-P-0054"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 42, "clause": "蘅芜君兰言解疑癖", "event": "蘅芜君兰言解疑癖", "people": ["HLM-P-0032"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 44, "clause": "变生不测凤姐泼醋", "event": "变生不测凤姐泼醋", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 44, "clause": "喜出望外平儿理妆", "event": "喜出望外平儿理妆", "people": ["HLM-P-0016"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 46, "clause": "鸳鸯女誓绝鸳鸯偶", "event": "鸳鸯女誓绝鸳鸯偶", "people": ["HLM-P-0054"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 47, "clause": "呆霸王调情遭苦打", "event": "呆霸王调情遭苦打", "people": ["HLM-P-0033"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 51, "clause": "胡庸医乱用虎狼药", "event": "胡庸医乱用虎狼药", "people": ["HLM-P-0105"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 52, "clause": "俏平儿情掩虾须镯", "event": "俏平儿情掩虾须镯", "people": ["HLM-P-0016"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 52, "clause": "勇晴雯病补雀金裘", "event": "勇晴雯病补雀金裘", "people": ["HLM-P-0046"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 54, "clause": "史太君破陈腐旧套", "event": "史太君破陈腐旧套", "people": ["HLM-P-0001"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 54, "clause": "王熙凤效戏彩斑衣", "event": "王熙凤效戏彩斑衣", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 56, "clause": "敏探春兴利除宿弊", "event": "敏探春兴利除宿弊", "people": ["HLM-P-0011"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 56, "clause": "时宝钗小惠全大体", "event": "时宝钗小惠全大体", "people": ["HLM-P-0032"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 57, "clause": "慧紫鹃情辞试忙玉", "event": "慧紫鹃情辞试忙玉", "people": ["HLM-P-0051"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 61, "clause": "判冤决狱平儿行权", "event": "判冤决狱平儿行权", "people": ["HLM-P-0016"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 62, "clause": "憨湘云醉眠芍药裀", "event": "憨湘云醉眠芍药裀", "people": ["HLM-P-0042"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 62, "clause": "呆香菱情解石榴裙", "event": "呆香菱情解石榴裙", "people": ["HLM-P-0037"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 65, "clause": "尤三姐思嫁柳二郎", "event": "尤三姐思嫁柳二郎", "people": ["HLM-P-0095"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 67, "clause": "讯家童凤姐蓄阴谋", "event": "讯家童凤姐蓄阴谋", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 68, "clause": "酸凤姐大闹宁国府", "event": "酸凤姐大闹宁国府", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 70, "clause": "林黛玉重建桃花社", "event": "林黛玉重建桃花社", "people": ["HLM-P-0008"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 70, "clause": "史湘云偶填柳絮词", "event": "史湘云偶填柳絮词", "people": ["HLM-P-0042"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 71, "clause": "鸳鸯女无意遇鸳鸯", "event": "鸳鸯女无意遇鸳鸯", "people": ["HLM-P-0054"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 72, "clause": "王熙凤恃强羞说病", "event": "王熙凤恃强羞说病", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 79, "clause": "薛文龙悔娶河东狮", "event": "薛文龙悔娶河东狮", "people": ["HLM-P-0033"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 79, "clause": "贾迎春误嫁中山狼", "event": "贾迎春误嫁中山狼", "people": ["HLM-P-0010"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 80, "clause": "懦弱迎春肠回九曲姣怯香菱病入膏肓", "event": "懦弱迎春肠回九曲姣怯香菱病入膏肓", "people": ["HLM-P-0010", "HLM-P-0037"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 83, "clause": "省宫闱贾元妃染恙", "event": "省宫闱贾元妃染恙", "people": ["HLM-P-0009"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 83, "clause": "闹闺阃薛宝钗吞声", "event": "闹闺阃薛宝钗吞声", "people": ["HLM-P-0032"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 84, "clause": "探惊风贾环重结怨", "event": "探惊风贾环重结怨", "people": ["HLM-P-0025"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 85, "clause": "贾存周报升郎中任", "event": "贾存周报升郎中任", "people": ["HLM-P-0004"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 88, "clause": "正家法贾珍鞭悍仆", "event": "正家法贾珍鞭悍仆", "people": ["HLM-P-0019"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 92, "clause": "评女传巧姐慕贤良", "event": "评女传巧姐慕贤良", "people": ["HLM-P-0030"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 92, "clause": "玩母珠贾政参聚散", "event": "玩母珠贾政参聚散", "people": ["HLM-P-0004"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 94, "clause": "宴海棠贾母赏花妖", "event": "宴海棠贾母赏花妖", "people": ["HLM-P-0001"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 95, "clause": "因讹成实元妃薨逝", "event": "因讹成实元妃薨逝", "people": ["HLM-P-0009"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 96, "clause": "瞒消息凤姐设奇谋", "event": "瞒消息凤姐设奇谋", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 96, "clause": "泄机关颦儿迷本性", "event": "泄机关颦儿迷本性", "people": ["HLM-P-0008"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 97, "clause": "林黛玉焚稿断痴情", "event": "林黛玉焚稿断痴情", "people": ["HLM-P-0008"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 97, "clause": "薛宝钗出闺成大礼", "event": "薛宝钗出闺成大礼", "people": ["HLM-P-0032"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 100, "clause": "破好事香菱结深恨", "event": "破好事香菱结深恨", "people": ["HLM-P-0037"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 103, "clause": "施毒计金桂自焚身", "event": "施毒计金桂自焚身", "people": ["HLM-P-0036"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 103, "clause": "昧真禅雨村空遇旧", "event": "昧真禅雨村空遇旧", "people": ["HLM-P-0039"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 104, "clause": "醉金刚小鳅生大浪", "event": "醉金刚小鳅生大浪", "people": ["HLM-P-0099"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 106, "clause": "王熙凤致祸抱羞惭", "event": "王熙凤致祸抱羞惭", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 107, "clause": "散余资贾母明大义", "event": "散余资贾母明大义", "people": ["HLM-P-0001"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 109, "clause": "候芳魂五儿承错爱", "event": "候芳魂五儿承错爱", "people": ["HLM-P-0072"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 110, "clause": "史太君寿终归地府", "event": "史太君寿终归地府", "people": ["HLM-P-0001"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 110, "clause": "王凤姐力诎失人心", "event": "王凤姐力诎失人心", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 111, "clause": "鸳鸯女殉主登太虚", "event": "鸳鸯女殉主登太虚", "people": ["HLM-P-0054"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 113, "clause": "忏宿冤凤姐托村妪", "event": "忏宿冤凤姐托村妪", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 114, "clause": "王熙凤历幻返金陵", "event": "王熙凤历幻返金陵", "people": ["HLM-P-0015"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 115, "clause": "惑偏私惜春矢素志", "event": "惑偏私惜春矢素志", "people": ["HLM-P-0012"], "places": [], "model": "deepseek-flash"}
+{"book": "HLM", "chapter": 120, "clause": "甄士隐详说太虚情", "event": "甄士隐详说太虚情", "people": ["HLM-P-0038"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 2, "clause": "张翼德怒鞭督邮", "event": "张翼德怒鞭督邮", "people": ["SANGUO-bc9aa7afe8d795"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 3, "clause": "议温明董卓叱丁原", "event": "议温明董卓叱丁原", "people": ["SANGUO-cb8d32ba87761d"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 3, "clause": "馈金珠李肃说吕布", "event": "馈金珠李肃说吕布", "people": ["SANGUO-3680d7bbdb4c1a"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 4, "clause": "谋董贼孟德献刀", "event": "谋董贼孟德献刀", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 5, "clause": "发矫诏诸镇应曹公", "event": "发矫诏诸镇应曹公", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 5, "clause": "破关兵三英战吕布", "event": "三英战吕布", "people": ["SANGUO-3680d7bbdb4c1a"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 6, "clause": "焚金阙董卓行凶", "event": "焚金阙董卓行凶", "people": ["SANGUO-cb8d32ba87761d"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 6, "clause": "匿玉玺孙坚背约", "event": "匿玉玺孙坚背约", "people": ["SANGUO-c8313ab39dac5a"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 7, "clause": "袁绍磐河战公孙", "event": "袁绍磐河战公孙", "people": ["SANGUO-f181162e01d34b"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 7, "clause": "孙坚跨江击刘表", "event": "孙坚跨江击刘表", "people": ["SANGUO-5024203d805cf6", "SANGUO-c8313ab39dac5a"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 9, "clause": "除暴凶吕布助司徒", "event": "除暴凶吕布助司徒", "people": ["SANGUO-3680d7bbdb4c1a"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 10, "clause": "勤王室马腾举义", "event": "勤王室马腾举义", "people": ["SANGUO-79a64e18636dc0"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 10, "clause": "报父仇曹操兴师", "event": "报父仇曹操兴师", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 11, "clause": "刘皇叔北海救孔融", "event": "刘皇叔北海救孔融", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 11, "clause": "吕温侯濮阳破曹操", "event": "吕温侯濮阳破曹操", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 12, "clause": "曹孟德大战吕布", "event": "曹孟德大战吕布", "people": ["SANGUO-3680d7bbdb4c1a", "SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 14, "clause": "曹孟德移驾幸许都", "event": "曹孟德移驾幸许都", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 14, "clause": "吕奉先乘夜袭徐郡", "event": "吕奉先乘夜袭徐郡", "people": ["SANGUO-3680d7bbdb4c1a"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 15, "clause": "孙伯符大战严白虎", "event": "孙伯符大战严白虎", "people": ["SANGUO-b44be2134ad449"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 16, "clause": "吕奉先射戟辕门", "event": "吕奉先射戟辕门", "people": ["SANGUO-3680d7bbdb4c1a"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 16, "clause": "曹孟德败师淯水", "event": "曹孟德败师淯水", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 17, "clause": "袁公路大起七军", "event": "袁公路大起七军", "people": ["SANGUO-1e28890a1cf582"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 17, "clause": "曹孟德会合三将", "event": "曹孟德会合三将", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 18, "clause": "夏侯惇拨矢啖睛", "event": "夏侯惇拨矢啖睛", "people": ["SANGUO-6ec10706294e72"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 19, "clause": "下邳城曹操鏖兵", "event": "下邳城曹操鏖兵", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 19, "clause": "白门楼吕布殒命", "event": "白门楼吕布殒命", "people": ["SANGUO-3680d7bbdb4c1a"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 21, "clause": "曹操煮酒论英雄", "event": "曹操煮酒论英雄", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 21, "clause": "关公赚城斩车胄", "event": "关公赚城斩车胄", "people": ["SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 25, "clause": "屯土山关公约三事", "event": "屯土山关公约三事", "people": ["SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 25, "clause": "救白马曹操解重围", "event": "救白马曹操解重围", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 26, "clause": "袁本初败兵折将", "event": "袁本初败兵折将", "people": ["SANGUO-f181162e01d34b"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 26, "clause": "关云长挂印封金", "event": "关云长挂印封金", "people": ["SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 30, "clause": "战官渡本初败绩", "event": "战官渡本初败绩", "people": ["SANGUO-f181162e01d34b"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 30, "clause": "劫乌巢孟德烧粮", "event": "劫乌巢孟德烧粮", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 31, "clause": "曹操仓亭破本初", "event": "曹操仓亭破本初", "people": ["SANGUO-75d0b9d278328e", "SANGUO-f181162e01d34b"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 31, "clause": "玄德荆州依刘表", "event": "玄德荆州依刘表", "people": ["SANGUO-5024203d805cf6", "SANGUO-77a6ed124c7e23"], "places": ["SANGUO-58753b7b7b8064"], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 33, "clause": "曹丕乘乱纳甄氏", "event": "曹丕乘乱纳甄氏", "people": ["SANGUO-1de831baa7604a"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 33, "clause": "郭嘉遗计定辽东", "event": "郭嘉遗计定辽东", "people": ["SANGUO-bebb78e8984972"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 34, "clause": "刘皇叔跃马过檀溪", "event": "刘皇叔跃马过檀溪", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 35, "clause": "玄德南漳逢隐沧", "event": "玄德南漳逢隐沧", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 36, "clause": "玄德用计袭樊城", "event": "玄德用计袭樊城", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 36, "clause": "元直走马荐诸葛", "event": "元直走马荐诸葛", "people": ["SANGUO-0a60c79110994d"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 37, "clause": "刘玄德三顾草庐", "event": "三顾茅庐", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 40, "clause": "诸葛亮火烧新野", "event": "诸葛亮火烧新野", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 41, "clause": "刘玄德携民渡江", "event": "刘玄德携民渡江", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 41, "clause": "赵子龙单骑救主", "event": "赵子龙单骑救主", "people": ["SANGUO-580127facd631d"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 42, "clause": "张翼德大闹长坂桥", "event": "张翼德大闹长坂桥", "people": ["SANGUO-bc9aa7afe8d795"], "places": ["SANGUO-51bdae65b2ddf8"], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 43, "clause": "诸葛亮舌战群儒", "event": "诸葛亮舌战群儒", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 43, "clause": "鲁子敬力排众议", "event": "鲁子敬力排众议", "people": ["SANGUO-0e7639396fd767"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 44, "clause": "孔明用智激周瑜", "event": "孔明用智激周瑜", "people": ["SANGUO-3ba52ffbfbfc3c", "SANGUO-e0eaa1b8f9c4c0"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 44, "clause": "孙权决计破曹操", "event": "孙权决计破曹操", "people": ["SANGUO-75d0b9d278328e", "SANGUO-d8e1aa2a84527f"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 45, "clause": "三江口曹操折兵", "event": "三江口曹操折兵", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 46, "clause": "用奇谋孔明借箭", "event": "用奇谋孔明借箭", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 46, "clause": "献密计黄盖受刑", "event": "献密计黄盖受刑", "people": ["SANGUO-127eff1b0354d5"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 47, "clause": "庞统巧授连环计", "event": "庞统巧授连环计", "people": ["SANGUO-962deca5b5b85c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 48, "clause": "宴长江曹操赋诗", "event": "宴长江曹操赋诗", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 49, "clause": "三江口周瑜纵火", "event": "三江口周瑜纵火", "people": ["SANGUO-e0eaa1b8f9c4c0"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 50, "clause": "诸葛亮智算华容", "event": "诸葛亮智算华容", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 50, "clause": "关云长义释曹操", "event": "关云长义释曹操", "people": ["SANGUO-75d0b9d278328e", "SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 51, "clause": "曹仁大战东吴兵", "event": "曹仁大战东吴兵", "people": ["SANGUO-9c20ea30db074f"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 51, "clause": "孔明一气周公瑾", "event": "孔明一气周公瑾", "people": ["SANGUO-3ba52ffbfbfc3c", "SANGUO-e0eaa1b8f9c4c0"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 52, "clause": "诸葛亮智辞鲁肃", "event": "诸葛亮智辞鲁肃", "people": ["SANGUO-0e7639396fd767", "SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 52, "clause": "赵子龙计取桂阳", "event": "赵子龙计取桂阳", "people": ["SANGUO-580127facd631d"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 53, "clause": "关云长义释黄汉升", "event": "关云长义释黄汉升", "people": ["SANGUO-577a642b8467e5", "SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 53, "clause": "孙仲谋大战张文远", "event": "孙仲谋大战张文远", "people": ["SANGUO-032f12933e2f8b", "SANGUO-d8e1aa2a84527f"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 54, "clause": "刘皇叔洞房续佳偶", "event": "刘皇叔洞房续佳偶", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 55, "clause": "玄德智激孙夫人", "event": "玄德智激孙夫人", "people": ["SANGUO-77a6ed124c7e23", "SANGUO-a7adf3e39a0cc5"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 55, "clause": "孔明二气周公瑾", "event": "孔明二气周公瑾", "people": ["SANGUO-3ba52ffbfbfc3c", "SANGUO-e0eaa1b8f9c4c0"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 56, "clause": "曹操大宴铜雀台", "event": "曹操大宴铜雀台", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 56, "clause": "孔明三气周公瑾", "event": "孔明三气周公瑾", "people": ["SANGUO-3ba52ffbfbfc3c", "SANGUO-e0eaa1b8f9c4c0"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 57, "clause": "耒阳县凤雏理事", "event": "耒阳县凤雏理事", "people": ["SANGUO-962deca5b5b85c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 58, "clause": "马孟起兴兵雪恨", "event": "马孟起兴兵雪恨", "people": ["SANGUO-98df3512e056ab"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 59, "clause": "许诸裸衣斗马超", "event": "许诸裸衣斗马超", "people": ["SANGUO-98df3512e056ab"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 59, "clause": "曹操抹书间韩遂", "event": "曹操抹书间韩遂", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 60, "clause": "庞士元议取西蜀", "event": "庞士元议取西蜀", "people": ["SANGUO-962deca5b5b85c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 61, "clause": "赵云截江夺阿斗", "event": "赵云截江夺阿斗", "people": ["SANGUO-580127facd631d", "SANGUO-9593c8d41a3b8d"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 61, "clause": "孙权遗书退老瞒", "event": "孙权遗书退老瞒", "people": ["SANGUO-d8e1aa2a84527f"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 63, "clause": "诸葛亮痛哭庞统", "event": "诸葛亮痛哭庞统", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 63, "clause": "张翼德义释严颜", "event": "张翼德义释严颜", "people": ["SANGUO-bc9aa7afe8d795"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 64, "clause": "孔明定计捉张任", "event": "孔明定计捉张任", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 65, "clause": "马超大战葭萌关", "event": "马超大战葭萌关", "people": ["SANGUO-98df3512e056ab"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 65, "clause": "刘备自领益州牧", "event": "刘备自领益州牧", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 66, "clause": "关云长单刀赴会", "event": "关云长单刀赴会", "people": ["SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 67, "clause": "曹操平定汉中地", "event": "曹操平定汉中地", "people": ["SANGUO-75d0b9d278328e"], "places": ["SANGUO-d5ded141ad4d25"], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 67, "clause": "张辽威震逍遥津", "event": "张辽威震逍遥津", "people": ["SANGUO-032f12933e2f8b"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 68, "clause": "甘宁百骑劫魏营", "event": "甘宁百骑劫魏营", "people": ["SANGUO-a2aa48f2d66a00"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 68, "clause": "左慈掷杯戏曹操", "event": "左慈掷杯戏曹操", "people": ["SANGUO-75d0b9d278328e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 70, "clause": "猛张飞智取瓦口隘", "event": "猛张飞智取瓦口隘", "people": ["SANGUO-bc9aa7afe8d795"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 70, "clause": "老黄忠计夺天荡山", "event": "老黄忠计夺天荡山", "people": ["SANGUO-577a642b8467e5"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 71, "clause": "占对山黄忠逸待劳", "event": "占对山黄忠逸待劳", "people": ["SANGUO-577a642b8467e5"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 71, "clause": "据汉水赵云寡胜众", "event": "据汉水赵云寡胜众", "people": ["SANGUO-580127facd631d"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 72, "clause": "诸葛亮智取汉中", "event": "诸葛亮智取汉中", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": ["SANGUO-d5ded141ad4d25"], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 73, "clause": "云长攻拔襄阳郡", "event": "云长攻拔襄阳郡", "people": ["SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 74, "clause": "关云长放水淹七军", "event": "关云长放水淹七军", "people": ["SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 75, "clause": "关云长刮骨疗毒", "event": "关云长刮骨疗毒", "people": ["SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 75, "clause": "吕子明白衣渡江", "event": "吕子明白衣渡江", "people": ["SANGUO-ac54c1b71ae66f"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 76, "clause": "关云长败走麦城", "event": "关云长败走麦城", "people": ["SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 77, "clause": "玉泉山关公显圣", "event": "玉泉山关公显圣", "people": ["SANGUO-fe5323ac27bd70"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 77, "clause": "洛阳城曹操感神", "event": "洛阳城曹操感神", "people": ["SANGUO-75d0b9d278328e"], "places": ["SANGUO-b4d3acbb348a74"], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 79, "clause": "兄逼弟曹植赋诗", "event": "兄逼弟曹植赋诗", "people": ["SANGUO-c538e679e43d1b"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 79, "clause": "侄陷叔刘封伏法", "event": "侄陷叔刘封伏法", "people": ["SANGUO-1f3b902f9aae0f"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 80, "clause": "曹丕废帝篡炎刘", "event": "曹丕废帝篡炎刘", "people": ["SANGUO-1de831baa7604a"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 81, "clause": "急兄仇张飞遇害", "event": "急兄仇张飞遇害", "people": ["SANGUO-bc9aa7afe8d795"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 81, "clause": "雪弟恨先主兴兵", "event": "雪弟恨先主兴兵", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 82, "clause": "孙权降魏受九锡", "event": "孙权降魏受九锡", "people": ["SANGUO-d8e1aa2a84527f"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 82, "clause": "先主征吴赏六军", "event": "先主征吴赏六军", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 83, "clause": "战猇亭先主得仇人", "event": "战猇亭先主得仇人", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 84, "clause": "陆逊营烧七百里", "event": "陆逊营烧七百里", "people": ["SANGUO-d6c0baa36ba375"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 84, "clause": "孔明巧布八阵图", "event": "孔明巧布八阵图", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 85, "clause": "刘先主遗诏托孤儿", "event": "刘先主遗诏托孤儿", "people": ["SANGUO-77a6ed124c7e23"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 85, "clause": "诸葛亮安居平五路", "event": "诸葛亮安居平五路", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 86, "clause": "破曹丕徐盛用火攻", "event": "破曹丕徐盛用火攻", "people": ["SANGUO-1de831baa7604a", "SANGUO-615b08c9f13e9e"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 88, "clause": "识诈降三擒孟获", "event": "识诈降三擒孟获", "people": ["SANGUO-d31bb50115ef19"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 90, "clause": "烧藤甲七擒孟获", "event": "烧藤甲七擒孟获", "people": ["SANGUO-d31bb50115ef19"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 92, "clause": "赵子龙力斩五将", "event": "赵子龙力斩五将", "people": ["SANGUO-580127facd631d"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 92, "clause": "诸葛亮智取三城", "event": "诸葛亮智取三城", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 93, "clause": "姜伯约归降孔明", "event": "姜伯约归降孔明", "people": ["SANGUO-2ca714ac013e81", "SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 94, "clause": "诸葛亮乘雪破羌兵", "event": "诸葛亮乘雪破羌兵", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 94, "clause": "司马懿克日擒孟达", "event": "司马懿克日擒孟达", "people": ["SANGUO-ffebde4086f6b4"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 95, "clause": "武侯弹琴退仲达", "event": "武侯弹琴退仲达", "people": ["SANGUO-ffebde4086f6b4"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 96, "clause": "孔明挥泪斩马谡", "event": "孔明挥泪斩马谡", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 97, "clause": "破曹兵姜维诈献书", "event": "破曹兵姜维诈献书", "people": ["SANGUO-2ca714ac013e81"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 99, "clause": "诸葛亮大破魏兵", "event": "诸葛亮大破魏兵", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 99, "clause": "司马懿入寇西蜀", "event": "司马懿入寇西蜀", "people": ["SANGUO-ffebde4086f6b4"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 100, "clause": "武侯斗阵辱仲达", "event": "武侯斗阵辱仲达", "people": ["SANGUO-ffebde4086f6b4"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 102, "clause": "司马懿占北原渭桥", "event": "司马懿占北原渭桥", "people": ["SANGUO-ffebde4086f6b4"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 102, "clause": "诸葛亮造木牛流", "event": "诸葛亮造木牛流", "people": ["SANGUO-3ba52ffbfbfc3c"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 106, "clause": "司马懿诈病赚曹", "event": "司马懿诈病赚曹", "people": ["SANGUO-ffebde4086f6b4"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 107, "clause": "姜维兵败牛头山", "event": "姜维兵败牛头山", "people": ["SANGUO-2ca714ac013e81"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 108, "clause": "丁奉雪中奋短兵", "event": "丁奉雪中奋短兵", "people": ["SANGUO-28891189593305"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 110, "clause": "姜维背水破大敌", "event": "姜维背水破大敌", "people": ["SANGUO-2ca714ac013e81"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 111, "clause": "邓士载智败姜伯约", "event": "邓士载智败姜伯约", "people": ["SANGUO-2ca714ac013e81", "SANGUO-e28aa46a471768"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 111, "clause": "诸葛诞义讨司马昭", "event": "诸葛诞义讨司马昭", "people": ["SANGUO-da21881344beed"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 112, "clause": "取长城伯约鏖兵", "event": "取长城伯约鏖兵", "people": ["SANGUO-2ca714ac013e81"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 113, "clause": "丁奉定计斩孙綝", "event": "丁奉定计斩孙綝", "people": ["SANGUO-28891189593305"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 113, "clause": "姜维斗阵破邓艾", "event": "姜维斗阵破邓艾", "people": ["SANGUO-2ca714ac013e81", "SANGUO-e28aa46a471768"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 114, "clause": "姜维弃粮胜魏兵", "event": "姜维弃粮胜魏兵", "people": ["SANGUO-2ca714ac013e81"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 115, "clause": "诏班师后主信谗", "event": "诏班师后主信谗", "people": ["SANGUO-9593c8d41a3b8d"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 115, "clause": "托屯田姜维避祸", "event": "托屯田姜维避祸", "people": ["SANGUO-2ca714ac013e81"], "places": [], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 116, "clause": "钟会分兵汉中道", "event": "钟会分兵汉中道", "people": ["SANGUO-19371b40c2d18c"], "places": ["SANGUO-d5ded141ad4d25"], "model": "deepseek-flash"}
+{"book": "SANGUO", "chapter": 117, "clause": "邓士载偷度阴平", "event": "邓士载偷度阴平", "people": ["SANGUO-e28aa46a471768"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 2, "clause": "九纹龙大闹史家村", "event": "九纹龙大闹史家村", "people": ["SHUIHU-3ecce4b6dd7964"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 3, "clause": "鲁提辖拳打镇关西", "event": "鲁提辖拳打镇关西", "people": ["SHUIHU-05d81590401a1b", "SHUIHU-e3173bc1ccc5c1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 4, "clause": "赵员外重修文殊院", "event": "赵员外重修文殊院", "people": ["SHUIHU-b3c770578100c7"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 4, "clause": "鲁智深大闹五台山", "event": "鲁智深大闹五台山", "people": ["SHUIHU-e3173bc1ccc5c1"], "places": ["SHUIHU-6dc8302c1e9b71"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 5, "clause": "小霸王醉入销金帐", "event": "小霸王醉入销金帐", "people": ["SHUIHU-c50ef15ac0303c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 5, "clause": "花和尚大闹桃花村", "event": "花和尚大闹桃花村", "people": ["SHUIHU-e3173bc1ccc5c1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 6, "clause": "九纹龙剪径赤松林", "event": "九纹龙剪径赤松林", "people": ["SHUIHU-3ecce4b6dd7964"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 6, "clause": "鲁智深火烧瓦罐寺", "event": "鲁智深火烧瓦罐寺", "people": ["SHUIHU-e3173bc1ccc5c1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 7, "clause": "花和尚倒拔垂杨柳", "event": "倒拔垂杨柳", "people": ["SHUIHU-e3173bc1ccc5c1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 7, "clause": "豹子头误入白虎堂", "event": "豹子头误入白虎堂", "people": ["SHUIHU-d08e0a42eff1da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 8, "clause": "林教头刺配沧州道", "event": "林教头刺配沧州道", "people": ["SHUIHU-d08e0a42eff1da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 8, "clause": "鲁智深大闹野猪林", "event": "鲁智深大闹野猪林", "people": ["SHUIHU-e3173bc1ccc5c1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 9, "clause": "柴进门招天下客", "event": "柴进门招天下客", "people": ["SHUIHU-ecc4a981c90287"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 9, "clause": "林冲棒打洪教头", "event": "林冲棒打洪教头", "people": ["SHUIHU-d08e0a42eff1da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 10, "clause": "林教头风雪山神庙", "event": "林教头风雪山神庙", "people": ["SHUIHU-d08e0a42eff1da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 10, "clause": "陆虞候火烧草料场", "event": "陆虞候火烧草料场", "people": ["SHUIHU-1c389c1bb03613"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 11, "clause": "朱贵水亭施号箭", "event": "朱贵水亭施号箭", "people": ["SHUIHU-c0d236e8ea9a46"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 11, "clause": "林冲雪夜上梁山", "event": "林冲雪夜上梁山", "people": ["SHUIHU-d08e0a42eff1da"], "places": ["SHUIHU-96116e668ce9f6"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 12, "clause": "梁山泊林冲落草", "event": "梁山泊林冲落草", "people": ["SHUIHU-d08e0a42eff1da"], "places": ["SHUIHU-96116e668ce9f6"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 12, "clause": "汴京城杨志卖刀", "event": "汴京城杨志卖刀", "people": ["SHUIHU-2f90f2f63bf591"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 13, "clause": "急先锋东郭争功", "event": "急先锋东郭争功", "people": ["SHUIHU-a3c3c9e3ef77eb"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 13, "clause": "青面兽北京斗武", "event": "青面兽北京斗武", "people": ["SHUIHU-2f90f2f63bf591"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 14, "clause": "赤发鬼醉卧灵官殿", "event": "赤发鬼醉卧灵官殿", "people": ["SHUIHU-4590e12486a377"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 14, "clause": "晁天王认义东溪村", "event": "晁天王认义东溪村", "people": ["SHUIHU-c125882450fad1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 15, "clause": "吴学究说三阮撞筹", "event": "吴学究说三阮撞筹", "people": ["SHUIHU-d09c3d12ac79da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 15, "clause": "公孙胜应七星聚义", "event": "公孙胜应七星聚义", "people": ["SHUIHU-3084034b1a6ec3"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 16, "clause": "杨志押送金银担", "event": "杨志押送金银担", "people": ["SHUIHU-2f90f2f63bf591"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 16, "clause": "吴用智取生辰纲", "event": "智取生辰纲", "people": ["SHUIHU-d09c3d12ac79da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 17, "clause": "花和尚单打二龙山", "event": "花和尚单打二龙山", "people": ["SHUIHU-e3173bc1ccc5c1"], "places": ["SHUIHU-de50bcd473b3f4"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 17, "clause": "青面兽双夺宝珠寺", "event": "青面兽双夺宝珠寺", "people": ["SHUIHU-2f90f2f63bf591"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 18, "clause": "美髯公智稳插翅虎", "event": "美髯公智稳插翅虎", "people": ["SHUIHU-68ab783b6d6dff", "SHUIHU-80597ea118e217"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 18, "clause": "宋公明私放晁天王", "event": "宋公明私放晁天王", "people": ["SHUIHU-93866472bef7d0", "SHUIHU-c125882450fad1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 19, "clause": "林冲水寨大并火", "event": "林冲水寨大并火", "people": ["SHUIHU-d08e0a42eff1da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 19, "clause": "晁盖梁山小夺泊", "event": "晁盖梁山小夺泊", "people": ["SHUIHU-c125882450fad1"], "places": ["SHUIHU-96116e668ce9f6"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 20, "clause": "梁山泊义士尊晁盖", "event": "梁山泊义士尊晁盖", "people": ["SHUIHU-c125882450fad1"], "places": ["SHUIHU-96116e668ce9f6"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 20, "clause": "郓城县月夜走刘唐", "event": "郓城县月夜走刘唐", "people": ["SHUIHU-4590e12486a377"], "places": ["SHUIHU-ca9286387dcc41"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 21, "clause": "宋江怒杀阎婆惜", "event": "宋江怒杀阎婆惜", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 22, "clause": "朱仝义释宋公明", "event": "朱仝义释宋公明", "people": ["SHUIHU-68ab783b6d6dff", "SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 23, "clause": "横海郡柴进留宾", "event": "横海郡柴进留宾", "people": ["SHUIHU-ecc4a981c90287"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 23, "clause": "景阳冈武松打虎", "event": "武松打虎", "people": ["SHUIHU-5db0dbb97bd928"], "places": ["SHUIHU-2be35d0cd8ae70"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 24, "clause": "王婆贪贿说风情", "event": "王婆贪贿说风情", "people": ["SHUIHU-618324c5965ba1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 24, "clause": "郓哥不忿闹茶肆", "event": "郓哥不忿闹茶肆", "people": ["SHUIHU-8b5b55e0990cc6"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 25, "clause": "王婆计啜西门庆", "event": "王婆计啜西门庆", "people": ["SHUIHU-618324c5965ba1", "SHUIHU-fde4a744066f71"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 25, "clause": "淫妇药鸩武大郎", "event": "淫妇药鸩武大郎", "people": ["SHUIHU-fd9246772e5ff7"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 26, "clause": "供人头武二设祭", "event": "供人头武二设祭", "people": ["SHUIHU-5db0dbb97bd928"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 27, "clause": "母夜叉孟州道卖人肉", "event": "母夜叉孟州道卖人肉", "people": ["SHUIHU-2fe03b3f24e7bd"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 27, "clause": "武都头十字坡遇张青", "event": "武都头十字坡遇张青", "people": ["SHUIHU-5db0dbb97bd928", "SHUIHU-d9e4a6eb7ec194"], "places": ["SHUIHU-c75e333d651773"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 28, "clause": "武松威镇安平寨", "event": "武松威镇安平寨", "people": ["SHUIHU-5db0dbb97bd928"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 28, "clause": "施恩义夺快活林", "event": "施恩义夺快活林", "people": ["SHUIHU-8ab07850842078"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 29, "clause": "施恩重霸孟州道", "event": "施恩重霸孟州道", "people": ["SHUIHU-8ab07850842078"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 29, "clause": "武松醉打蒋门神", "event": "武松醉打蒋门神", "people": ["SHUIHU-5db0dbb97bd928", "SHUIHU-d4d57c75770556"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 30, "clause": "施恩三入死囚牢", "event": "施恩三入死囚牢", "people": ["SHUIHU-8ab07850842078"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 30, "clause": "武松大闹飞云浦", "event": "武松大闹飞云浦", "people": ["SHUIHU-5db0dbb97bd928"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 32, "clause": "武行者醉打孔亮", "event": "武行者醉打孔亮", "people": ["SHUIHU-f956bd69428882"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 32, "clause": "锦毛虎义释宋江", "event": "锦毛虎义释宋江", "people": ["SHUIHU-72908cd2013cee", "SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 33, "clause": "宋江夜看小鳌山", "event": "宋江夜看小鳌山", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 33, "clause": "花荣大闹清风寨", "event": "花荣大闹清风寨", "people": ["SHUIHU-4dedb945204af5"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 34, "clause": "镇三山大闹青州道", "event": "镇三山大闹青州道", "people": ["SHUIHU-29f0d0103d7b6a"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 34, "clause": "霹雳火夜走瓦砾场", "event": "霹雳火夜走瓦砾场", "people": ["SHUIHU-ec8fd063d78087"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 35, "clause": "石将军村店寄书", "event": "石将军村店寄书", "people": ["SHUIHU-50d5ee36e98a9c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 35, "clause": "小李广梁山射雁", "event": "小李广梁山射雁", "people": ["SHUIHU-4dedb945204af5"], "places": ["SHUIHU-96116e668ce9f6"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 36, "clause": "梁山泊吴用举戴宗", "event": "梁山泊吴用举戴宗", "people": ["SHUIHU-d09c3d12ac79da", "SHUIHU-da6ef30804a8bb"], "places": ["SHUIHU-96116e668ce9f6"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 36, "clause": "揭阳岭宋江逢李俊", "event": "揭阳岭宋江逢李俊", "people": ["SHUIHU-93866472bef7d0", "SHUIHU-d74c235e534e79"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 37, "clause": "没遮拦追赶及时雨", "event": "没遮拦追赶及时雨", "people": ["SHUIHU-10a067fc4254e4", "SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 37, "clause": "船火儿夜闹浔阳江", "event": "船火儿夜闹浔阳江", "people": ["SHUIHU-e7aa39048b3706"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 38, "clause": "及时雨会神行太保", "event": "及时雨会神行太保", "people": ["SHUIHU-93866472bef7d0", "SHUIHU-da6ef30804a8bb"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 38, "clause": "黑旋风斗浪里白条", "event": "黑旋风斗浪里白条", "people": ["SHUIHU-30e97b7f6b2f1c", "SHUIHU-4496818343242f"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 39, "clause": "浔阳楼宋江吟反诗", "event": "浔阳楼宋江吟反诗", "people": ["SHUIHU-93866472bef7d0"], "places": ["SHUIHU-f960209ef4183b"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 39, "clause": "梁山泊戴宗传假信", "event": "梁山泊戴宗传假信", "people": ["SHUIHU-da6ef30804a8bb"], "places": ["SHUIHU-96116e668ce9f6"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 41, "clause": "宋江智取无为军", "event": "宋江智取无为军", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 41, "clause": "张顺活捉黄文炳", "event": "张顺活捉黄文炳", "people": ["SHUIHU-4496818343242f"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 42, "clause": "宋公明遇九天玄女", "event": "宋公明遇九天玄女", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 43, "clause": "黑旋风沂岭杀四虎", "event": "黑旋风沂岭杀四虎", "people": ["SHUIHU-30e97b7f6b2f1c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 44, "clause": "锦豹子小径逢戴宗", "event": "锦豹子小径逢戴宗", "people": ["SHUIHU-4a790bf7978140", "SHUIHU-da6ef30804a8bb"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 44, "clause": "病关索长街遇石秀", "event": "病关索长街遇石秀", "people": ["SHUIHU-79648fd8b216dc", "SHUIHU-eaa0f44771ca7a"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 45, "clause": "杨雄醉骂潘巧云", "event": "杨雄醉骂潘巧云", "people": ["SHUIHU-79648fd8b216dc"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 45, "clause": "石秀智杀裴如海", "event": "石秀智杀裴如海", "people": ["SHUIHU-eaa0f44771ca7a"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 46, "clause": "病关索大闹翠屏山", "event": "病关索大闹翠屏山", "people": ["SHUIHU-79648fd8b216dc"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 47, "clause": "扑天雕双修生死书", "event": "扑天雕双修生死书", "people": ["SHUIHU-d09ec5de853e51"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 47, "clause": "宋公明一打祝家庄", "event": "宋公明一打祝家庄", "people": ["SHUIHU-93866472bef7d0"], "places": ["SHUIHU-bb964a300fe124"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 48, "clause": "一丈青单捉王矮虎", "event": "一丈青单捉王矮虎", "people": ["SHUIHU-88756fa64ad194"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 48, "clause": "宋公明两打祝家庄", "event": "宋公明两打祝家庄", "people": ["SHUIHU-93866472bef7d0"], "places": ["SHUIHU-bb964a300fe124"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 49, "clause": "解珍解宝双越狱", "event": "解珍解宝双越狱", "people": ["SHUIHU-228062cf52b27d", "SHUIHU-c1350a9bebc678"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 49, "clause": "孙立孙新大劫牢", "event": "孙立孙新大劫牢", "people": ["SHUIHU-1955bdc0c64348", "SHUIHU-cf4f1ec38367c4"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 50, "clause": "吴学究双掌连环计", "event": "吴学究双掌连环计", "people": ["SHUIHU-d09c3d12ac79da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 50, "clause": "宋公明三打祝家庄", "event": "宋公明三打祝家庄", "people": ["SHUIHU-93866472bef7d0"], "places": ["SHUIHU-bb964a300fe124"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 51, "clause": "插翅虎枷打白秀英", "event": "插翅虎枷打白秀英", "people": ["SHUIHU-80597ea118e217"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 51, "clause": "美髯公误失小衙内", "event": "美髯公误失小衙内", "people": ["SHUIHU-68ab783b6d6dff"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 52, "clause": "李逵打死殷天锡", "event": "李逵打死殷天锡", "people": ["SHUIHU-30e97b7f6b2f1c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 52, "clause": "柴进失陷高唐州", "event": "柴进失陷高唐州", "people": ["SHUIHU-ecc4a981c90287"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 53, "clause": "戴宗智取公孙胜", "event": "戴宗智取公孙胜", "people": ["SHUIHU-3084034b1a6ec3", "SHUIHU-da6ef30804a8bb"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 53, "clause": "李逵斧劈罗真人", "event": "李逵斧劈罗真人", "people": ["SHUIHU-30e97b7f6b2f1c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 54, "clause": "入云龙斗法破高廉", "event": "入云龙斗法破高廉", "people": ["SHUIHU-3084034b1a6ec3"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 54, "clause": "黑旋风探穴救柴进", "event": "黑旋风探穴救柴进", "people": ["SHUIHU-30e97b7f6b2f1c", "SHUIHU-ecc4a981c90287"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 55, "clause": "呼延灼摆布连环马", "event": "呼延灼摆布连环马", "people": ["SHUIHU-d8bd2410bb1cf5"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 56, "clause": "吴用使时迁盗甲", "event": "吴用使时迁盗甲", "people": ["SHUIHU-d09c3d12ac79da", "SHUIHU-f5a8f699981fdc"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 56, "clause": "汤隆赚徐宁上山", "event": "汤隆赚徐宁上山", "people": ["SHUIHU-505d3d5594a08b", "SHUIHU-ca5799f2105b4c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 57, "clause": "徐宁教使钩镰枪", "event": "徐宁教使钩镰枪", "people": ["SHUIHU-505d3d5594a08b"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 57, "clause": "宋江大破连环马", "event": "宋江大破连环马", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 59, "clause": "吴用赚金铃吊挂", "event": "吴用赚金铃吊挂", "people": ["SHUIHU-d09c3d12ac79da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 59, "clause": "宋江闹西岳华山", "event": "宋江闹西岳华山", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 60, "clause": "公孙胜芒砀山降魔", "event": "公孙胜芒砀山降魔", "people": ["SHUIHU-3084034b1a6ec3"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 60, "clause": "晁天王曾头市中箭", "event": "晁天王曾头市中箭", "people": ["SHUIHU-c125882450fad1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 61, "clause": "吴用智赚玉麒麟", "event": "吴用智赚玉麒麟", "people": ["SHUIHU-c4229d8dd4fd08", "SHUIHU-d09c3d12ac79da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 61, "clause": "张顺夜闹金沙渡", "event": "张顺夜闹金沙渡", "people": ["SHUIHU-4496818343242f"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 62, "clause": "放冷箭燕青救主", "event": "放冷箭燕青救主", "people": ["SHUIHU-ee755c3e326022"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 62, "clause": "劫法场石秀跳楼", "event": "劫法场石秀跳楼", "people": ["SHUIHU-eaa0f44771ca7a"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 63, "clause": "宋江兵打北京城", "event": "宋江兵打北京城", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 63, "clause": "关胜议取梁山泊", "event": "关胜议取梁山泊", "people": ["SHUIHU-58d7c3c5663a13"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 64, "clause": "呼延灼夜月赚关胜", "event": "呼延灼夜月赚关胜", "people": ["SHUIHU-58d7c3c5663a13", "SHUIHU-d8bd2410bb1cf5"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 64, "clause": "宋公明雪天擒索超", "event": "宋公明雪天擒索超", "people": ["SHUIHU-93866472bef7d0", "SHUIHU-a3c3c9e3ef77eb"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 65, "clause": "托塔天王梦中显", "event": "托塔天王梦中显", "people": ["SHUIHU-c125882450fad1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 65, "clause": "圣浪里白条水上报冤", "event": "圣浪里白条水上报冤", "people": ["SHUIHU-4496818343242f"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 66, "clause": "时迁火烧翠云楼", "event": "时迁火烧翠云楼", "people": ["SHUIHU-f5a8f699981fdc"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 66, "clause": "吴用智取大名府", "event": "吴用智取大名府", "people": ["SHUIHU-d09c3d12ac79da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 67, "clause": "宋江赏马步三军", "event": "宋江赏马步三军", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 67, "clause": "关胜降水火二将", "event": "关胜降水火二将", "people": ["SHUIHU-58d7c3c5663a13"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 68, "clause": "宋公明夜打曾头市", "event": "宋公明夜打曾头市", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 68, "clause": "卢俊义活捉史文恭", "event": "卢俊义活捉史文恭", "people": ["SHUIHU-c4229d8dd4fd08", "SHUIHU-d7ebb174e6cb59"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 69, "clause": "东平府误陷九纹龙", "event": "东平府误陷九纹龙", "people": ["SHUIHU-3ecce4b6dd7964"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 69, "clause": "宋公明义释双枪将", "event": "宋公明义释双枪将", "people": ["SHUIHU-625ec3b572871e", "SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 70, "clause": "没羽箭飞石打英雄", "event": "没羽箭飞石打英雄", "people": ["SHUIHU-8b399d3c7c0cde"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 70, "clause": "宋公明弃粮擒壮士", "event": "宋公明弃粮擒壮士", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 72, "clause": "柴进簪花入禁院", "event": "柴进簪花入禁院", "people": ["SHUIHU-ecc4a981c90287"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 72, "clause": "李逵元夜闹东京", "event": "李逵元夜闹东京", "people": ["SHUIHU-30e97b7f6b2f1c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 73, "clause": "黑旋风乔捉鬼", "event": "黑旋风乔捉鬼", "people": ["SHUIHU-30e97b7f6b2f1c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 74, "clause": "燕青智扑擎天柱", "event": "燕青智扑擎天柱", "people": ["SHUIHU-ee755c3e326022"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 74, "clause": "李逵寿张乔坐衙", "event": "李逵寿张乔坐衙", "people": ["SHUIHU-30e97b7f6b2f1c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 75, "clause": "活阎罗倒船偷御酒", "event": "活阎罗倒船偷御酒", "people": ["SHUIHU-4c015eb4c4aaf0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 75, "clause": "黑旋风扯诏谤徽宗", "event": "黑旋风扯诏谤徽宗", "people": ["SHUIHU-30e97b7f6b2f1c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 76, "clause": "宋公明排九宫八卦阵", "event": "宋公明排九宫八卦阵", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 77, "clause": "宋公明两赢童贯", "event": "宋公明两赢童贯", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 78, "clause": "宋公明一败高太尉", "event": "宋公明一败高太尉", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 79, "clause": "刘唐放火烧战船", "event": "刘唐放火烧战船", "people": ["SHUIHU-4590e12486a377"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 79, "clause": "宋江两败高太尉", "event": "宋江两败高太尉", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 80, "clause": "张顺凿漏海鳅船", "event": "张顺凿漏海鳅船", "people": ["SHUIHU-4496818343242f"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 80, "clause": "宋江三败高太尉", "event": "宋江三败高太尉", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 81, "clause": "燕青月夜遇道君", "event": "燕青月夜遇道君", "people": ["SHUIHU-ee755c3e326022"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 81, "clause": "戴宗定计出乐和", "event": "戴宗定计出乐和", "people": ["SHUIHU-2ce02ab51787c1", "SHUIHU-da6ef30804a8bb"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 82, "clause": "宋公明全伙受招安", "event": "宋公明全伙受招安", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 83, "clause": "宋公明奉诏破大辽", "event": "宋公明奉诏破大辽", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 84, "clause": "宋公明兵打蓟州城", "event": "宋公明兵打蓟州城", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 84, "clause": "卢俊义大战玉田县", "event": "卢俊义大战玉田县", "people": ["SHUIHU-c4229d8dd4fd08"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 85, "clause": "宋公明夜度益津关", "event": "宋公明夜度益津关", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 85, "clause": "吴学究智取文安县", "event": "吴学究智取文安县", "people": ["SHUIHU-d09c3d12ac79da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 86, "clause": "宋公明大战独鹿山", "event": "宋公明大战独鹿山", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 86, "clause": "卢俊义兵陷青石峪", "event": "卢俊义兵陷青石峪", "people": ["SHUIHU-c4229d8dd4fd08"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 87, "clause": "宋公明大战幽州", "event": "宋公明大战幽州", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 87, "clause": "呼延灼力擒番将", "event": "呼延灼力擒番将", "people": ["SHUIHU-d8bd2410bb1cf5"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 88, "clause": "宋公明梦授玄女法", "event": "宋公明梦授玄女法", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 89, "clause": "宋公明破阵成功", "event": "宋公明破阵成功", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 90, "clause": "五台山宋江参禅", "event": "五台山宋江参禅", "people": ["SHUIHU-93866472bef7d0"], "places": ["SHUIHU-6dc8302c1e9b71"], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 90, "clause": "双林镇燕青遇故", "event": "双林镇燕青遇故", "people": ["SHUIHU-ee755c3e326022"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 91, "clause": "宋公明兵渡黄河", "event": "宋公明兵渡黄河", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 91, "clause": "卢俊义赚城黑夜", "event": "卢俊义赚城黑夜", "people": ["SHUIHU-c4229d8dd4fd08"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 92, "clause": "振军威小李广神箭", "event": "振军威小李广神箭", "people": ["SHUIHU-4dedb945204af5"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 92, "clause": "打盖郡智多星密筹", "event": "打盖郡智多星密筹", "people": ["SHUIHU-d09c3d12ac79da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 93, "clause": "李逵梦闹天池", "event": "李逵梦闹天池", "people": ["SHUIHU-30e97b7f6b2f1c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 93, "clause": "宋江兵分两路", "event": "宋江兵分两路", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 94, "clause": "关胜义降三将", "event": "关胜义降三将", "people": ["SHUIHU-58d7c3c5663a13"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 94, "clause": "李逵莽陷众人", "event": "李逵莽陷众人", "people": ["SHUIHU-30e97b7f6b2f1c"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 95, "clause": "宋公明忠感后土", "event": "宋公明忠感后土", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 96, "clause": "入云龙兵围百谷岭", "event": "入云龙兵围百谷岭", "people": ["SHUIHU-3084034b1a6ec3"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 98, "clause": "张清缘配琼英", "event": "张清缘配琼英", "people": ["SHUIHU-8b399d3c7c0cde"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 98, "clause": "吴用计鸩邬梨", "event": "吴用计鸩邬梨", "people": ["SHUIHU-d09c3d12ac79da"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 99, "clause": "花和尚解脱缘缠井", "event": "花和尚解脱缘缠井", "people": ["SHUIHU-e3173bc1ccc5c1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 99, "clause": "混江龙水灌太原城", "event": "混江龙水灌太原城", "people": ["SHUIHU-d74c235e534e79"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 100, "clause": "张清琼英双建功", "event": "张清琼英双建功", "people": ["SHUIHU-8b399d3c7c0cde"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 100, "clause": "陈瓘宋江同奏捷", "event": "陈瓘宋江同奏捷", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 105, "clause": "宋公明避暑疗军兵", "event": "宋公明避暑疗军兵", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 107, "clause": "宋江大胜纪山军", "event": "宋江大胜纪山军", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 107, "clause": "朱武打破六花阵", "event": "朱武打破六花阵", "people": ["SHUIHU-b077ef7c21d8be"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 108, "clause": "小旋风藏炮击贼", "event": "小旋风藏炮击贼", "people": ["SHUIHU-ecc4a981c90287"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 109, "clause": "宋江剿寇成功", "event": "宋江剿寇成功", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 110, "clause": "燕青秋林渡射雁", "event": "燕青秋林渡射雁", "people": ["SHUIHU-ee755c3e326022"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 110, "clause": "宋江东京城献俘", "event": "宋江东京城献俘", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 111, "clause": "张顺夜伏金山寺", "event": "张顺夜伏金山寺", "people": ["SHUIHU-4496818343242f"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 111, "clause": "宋江智取润州城", "event": "宋江智取润州城", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 112, "clause": "卢俊义分兵宣州道", "event": "卢俊义分兵宣州道", "people": ["SHUIHU-c4229d8dd4fd08"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 112, "clause": "宋公明大战毗陵郡", "event": "宋公明大战毗陵郡", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 113, "clause": "混江龙太湖小结义", "event": "混江龙太湖小结义", "people": ["SHUIHU-d74c235e534e79"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 113, "clause": "宋公明苏州大会垓", "event": "宋公明苏州大会垓", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 114, "clause": "宁海军宋江吊孝", "event": "宁海军宋江吊孝", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 114, "clause": "涌金门张顺归神", "event": "涌金门张顺归神", "people": ["SHUIHU-4496818343242f"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 115, "clause": "张顺魂捉方天定", "event": "张顺魂捉方天定", "people": ["SHUIHU-4496818343242f"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 115, "clause": "宋江智取宁海军", "event": "宋江智取宁海军", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 116, "clause": "卢俊义分兵歙州道", "event": "卢俊义分兵歙州道", "people": ["SHUIHU-c4229d8dd4fd08"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 116, "clause": "宋公明大战乌龙岭", "event": "宋公明大战乌龙岭", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 117, "clause": "乌龙岭神助宋公明", "event": "乌龙岭神助宋公明", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 118, "clause": "卢俊义大战昱岭关", "event": "卢俊义大战昱岭关", "people": ["SHUIHU-c4229d8dd4fd08"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 118, "clause": "宋公明智取清溪洞", "event": "宋公明智取清溪洞", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 119, "clause": "鲁智深浙江坐化", "event": "鲁智深浙江坐化", "people": ["SHUIHU-e3173bc1ccc5c1"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 119, "clause": "宋公明衣锦还乡", "event": "宋公明衣锦还乡", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 120, "clause": "宋公明神聚蓼儿洼", "event": "宋公明神聚蓼儿洼", "people": ["SHUIHU-93866472bef7d0"], "places": [], "model": "deepseek-flash"}
+{"book": "SHUIHU", "chapter": 120, "clause": "徽宗帝梦游梁山泊", "event": "徽宗帝梦游梁山泊", "people": ["SHUIHU-e5cae5f6c6f46c"], "places": ["SHUIHU-96116e668ce9f6"], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 6, "clause": "观音赴会问原因", "event": "观音赴会问原因", "people": ["XIYOU-a7bb2cab498b02"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 8, "clause": "观音奉旨上长安", "event": "观音奉旨上长安", "people": ["XIYOU-a7bb2cab498b02"], "places": ["XIYOU-da5b13c0d9c600"], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 11, "clause": "游地府太宗还魂", "event": "游地府太宗还魂", "people": ["XIYOU-4e8ee8a7b3fc51"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 12, "clause": "唐王秉诚修大会", "event": "唐王秉诚修大会", "people": ["XIYOU-4e8ee8a7b3fc51"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 12, "clause": "观音显像化金蝉", "event": "观音显像化金蝉", "people": ["XIYOU-a7bb2cab498b02"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 17, "clause": "孙行者大闹黑风山", "event": "孙行者大闹黑风山", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 17, "clause": "观世音收伏熊罴怪", "event": "观世音收伏熊罴怪", "people": ["XIYOU-a7bb2cab498b02"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 18, "clause": "观音院唐僧脱", "event": "观音院唐僧脱", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 19, "clause": "云栈洞悟空收八戒", "event": "云栈洞悟空收八戒", "people": ["XIYOU-0db2c172e141c1", "XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 19, "clause": "浮屠山玄奘受心经", "event": "浮屠山玄奘受心经", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 20, "clause": "黄风岭唐僧有难", "event": "黄风岭唐僧有难", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 20, "clause": "半山中八戒争先", "event": "半山中八戒争先", "people": ["XIYOU-0db2c172e141c1"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 22, "clause": "八戒大战流沙河", "event": "八戒大战流沙河", "people": ["XIYOU-0db2c172e141c1"], "places": ["XIYOU-796b3c9a833049"], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 22, "clause": "木叉奉法收悟净", "event": "木叉奉法收悟净", "people": ["XIYOU-64d8e6348eb2b3"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 23, "clause": "三藏不忘本", "event": "三藏不忘本", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 25, "clause": "孙行者大闹五庄观", "event": "孙行者大闹五庄观", "people": ["XIYOU-bb7927aa6f010f"], "places": ["XIYOU-687131628789ae"], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 26, "clause": "孙悟空三岛求方", "event": "孙悟空三岛求方", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 26, "clause": "观世音甘泉活树", "event": "观世音甘泉活树", "people": ["XIYOU-a7bb2cab498b02"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 27, "clause": "尸魔三戏唐三藏", "event": "尸魔三戏唐三藏", "people": ["XIYOU-a44bc2926e4ed0", "XIYOU-c62905006f1cf4"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 27, "clause": "圣僧恨逐美猴王", "event": "圣僧恨逐美猴王", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 28, "clause": "黑松林三藏逢魔", "event": "黑松林三藏逢魔", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 29, "clause": "承恩八戒转山林", "event": "承恩八戒转山林", "people": ["XIYOU-0db2c172e141c1"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 31, "clause": "猪八戒义激猴王", "event": "猪八戒义激猴王", "people": ["XIYOU-0db2c172e141c1", "XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 31, "clause": "孙行者智降妖怪", "event": "孙行者智降妖怪", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 37, "clause": "鬼王夜谒唐三藏", "event": "鬼王夜谒唐三藏", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 37, "clause": "悟空神化引婴儿", "event": "悟空神化引婴儿", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 42, "clause": "观音慈善缚红孩", "event": "观音慈善缚红孩", "people": ["XIYOU-a7bb2cab498b02"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 45, "clause": "车迟国猴王显法", "event": "车迟国猴王显法", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 49, "clause": "三藏有灾沉水宅", "event": "三藏有灾沉水宅", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 49, "clause": "观音救难现鱼篮", "event": "观音救难现鱼篮", "people": ["XIYOU-a7bb2cab498b02"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 52, "clause": "悟空大闹金[山+兜]洞", "event": "悟空大闹金[山+兜]洞", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 52, "clause": "如来暗示主人公", "event": "如来暗示主人公", "people": ["XIYOU-2bb03ba63bbbe0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 55, "clause": "色邪淫戏唐三藏", "event": "色邪淫戏唐三藏", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 59, "clause": "唐三藏路阻火焰山", "event": "唐三藏路阻火焰山", "people": ["XIYOU-a44bc2926e4ed0"], "places": ["XIYOU-b8aea341c524b9"], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 59, "clause": "孙行者一调芭蕉扇", "event": "三借芭蕉扇", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 60, "clause": "牛魔王罢战赴华筵", "event": "牛魔王罢战赴华筵", "people": ["XIYOU-7ac60048d6251d"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 60, "clause": "孙行者二调芭蕉扇", "event": "三借芭蕉扇", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 61, "clause": "猪八戒助力败魔王", "event": "猪八戒助力败魔王", "people": ["XIYOU-0db2c172e141c1"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 61, "clause": "孙行者三调芭蕉扇", "event": "三借芭蕉扇", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 64, "clause": "荆棘岭悟能努力", "event": "荆棘岭悟能努力", "people": ["XIYOU-0db2c172e141c1"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 64, "clause": "木仙庵三藏谈诗", "event": "木仙庵三藏谈诗", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 68, "clause": "朱紫国唐僧论前世", "event": "朱紫国唐僧论前世", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 68, "clause": "孙行者施为三折肱", "event": "孙行者施为三折肱", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 70, "clause": "悟空计盗紫金铃", "event": "悟空计盗紫金铃", "people": ["XIYOU-bb7927aa6f010f"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 71, "clause": "观音现象伏妖王", "event": "观音现象伏妖王", "people": ["XIYOU-a7bb2cab498b02"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 72, "clause": "濯垢泉八戒忘形", "event": "濯垢泉八戒忘形", "people": ["XIYOU-0db2c172e141c1"], "places": [], "model": "deepseek-flash"}
+{"book": "XIYOU", "chapter": 91, "clause": "玄英洞唐僧供状", "event": "玄英洞唐僧供状", "people": ["XIYOU-a44bc2926e4ed0"], "places": [], "model": "deepseek-flash"}

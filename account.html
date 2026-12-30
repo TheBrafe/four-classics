@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>账号 · 四大名著知识图谱</title>
+  <style>
+    :root { color-scheme:light; --ink:#202c26; --green:#215040; --muted:#57685f; --line:#c9d0c2; --paper:#fffdf7 }
+    * { box-sizing:border-box }
+    body { margin:0; background:#f1eee3; color:var(--ink); font:16px/1.55 "Microsoft YaHei UI",sans-serif }
+    header { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; background:#e6e9df; border-bottom:1px solid #cbd4c5; padding:1.2rem max(1.25rem,calc((100vw - 68rem)/2)) }
+    header a:first-child { color:var(--ink); font-size:1.08rem; font-weight:700; text-decoration:none }
+    main { width:min(100% - 2rem,31rem); margin:clamp(2rem,9vh,6rem) auto; background:var(--paper); border:1px solid var(--line); border-radius:.35rem; padding:clamp(1.3rem,5vw,2.6rem); border-top:4px solid var(--green) }
+    h1 { margin:0 0 .45rem; font:700 clamp(1.8rem,5vw,2.3rem)/1.3 "Songti SC","SimSun",serif }
+    p { margin:.5rem 0 1.25rem }
+    a { color:var(--green); text-underline-offset:.2rem }
+    label { display:block; font-weight:650; margin-bottom:.4rem }
+    .field { margin-bottom:1.1rem }
+    input,button { font:inherit; border-radius:.25rem }
+    input { border:1px solid #9daea1; color:var(--ink); padding:.7rem .75rem; width:100%; background:#fff }
+    input[aria-invalid=true] { border-color:#a24130 }
+    :focus-visible { outline:3px solid #805123; outline-offset:3px }
+    button { padding:.65rem 1rem; cursor:pointer; background:var(--green); border:1px solid var(--green); color:white; font-weight:650 }
+    button:hover { background:#153e32 }
+    button:disabled { opacity:.65; cursor:wait }
+    .primary { width:100% }
+    small { color:var(--muted); display:block; margin:.35rem 0 }
+    [hidden] { display:none !important }
+    #message:not(:empty) { padding:.65rem .8rem; margin:1rem 0 0; background:#e8eee4; border-left:3px solid var(--green); overflow-wrap:anywhere }
+    #message.error { color:#862e21; background:#f8e9e2; border-color:#a24130 }
+    #switch { margin:1.25rem 0 0 }
+    #users { list-style:none; padding:0; margin:.75rem 0 0 }
+    #users li { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.55rem; border-top:1px solid var(--line); padding:.75rem 0; overflow-wrap:anywhere }
+    .user-actions { display:flex; flex-wrap:wrap; gap:.5rem }
+    #users button { flex:none; font-size:.82rem; padding:.45rem .65rem; background:transparent; color:var(--green) }
+    #users button.delete { color:#862e21; border-color:#a24130 }
+    nav { display:flex; gap:.75rem; flex-wrap:wrap; margin:1rem 0 }
+  </style>
+  <script src="/account-ui.js" defer></script>
+</head>
+<body>
+  <header><a href="/">四大名著知识图谱</a><a href="/review">人工审查</a></header>
+  <main>
+    <h1 id="title">账号</h1>
+    <p id="intro"></p>
+    <form id="credentials" hidden>
+      <div class="field">
+        <label for="username">用户名</label>
+        <input id="username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required minlength="3" maxlength="32" pattern="[a-zA-Z0-9_.\-]{3,32}">
+        <small id="username-hint">3–32 位字母、数字、点、下划线或连字符</small>
+      </div>
+      <div class="field">
+        <label for="password">密码</label>
+        <input id="password" type="password" name="password" autocomplete="current-password" required maxlength="128">
+        <small id="password-hint" hidden>至少 10 个字符</small>
+      </div>
+      <div class="field" id="confirmation-field" hidden>
+        <label for="confirmation">确认密码</label>
+        <input id="confirmation" type="password" autocomplete="new-password" maxlength="128" disabled>
+      </div>
+      <div class="field" id="invite-field" hidden>
+        <label for="invite-code">邀请码（选填）</label>
+        <input id="invite-code" name="invite_code" type="text" inputmode="numeric" maxlength="32" autocomplete="off" disabled>
+      </div>
+      <button id="submit" class="primary" type="submit">登录</button>
+      <p id="switch"><span id="switch-text">还没有账号？</span> <a id="switch-link" href="/register">创建账号</a></p>
+    </form>
+    <div id="profile" hidden>
+      <nav aria-label="账号入口"><a id="review-link" href="/review" hidden>进入人工审查</a><a id="admin-link" href="/manage/accounts" hidden>管理账号</a><a id="relationships-link" href="/manage/relationships" hidden>关系管理</a></nav>
+      <button id="logout" type="button">退出登录</button>
+    </div>
+    <section id="admin" hidden aria-label="审查权限">
+      <nav aria-label="管理入口"><a href="/manage/relationships">关系管理</a><a href="/manage/nodes">节点管理</a><a href="/account">我的账号</a></nav>
+      <form id="search-form">
+        <label for="search">查找用户名</label>
+        <input id="search" type="search" maxlength="32" placeholder="输入用户名后按回车">
+      </form>
+      <ul id="users"></ul>
+    </section>
+    <p id="message" role="status" aria-live="polite"></p>
+    <noscript>请启用 JavaScript 后使用账号功能。</noscript>
+  </main>
+</body>
+</html>

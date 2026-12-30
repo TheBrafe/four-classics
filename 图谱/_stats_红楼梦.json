@@ -1,0 +1,24 @@
+{
+  "book": "红楼梦",
+  "raw_hits": 25,
+  "unique_triples": 20,
+  "by_rel": [
+    [
+      "MASTER_SERVANT",
+      12
+    ],
+    [
+      "FATHER",
+      4
+    ],
+    [
+      "SPOUSE",
+      3
+    ],
+    [
+      "SIBLING",
+      1
+    ]
+  ],
+  "file": "E:\\四大名著知识图谱\\图谱\\triples_红楼梦.jsonl"
+}
