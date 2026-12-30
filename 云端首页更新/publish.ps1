@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 $key = Join-Path $env:USERPROFILE '.ssh\classics_deploy'
-$known = 'E:\codex\2026-11-22\1\work\classics-cloud-known-hosts'
+$known = if ($env:KG_SSH_KNOWN_HOSTS) { $env:KG_SSH_KNOWN_HOSTS } else { Join-Path $PSScriptRoot 'known_hosts' }
 $page = Join-Path $PSScriptRoot 'index.html'
 $expected = '305fe89b29cb19f9ec1bd2bbfcd6dee1229b22a2da896061f5f74efaadc30f93'
 if ((Get-FileHash -LiteralPath $page).Hash -ne $expected) { throw 'Unexpected local homepage version.' }

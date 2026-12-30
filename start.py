@@ -72,7 +72,7 @@ def main():
     default_runtime = existing_runtime if (existing_runtime / "data").is_dir() else ROOT / ".runtime"
     parser.add_argument("--runtime", type=Path, default=default_runtime)
     parser.add_argument("--neo4j", default=DEFAULT_URL)
-    parser.add_argument("--java", default=r"C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\java.exe")
+    parser.add_argument("--java", default=os.environ.get("JAVA", "java"))
     parser.add_argument("--port", type=int, default=8011)
     parser.add_argument("--bolt-port", type=int, default=7689)
     parser.add_argument("--db-only", action="store_true")

@@ -184,7 +184,7 @@ def run(book: str, out_root: Path, delay: float) -> dict:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--book", choices=list(BOOKS))
-    ap.add_argument("--out", default=r"E:\四大名著知识图谱\原文")
+    ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent / "原文"))
     ap.add_argument("--delay", type=float, default=0.4)
     a = ap.parse_args()
 
